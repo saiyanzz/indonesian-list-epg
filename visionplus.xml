@@ -814,16 +814,6 @@
     <title lang="ms">The Police</title>
     <icon src="https://www.visionplus.id/images/repository/515/525515-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261129003000 +0800" stop="20261129014500 +0800" channel="07.visionplus">
-    <title lang="ms">FTV</title>
-    <desc lang="ms">Indonesian Drama Cinema that tells the story of romance and comedy drama.</desc>
-    <icon src="https://www.visionplus.id/images/repository/669/76669-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129014500 +0800" stop="20261129030000 +0800" channel="07.visionplus">
-    <title lang="ms">MotoGP Sprint Race 2026</title>
-    <desc lang="ms">Speed, strategy, and thrilling overtakes are crucial as riders battle for victory and valuable world championship points.</desc>
-    <icon src="https://www.visionplus.id/images/repository/616/810616-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129030000 +0800" stop="20261129033000 +0800" channel="07.visionplus">
     <title lang="ms">Trans7</title>
     <desc lang="ms">National TV channel that broadcasts news, movies, drama series, variety shows, quiz shows, and children's television series.</desc>
@@ -864,11 +854,6 @@
     <desc lang="ms">Event program around the holidays.</desc>
     <icon src="https://www.visionplus.id/images/repository/558/543558-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128093000 +0800" stop="20261128110000 +0800" channel="08.visionplus">
-    <title lang="ms">Ratu Es Cintanya Bikin Shock</title>
-    <desc lang="ms">Kayla’s (Shanice Margaretha) ice supply begins to melt after her mother reduces the electricity usage, leaving Kayla confused. She eventually goes to a refrigerator at a café and secretly puts her ice there without permission. However, Kayla is caught by Bisma (Masaji Wijayanto), who mistakes her for a thief.</desc>
-    <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128110000 +0800" stop="20261128130000 +0800" channel="08.visionplus">
     <title lang="ms">SCTV FTV Pagi</title>
     <desc lang="ms">A television film that tells a romantic story of life with interesting conflicts.</desc>
@@ -897,11 +882,6 @@
   <programme start="20261128221500 +0800" stop="20261129000000 +0800" channel="08.visionplus">
     <title lang="ms">Kesetiaan</title>
     <desc lang="ms">A television film that tells a romantic story of life with interesting conflicts.</desc>
-    <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129000000 +0800" stop="20261129013000 +0800" channel="08.visionplus">
-    <title lang="ms">FTV Primetime</title>
-    <desc lang="ms">Presenting FTV with unique titles and lighthearted stories based on romance/comedy, making them suitable as evening entertainment.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129013000 +0800" stop="20261129033000 +0800" channel="08.visionplus">
@@ -933,11 +913,6 @@
     <desc lang="ms">Each episode features true or fictional tales that convey values of kindness, love, and friendship, inviting viewers to reflect and appreciate the beautiful moments in life.</desc>
     <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128090000 +0800" stop="20261128110000 +0800" channel="09.visionplus">
-    <title lang="ms">Luka Yang Tersisa Setelah...</title>
-    <desc lang="ms">Zaskia felt she was the luckiest woman alive because she had a husband as perfect as Danil. However, an incident occurred that led to Danil’s death. Behind Danil’s death lay a story whose true nature Zaskia was unaware of.</desc>
-    <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128110000 +0800" stop="20261128120000 +0800" channel="09.visionplus">
     <title lang="ms">Best Kiss</title>
     <desc lang="ms">This special program highlights romantic, emotional, and unforgettable moments that play a key role in the storyline.</desc>
@@ -951,15 +926,6 @@
   <programme start="20261128123000 +0800" stop="20261128130000 +0800" channel="09.visionplus">
     <title lang="ms">Fokus Siang</title>
     <desc lang="ms">Each episode presents in-depth reports on politics, economy, social issues, and other important events, complete with expert analysis.</desc>
-    <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128130000 +0800" stop="20261128143000 +0800" channel="09.visionplus">
-    <title lang="ms">Rahasia Dibalik Suara Rintihan</title>
-    <desc lang="ms">A traumatic childhood has made Baskara a mysterious person. Even his wife, Hana, doesn’t know that her husband has a secret. The sound of a woman’s moans in their home raises questions</desc>
-    <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128143000 +0800" stop="20261128160000 +0800" channel="09.visionplus">
-    <title lang="ms">Ujian Pernikahan Awal Bahagia</title>
     <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128160000 +0800" stop="20261128183000 +0800" channel="09.visionplus">
@@ -982,16 +948,6 @@
     <desc lang="ms">BRI Super League 2026/27 brings together 18 of Indonesia’s top football clubs in a competitive battle for the league title. Each match provides an opportunity for the participating teams to earn points, climb the standings, and strengthen their chances of becoming champions of Indonesia’s top-flight football competition.</desc>
     <icon src="https://www.visionplus.id/images/repository/482/73482-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261129000000 +0800" stop="20261129023000 +0800" channel="09.visionplus">
-    <title lang="ms">Vanguard</title>
-    <desc lang="ms">A businessman Qin Guo Li is being kidnapped in London and his daughter is also in danger. The international security team, Vanguard, is hired to rescue them. In the process, they discover another dangerous conspiracy.</desc>
-    <icon src="https://www.visionplus.id/images/repository/615/53615-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129023000 +0800" stop="20261129040000 +0800" channel="09.visionplus">
-    <title lang="ms">Tiger Cage</title>
-    <desc lang="ms">After busting a drug ring, and later killing the gang leader, a cop begins to suspect a senior colleague of being involved in drug trafficking with Americans. He starts to gather evidence, oblivious to the fact the corruption runs deep.</desc>
-    <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129040000 +0800" stop="20261129053000 +0800" channel="09.visionplus">
     <title lang="ms">Love On Delivery</title>
     <desc lang="ms">A delivery boy Yin wants to impress his dream girl Li, so he enrols in a martial arts course to learn strange moves. Being timid, Yin saves Li while wearing a Garfield mask but the credit is stolen by Karate Master, Liu. To prove himself and win Li back, Yin defeats Liu in the ring with his unique martial arts move "Invincible Wind and Fire Spin".</desc>
@@ -1012,16 +968,6 @@
     <desc lang="ms">Radha, a cheerful girl, is head over heels for Mohan, a cynical businessman, despite being aware of the fact that he has a daughter. However, she believes that she can turn him into a good man.</desc>
     <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128083000 +0800" stop="20261128110000 +0800" channel="10.visionplus">
-    <title lang="ms">Cirkus</title>
-    <desc lang="ms">Chaos reigns due to a case of mistaken identity when two sets of twins who were separated at birth coincidentally visit the same city.</desc>
-    <icon src="https://www.visionplus.id/images/repository/673/434673-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128110000 +0800" stop="20261128140000 +0800" channel="10.visionplus">
-    <title lang="ms">Bas Itna Sa Khwaab Hai</title>
-    <desc lang="ms">Surya belongs to a small town and considers Naved Ali as his idol.He joins college in Mumbai and gets awarded by Naved Ali for his bravery.Surya starts working with Naved Ali that's when he realizes that his idol is not what he claims.</desc>
-    <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128140000 +0800" stop="20261128153000 +0800" channel="10.visionplus">
     <title lang="ms">Jhanak</title>
     <desc lang="ms">Setelah kematian ibunya, Jhanak terpaksa menikahi tunangan sepupunya Arshi, Aniruddh, untuk melarikan diri dari penguntitnya, Tejas. Meskipun Aniruddh dan Arshi telah bersama selama tujuh tahun, Jhanak memasuki kehidupan mereka dalam keadaan yang menyedihkan dan mulai bekerja sebagai pembantu di rumah tangga Bose. Sementara beberapa anggota keluarga memperlakukannya dengan baik, yang lain terus-menerus menghina dan meremehkannya.</desc>
@@ -1037,23 +983,8 @@
     <desc lang="ms">Ariana reluctantly agrees to marry Saka after her past love ends tragically. Though an arranged marriage, their bond deepens until Saka's infidelity. Amidst romantic rivalries and past ties, can Ariana salvage her marriage?</desc>
     <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128184500 +0800" stop="20261128211500 +0800" channel="10.visionplus">
-    <title lang="ms">Khana</title>
-    <desc lang="ms">Thakur Surjeet Singh entrusts his property to his elder son Raghuveer and leaves nothing for Dhurjan, a devil worshipper. Dhurjan swears to avenge himself and kidnaps his two nieces, Sapna and Aarti.</desc>
-    <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128211500 +0800" stop="20261128230000 +0800" channel="10.visionplus">
     <title lang="ms">Alas Roban The Series</title>
-    <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128230000 +0800" stop="20261129010000 +0800" channel="10.visionplus">
-    <title lang="ms">Boa Vs Python</title>
-    <desc lang="ms">After a genetically-altered python escapes, a scientist is enlisted to help kill it by releasing a giant boa constrictor that he owns.</desc>
-    <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129010000 +0800" stop="20261129023000 +0800" channel="10.visionplus">
-    <title lang="ms">Happy Ghost 5</title>
-    <desc lang="ms">A sweet tale about a young woman's dog that makes a deal with the Happy Ghost (Raymond Wong) to become human for 44 days. But after those days are over he must go and be reincarnated.</desc>
     <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129023000 +0800" stop="20261129033000 +0800" channel="10.visionplus">
@@ -1094,10 +1025,6 @@
     <desc lang="ms">The series follows the titular Yaiba Kurogane a samurai boy inspired by Miyamoto Musashi, the real-life swordsman who made the Hyoho Niten Ichi-ryu style of two-sword fighting and wrote The Book of Five Rings classic on military strategy.</desc>
     <icon src="https://www.visionplus.id/images/repository/503/525503-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128093000 +0800" stop="20261128100000 +0800" channel="11.visionplus">
-    <title lang="ms">MTLB Goo!</title>
-    <icon src="https://www.visionplus.id/images/repository/503/525503-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128100000 +0800" stop="20261128113000 +0800" channel="11.visionplus">
     <title lang="ms">Adit Sopo Jarwo</title>
     <icon src="https://www.visionplus.id/images/repository/005/78005-POSTER-l.jpg"/>
@@ -1121,11 +1048,6 @@
   <programme start="20261128183000 +0800" stop="20261128193000 +0800" channel="11.visionplus">
     <title lang="ms">Adit Sopo Jarwo</title>
     <icon src="https://www.visionplus.id/images/repository/005/78005-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128193000 +0800" stop="20261128213000 +0800" channel="11.visionplus">
-    <title lang="ms">Crayon Shinchan The Movie</title>
-    <desc lang="ms">In the years 20 and 23, two lights will fall from the sky. One light will be dark, and the other will be bright white. The dark light possesses superpowers that will disrupt the peace and bring chaos to the world.</desc>
-    <icon src="https://www.visionplus.id/images/repository/503/525503-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128213000 +0800" stop="20261128223000 +0800" channel="11.visionplus">
     <title lang="ms">Shinbi's House</title>
@@ -1775,11 +1697,6 @@
     <title lang="ms">Supercar Championship</title>
     <desc lang="ms">The 2026 Supercars Championship is an upcoming motor racing series for Supercars. It will be the twenty-eighth running of the Supercars Championship and the thirtieth series in which Supercars have contested the Australian Touring Car Championship, the premier title in Australian motorsport.</desc>
   </programme>
-  <programme start="20261129013000 +0800" stop="20261129022700 +0800" channel="15.visionplus">
-    <title lang="ms">Africa Eco Race 2026</title>
-    <desc lang="ms">Africa Eco Race 2026 — Drivers and riders face extreme endurance challenges across African landscapes, combining navigation skills, mechanical reliability, and physical stamina in one of the toughest rally raid competitions.</desc>
-    <icon src="https://www.visionplus.id/images/repository/616/810616-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129022700 +0800" stop="20261129023000 +0800" channel="15.visionplus">
     <title lang="ms">Tanah Airku</title>
     <desc lang="ms">The chanting of the song Tanah Airku, agu nasional Indonesia created by Mrs. Sud. This song describes the natural beauty of Indonesia.</desc>
@@ -1834,21 +1751,8 @@
     <title lang="ms">Jendela Negeri</title>
     <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128090000 +0800" stop="20261128100000 +0800" channel="16.visionplus">
-    <title lang="ms">Bikin Asik Aja</title>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128100000 +0800" stop="20261128100300 +0800" channel="16.visionplus">
     <title lang="ms">Info Terkini</title>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128100300 +0800" stop="20261128103000 +0800" channel="16.visionplus">
-    <title lang="ms">Bermain Matematika</title>
-    <desc lang="ms">A children’s educational program on TVRI Nasional hosted by Kimberly Georgia and Kathleen Victoria. The program teaches real-world math concepts through concrete, visual, and abstract methods.</desc>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128103000 +0800" stop="20261128110000 +0800" channel="16.visionplus">
-    <title lang="ms">Mari Menggambar</title>
     <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128110000 +0800" stop="20261128110300 +0800" channel="16.visionplus">
@@ -1870,11 +1774,6 @@
   </programme>
   <programme start="20261128120300 +0800" stop="20261128123000 +0800" channel="16.visionplus">
     <title lang="ms">Anak Indonesia</title>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128123000 +0800" stop="20261128130000 +0800" channel="16.visionplus">
-    <title lang="ms">Belajar Bersama Bahasa Inggris</title>
-    <desc lang="ms">An educational program helping viewers improve their English skills through lessons, vocabulary, and practical conversations.</desc>
     <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128130000 +0800" stop="20261128140000 +0800" channel="16.visionplus">
@@ -1899,16 +1798,6 @@
     <title lang="ms">Info Terkini</title>
     <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128170300 +0800" stop="20261128173000 +0800" channel="16.visionplus">
-    <title lang="ms">Jajan Story</title>
-    <desc lang="ms">A TVRI culinary program exploring a variety of Indonesian snacks, their unique flavors, local specialties, and the stories behind traditional and popular treats from different regions.</desc>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128173000 +0800" stop="20261128180000 +0800" channel="16.visionplus">
-    <title lang="ms">Extra Time Cinta Mengejar Mimpi</title>
-    <desc lang="ms">The story follows a young regional footballer pursuing his dream of joining Indonesia's national team. Amid competition, friendship, and challenges, romance and hidden secrets add unexpected twists to his journey.</desc>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128180000 +0800" stop="20261128180300 +0800" channel="16.visionplus">
     <title lang="ms">Info Terkini</title>
     <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
@@ -1920,15 +1809,6 @@
   <programme start="20261128190000 +0800" stop="20261128200000 +0800" channel="16.visionplus">
     <title lang="ms">Berita Petang</title>
     <desc lang="ms">An evening news bulletin presenting the latest national and international developments and important events.</desc>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128200000 +0800" stop="20261128203000 +0800" channel="16.visionplus">
-    <title lang="ms">Wajah Negeri</title>
-    <desc lang="ms">A program showcasing the diverse faces of Indonesia through local communities, cultures, traditions, regional potential, and inspiring stories from across the archipelago.</desc>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128203000 +0800" stop="20261128210000 +0800" channel="16.visionplus">
-    <title lang="ms">Rumah Cahaya</title>
     <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128210000 +0800" stop="20261128220000 +0800" channel="16.visionplus">
@@ -1948,10 +1828,6 @@
   <programme start="20261129003000 +0800" stop="20261129010000 +0800" channel="16.visionplus">
     <title lang="ms">Berita Malam</title>
     <desc lang="ms">A nightly news program delivering important updates, reports, and analysis of national and international events.</desc>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129010000 +0800" stop="20261129020000 +0800" channel="16.visionplus">
-    <title lang="ms">Playback</title>
     <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129020000 +0800" stop="20261129023000 +0800" channel="16.visionplus">
@@ -2024,16 +1900,6 @@
     <title lang="ms">KEJURNAS U19 2026 PUTRA (LIVE)</title>
     <desc lang="ms">Watch Indonesia’s young volleyball players in action at the 2026 U-19 National Interclub Volleyball Championship</desc>
     <icon src="https://www.visionplus.id/images/repository/531/73531-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128220005 +0800" stop="20261128235105 +0800" channel="19.visionplus">
-    <title lang="ms">UEFA CHAMPIONS LEAGUE</title>
-    <desc lang="ms">The matches deliver spectacular action, unexpected drama, and historic moments that captivate millions of fans around the world.</desc>
-    <icon src="https://www.visionplus.id/images/repository/482/73482-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128235105 +0800" stop="20261129011605 +0800" channel="19.visionplus">
-    <title lang="ms">ONE FRIDAY FIGHTS 180</title>
-    <desc lang="ms">ONE Championship returns to Lumpinee Stadium in Bangkok, Thailand, on November 27 with another explosive lineup as The Inner Circle 40 and ONE Friday Fights 180 go down live in Asia primetime, featuring international rising stars battling for a life-changing US$100,000 contract with the world’s largest martial arts organization.</desc>
-    <icon src="https://www.visionplus.id/images/repository/317/73317-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129011605 +0800" stop="20261129023610 +0800" channel="19.visionplus">
     <title lang="ms">SEA V CUP 2026</title>
@@ -2128,11 +1994,6 @@
   <programme start="20261128200000 +0800" stop="20261128210000 +0800" channel="20.visionplus">
     <title lang="ms">NEW KELUARGA SOMAT</title>
     <desc lang="ms">FOLLOW THE EXCITING ADVENTURES OF PAK SOMAT'S FAMILY AS THEY STARTED A NEW LIFE IN CITEKO! FROM BUILDING BU INAH'S DREAM STORE, THE EXCITEMENT OF BEING NEIGHBORS WITH CEU KOKOM, TO PAK SOMAT'S STRUGGLE TO BECOME AN ONLINE MOTORCYCLE TAXI FOR THE SAKE OF HIS FAMILY. A WARM STORY FULL OF LAUGHTER AND A MORAL MESSAGE SUITABLE FOR ALL AGES.</desc>
-    <icon src="https://www.visionplus.id/images/repository/159/571159-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128210000 +0800" stop="20261128230000 +0800" channel="20.visionplus">
-    <title lang="ms">BIOSKOP KELUARGA INDONESIA (PORORO RACING ADVENTURE)</title>
-    <desc lang="ms">Come along and join Pororo in the Snow Train Race in Northpia! Together with his friends, Pororo must speed across icy tracks and face tough competitors in an exciting high-speed challenge. Don't miss the fun and adventure!</desc>
     <icon src="https://www.visionplus.id/images/repository/159/571159-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128230000 +0800" stop="20261129010000 +0800" channel="20.visionplus">
@@ -2353,10 +2214,6 @@
     <desc lang="ms">Local arts and cultural entertainment programs from Bali, including songs in the Balinese language, Hindu-inspired events and other regional ceremonies, as well as news broadcasts.</desc>
     <icon src="https://www.visionplus.id/images/repository/262/587262-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128064600 +0800" stop="20261128083200 +0800" channel="36.visionplus">
-    <title lang="ms">Northern Borders</title>
-    <desc lang="ms">Northern Borders' tells the story of ten year-old Austen Kittredge who is sent by his father to live on his grandparents' Vermont farm, where he experiences wild adventures and uncovers long-festering family secrets. It's 1956 and Austen experiences the farm as a place full of eccentric people, especially his stubborn grandparents whose thorny marriage is known as the Forty Years War. Initially feeling stuck in this fractured household, young Austen plans a quick exit but ends up stranded with no choice but to navigate and endure. A humorous and sometimes startling coming-of-age-story, 'Northern Borders' evokes Vermont's wildness, its sublime beauty, a haunted past, and an aura of enchantment.</desc>
-  </programme>
   <programme start="20261128083200 +0800" stop="20261128083500 +0800" channel="36.visionplus">
     <title lang="ms">24 Hours With Cole Sprouse</title>
     <desc lang="ms">Riverdale's Cole Sprouse gets free coffee, visits some gravestones, and never forgets his camera.</desc>
@@ -2365,11 +2222,6 @@
   <programme start="20261128083500 +0800" stop="20261128084000 +0800" channel="36.visionplus">
     <title lang="ms">24 Hours With A$Ap Ferg</title>
     <desc lang="ms">A$AP Ferg says he is inspired by his hometown neighborhood of Harlem, and it’s not hard to see why. See what 24 hours in the rapper’s life looks like, from getting a pedicure at his favorite local nail salon to popping wheelies on the corner.</desc>
-    <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128084000 +0800" stop="20261128103100 +0800" channel="36.visionplus">
-    <title lang="ms">Animal Kingdom</title>
-    <desc lang="ms">A seventeen-year-old navigates his survival amongst an explosive criminal family and the detective who thinks he can save him.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128103100 +0800" stop="20261128103400 +0800" channel="36.visionplus">
@@ -2381,10 +2233,6 @@
     <title lang="ms">24 Hours With Ellie Goulding</title>
     <desc lang="ms">What does a day in the life of Ellie Goulding look like during quarantine? It starts with bulletproof coffee (heavy on the turmeric) and includes a workout, an elaborate lunch made by her chef brother, and a quick—and safe—stroll outside.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128104500 +0800" stop="20261128121000 +0800" channel="36.visionplus">
-    <title lang="ms">High Rise Life The Movie</title>
-    <desc lang="ms">For a long time, a group of friends have been on a yearly summer trip to Laholm. This year, they want to go somewhere else, at least everyone except Ulf, who force the others to join the trip - by saying he has cancer.</desc>
   </programme>
   <programme start="20261128121000 +0800" stop="20261128121900 +0800" channel="36.visionplus">
     <title lang="ms">73 Questions With Emma Stone</title>
@@ -2406,10 +2254,6 @@
     <desc lang="ms">"Harry Potter" star Daniel Radcliffe plays ping pong with us and answers 73 questions, including "Whats something you know about Harry Potter that no one else does?"</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128124600 +0800" stop="20261128143200 +0800" channel="36.visionplus">
-    <title lang="ms">Peter Bell 2: The Czar Crown</title>
-    <desc lang="ms">Pietje Bell is jailed for theft but escapes to prove his innocence. He battles crime boss Stark and, with his gang, tries to stop a daring crown heist.</desc>
-  </programme>
   <programme start="20261128143200 +0800" stop="20261128160300 +0800" channel="36.visionplus">
     <title lang="ms">Legendary Voyages</title>
   </programme>
@@ -2422,11 +2266,6 @@
     <title lang="ms">73 Questions With Daisy Ridley</title>
     <desc lang="ms">While visiting New York City, 'Star Wars: The Last Jedi' star Daisy Ridley invites Vogue inside her hotel room to answer 73 Questions. Daisy spits some bars from Eminem's 'Lose Yourself' and shows off what she can do with a real lightsaber.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128161700 +0800" stop="20261128174200 +0800" channel="36.visionplus">
-    <title lang="ms">Good People</title>
-    <desc lang="ms">Discovering a stash of cash in their dead tenant's apartment, a couple in debt take the money and find themselves the target of a deadly adversary - the thief who stole it.</desc>
-    <icon src="https://www.visionplus.id/images/repository/719/273719-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128174200 +0800" stop="20261128175000 +0800" channel="36.visionplus">
     <title lang="ms">73 Questions With Hailey Bieber</title>
@@ -2452,11 +2291,6 @@
     <desc lang="ms">Emma Stone shows off her fabulous dance moves, belts out a killer Britney Spears impression, and admits to crying in front of Tom Hanks.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128194400 +0800" stop="20261128213000 +0800" channel="36.visionplus">
-    <title lang="ms">An Innocent Kiss</title>
-    <desc lang="ms">Elbow Grease is a sincere look into the humor and craziness that is the everyday life of the Barnes family as they come to terms with each other.</desc>
-    <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128213000 +0800" stop="20261128213800 +0800" channel="36.visionplus">
     <title lang="ms">73 Questions With G. Rodriguez</title>
     <desc lang="ms">Actress Gina Rodriguez invites Vogue into her room at The Jeremy West Hollywood and answers 73 questions. In this episode, presented by the Google Assistant, Gina talks about the premiere of her new movie "Ferdinand," managing her busy schedule, and the causes most important to her.</desc>
@@ -2467,10 +2301,6 @@
     <desc lang="ms">Seven superfans break down why ‘Riverdale’ is the best show on TV and why you should be watching it. From the show’s murders and conspiracies to the resilience of their favorite characters, these stans make a pretty convincing argument.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128214900 +0800" stop="20261128231200 +0800" channel="36.visionplus">
-    <title lang="ms">Epiphany</title>
-    <desc lang="ms">Epiphany follows Teresa, a teenage girl struggling with the loss of her mother and the absence of her father. After being sent to live with her estranged grandmother, Teresa begins a journey to uncover the truth about her family and her own identity. Through new relationships, emotional challenges, and personal discoveries, she learns about forgiveness, healing, and the importance of finding her own path in life.</desc>
-  </programme>
   <programme start="20261128231200 +0800" stop="20261128231600 +0800" channel="36.visionplus">
     <title lang="ms">24 Hours With A$Ap Ferg</title>
     <desc lang="ms">A$AP Ferg says he is inspired by his hometown neighborhood of Harlem, and it’s not hard to see why. See what 24 hours in the rapper’s life looks like, from getting a pedicure at his favorite local nail salon to popping wheelies on the corner.</desc>
@@ -2480,10 +2310,6 @@
     <title lang="ms">24 Hours With A$Ap Ferg</title>
     <desc lang="ms">A$AP Ferg says he is inspired by his hometown neighborhood of Harlem, and it’s not hard to see why. See what 24 hours in the rapper’s life looks like, from getting a pedicure at his favorite local nail salon to popping wheelies on the corner.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128232100 +0800" stop="20261129004700 +0800" channel="36.visionplus">
-    <title lang="ms">Mad Genius</title>
-    <desc lang="ms">Mason Wells, a gifted but unconventional programmer, creates a groundbreaking device capable of connecting human minds within a shared subconscious world. As the technology attracts the attention of influential figures with hidden agendas, Mason finds himself caught in a dangerous struggle where reality becomes increasingly uncertain. Combining science fiction, psychological suspense, and philosophical questions about consciousness and free will, Mad Genius explores the consequences of innovation when imagination and reality collide.</desc>
   </programme>
   <programme start="20261129004700 +0800" stop="20261129005100 +0800" channel="36.visionplus">
     <title lang="ms">4 Celebrities: Serial Cheaters</title>
@@ -2519,10 +2345,6 @@
     <desc lang="ms">While model Hailey Bieber gets ready to shoot her Vogue cover, she answers 73 intriguing questions. Hailey talks about planning her wedding with Justin Bieber, her desire to learn the Shake Shack secret sauce recipe, and (almost!) shows us how to open up a beer with your teeth.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261129025800 +0800" stop="20261129043100 +0800" channel="36.visionplus">
-    <title lang="ms">Forest Warrior</title>
-    <desc lang="ms">A shape-shifting mountain man and a group of children team up to protect an enchanted forest from evil lumberjacks.</desc>
-  </programme>
   <programme start="20261129043100 +0800" stop="20261129055000 +0800" channel="36.visionplus">
     <title lang="ms">Legendary Voyages</title>
   </programme>
@@ -2554,65 +2376,25 @@
     <title lang="ms">Nightmare Alley: Possession</title>
     <desc lang="ms">A grifter working his way up from low-ranking carnival worker to lauded psychic medium matches wits with a psychologist bent on exposing him.</desc>
   </programme>
-  <programme start="20261128064700 +0800" stop="20261128082700 +0800" channel="37.visionplus">
-    <title lang="ms">School Of Magical Animals</title>
-    <desc lang="ms">Ida must transfer to a new school, where she soon realizes the students are unkind to each other. However, that all changes when a new teacher, Miss Cornfield, begins to educate them on the value of friendship and magic.</desc>
-    <icon src="https://www.visionplus.id/images/repository/887/514887-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128082700 +0800" stop="20261128101300 +0800" channel="37.visionplus">
     <title lang="ms">House Of Wonder</title>
     <desc lang="ms">Presented in a fun and curious style, each episode showcases remarkable home innovations while delivering educational entertainment for the whole family.</desc>
     <icon src="https://www.visionplus.id/images/repository/684/525684-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128101300 +0800" stop="20261128120300 +0800" channel="37.visionplus">
-    <title lang="ms">School Of Magical Animals 3 (Buddy Star)</title>
-    <desc lang="ms">Children with magical animal companions at Winterstein School experience adventures spanning a forest and fashion show, encountering a snobbish cat and vegan crocodile while navigating friendship and first love.</desc>
-    <icon src="https://www.visionplus.id/images/repository/525/849525-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128120300 +0800" stop="20261128134800 +0800" channel="37.visionplus">
     <title lang="ms">Space Racers</title>
     <desc lang="ms">Join the students at Stardust Space Academy, while they go on missions to learn new facts while having fun. With engaging and fun characters the leader of the Space Racers, and Hawk.</desc>
     <icon src="https://www.visionplus.id/images/repository/071/759071-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128134800 +0800" stop="20261128153400 +0800" channel="37.visionplus">
-    <title lang="ms">Dragon Rider (Buddy Star)</title>
-    <desc lang="ms">A young silver dragon teams up with a mountain spirit and an orphaned boy on a journey through the Himalayas in search for the Rim of Heaven.</desc>
-    <icon src="https://www.visionplus.id/images/repository/472/839472-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128153400 +0800" stop="20261128171400 +0800" channel="37.visionplus">
-    <title lang="ms">Legends Of Oz: Dorothy's Return (Buddy Star)</title>
-    <desc lang="ms">Shortly after a tornado rips through her Kansas home, Dorothy returns to Oz to save her friends from a villainous jester.</desc>
-    <icon src="https://www.visionplus.id/images/repository/578/849578-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128171400 +0800" stop="20261128192600 +0800" channel="37.visionplus">
     <title lang="ms">House Of Wonder</title>
     <desc lang="ms">Presented in a fun and curious style, each episode showcases remarkable home innovations while delivering educational entertainment for the whole family.</desc>
     <icon src="https://www.visionplus.id/images/repository/684/525684-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128192600 +0800" stop="20261128210000 +0800" channel="37.visionplus">
-    <title lang="ms">Dragon Girl</title>
-    <desc lang="ms">Sara -a young refugee on the run- befriends a young lost dragon, and teams up with a nerd and do battle with school administrators, the police, and gangs of bullies as their attempt to return the dragon becomes the adventure of a lifetime.</desc>
-    <icon src="https://www.visionplus.id/images/repository/821/500821-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128210000 +0800" stop="20261128224800 +0800" channel="37.visionplus">
-    <title lang="ms">Dragon Girl</title>
-    <desc lang="ms">Sara -a young refugee on the run- befriends a young lost dragon, and teams up with a nerd and do battle with school administrators, the police, and gangs of bullies as their attempt to return the dragon becomes the adventure of a lifetime.</desc>
-    <icon src="https://www.visionplus.id/images/repository/821/500821-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128224800 +0800" stop="20261129003800 +0800" channel="37.visionplus">
-    <title lang="ms">Windcatcher (Buddy Star)</title>
-    <desc lang="ms">A ten-year-old Aboriginal boy and his friends try to defeat bullies at a school carnival and become heroes.</desc>
-    <icon src="https://www.visionplus.id/images/repository/541/849541-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129003800 +0800" stop="20261129022100 +0800" channel="37.visionplus">
     <title lang="ms">Space Racers</title>
     <desc lang="ms">Join the students at Stardust Space Academy, while they go on missions to learn new facts while having fun. With engaging and fun characters the leader of the Space Racers, and Hawk.</desc>
     <icon src="https://www.visionplus.id/images/repository/071/759071-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129022100 +0800" stop="20261129041800 +0800" channel="37.visionplus">
-    <title lang="ms">Least Of These: Christmas Story</title>
-    <desc lang="ms">A charming Christmas tale of hope, forgiveness, and faith that centers around a single mom, her seven-year-old daughter, and a Salvation Army Santa Claus.</desc>
-    <icon src="https://www.visionplus.id/images/repository/744/430744-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129041800 +0800" stop="20261129060400 +0800" channel="37.visionplus">
     <title lang="ms">House Of Wonder</title>
@@ -2690,23 +2472,6 @@
   <programme start="20261128074400 +0800" stop="20261128094500 +0800" channel="39.visionplus">
     <title lang="ms">Deadly Secrets: The Confession</title>
   </programme>
-  <programme start="20261128094500 +0800" stop="20261128113500 +0800" channel="39.visionplus">
-    <title lang="ms">8 Slices</title>
-    <desc lang="ms">A new hire joins a small town pizza restaurant just as the business fails and its employees question the "American Dream."</desc>
-  </programme>
-  <programme start="20261128113500 +0800" stop="20261128133300 +0800" channel="39.visionplus">
-    <title lang="ms">Fatman</title>
-    <desc lang="ms">A rowdy, unorthodox Santa Claus is fighting to save his declining business. Meanwhile, Billy, a neglected and precocious 12 year old, hires a hit man to kill Santa after receiving a lump of coal in his stocking.</desc>
-    <icon src="https://www.visionplus.id/images/repository/815/273815-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128133300 +0800" stop="20261128153800 +0800" channel="39.visionplus">
-    <title lang="ms">Lies We Tell</title>
-    <desc lang="ms">An orphaned heiress is forced to embrace her family's dark legacy.</desc>
-  </programme>
-  <programme start="20261128153800 +0800" stop="20261128172800 +0800" channel="39.visionplus">
-    <title lang="ms">Dog Patrol</title>
-    <desc lang="ms">In a thrilling holiday adventure, Samuel and his dog Athena face a cunning mob boss to save Christmas. With Sheriff Jacobs, played by Oscar winner Cuba Gooding Jr., aiding their quest, his bravery is crucial for a festive resolution.</desc>
-  </programme>
   <programme start="20261128172800 +0800" stop="20261128191100 +0800" channel="39.visionplus">
     <title lang="ms">Whispering Shadows: Watcher</title>
     <desc lang="ms">A fixer for a criminal organization is hired by a crime boss to protect her daughter during her trip to the city for her birthday celebration.</desc>
@@ -2720,22 +2485,8 @@
     <title lang="ms">Lost Souls: The Return</title>
     <desc lang="ms">The Return is the second single from Lost Souls.</desc>
   </programme>
-  <programme start="20261128225300 +0800" stop="20261129003000 +0800" channel="39.visionplus">
-    <title lang="ms">The Plot To Kill My Mother</title>
-    <desc lang="ms">A young woman who unknowingly grew up in federal witness protection reels after her mother's murder, leading her to question everything. She decides to leave the program and find the killer.</desc>
-    <icon src="https://www.visionplus.id/images/repository/382/74382-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129003000 +0800" stop="20261129024300 +0800" channel="39.visionplus">
     <title lang="ms">Deadly Secrets: The Confession</title>
-  </programme>
-  <programme start="20261129024300 +0800" stop="20261129043600 +0800" channel="39.visionplus">
-    <title lang="ms">I'll Be Next Door For Christmas</title>
-    <desc lang="ms">Chronically embarrassed by her family's over-the-top Christmas celebrations, a teenage girl hatches an elaborate plan to avoid her parents when her long-distance boyfriend plans a visit.</desc>
-  </programme>
-  <programme start="20261129043600 +0800" stop="20261129063000 +0800" channel="39.visionplus">
-    <title lang="ms">Dead Trigger</title>
-    <desc lang="ms">A mysterious virus has killed billions and turned many others into bloodthirsty zombies. Unable to stop the virus, the government develops a video game, 'Dead Trigger'.</desc>
-    <icon src="https://www.visionplus.id/images/repository/242/78242-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129063000 +0800" stop="20261129081400 +0800" channel="39.visionplus">
     <title lang="ms">I Know Where Lizzie Is</title>
@@ -2750,36 +2501,18 @@
     <title lang="ms">Death Squad</title>
     <desc lang="ms">When all communication is severed with a clandestine scientific research facility located in a former Soviet biochemical laboratory, a private military company is formed to enter the facility to find and extract the lead doctor.</desc>
   </programme>
-  <programme start="20261128101900 +0800" stop="20261128122600 +0800" channel="40.visionplus">
-    <title lang="ms">The Grey</title>
-    <desc lang="ms">After their plane crashes in Alaska, six oil workers are led by a skilled huntsman to survival, but a pack of merciless wolves haunts their every step.</desc>
-    <icon src="https://www.visionplus.id/images/repository/719/273719-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128122600 +0800" stop="20261128141300 +0800" channel="40.visionplus">
     <title lang="ms">Assault On VA-33</title>
     <desc lang="ms">A veteran hospital is taken by terrorists while Jason, a decorated veteran with PTSD, is seeing a shrink there. His daughter, wife, a Joint Chiefs of Staff general and others are there. Jason's their only hope.</desc>
     <icon src="https://www.visionplus.id/images/repository/719/273719-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128141300 +0800" stop="20261128155400 +0800" channel="40.visionplus">
-    <title lang="ms">Debt Collectors</title>
-    <desc lang="ms">A pair of debt collectors are thrust into an explosively dangerous situation, chasing down various lowlifes while also evading a vengeful kingpin. -Samuel Goldwyn Films-</desc>
-  </programme>
   <programme start="20261128155400 +0800" stop="20261128174900 +0800" channel="40.visionplus">
     <title lang="ms">Deadly Vendetta</title>
     <desc lang="ms">When a corrections officer is found dead in his apartment, police wonder if a former inmate got revenge on him; it's soon clear that the murder may not be related to his job, once police uncover their victim's part in a dangerous love triangle</desc>
   </programme>
-  <programme start="20261128174900 +0800" stop="20261128194000 +0800" channel="40.visionplus">
-    <title lang="ms">Sleepless</title>
-    <desc lang="ms">An officer with a connection to the criminal underworld scours a nightclub in search of his kidnapped son.</desc>
-    <icon src="https://www.visionplus.id/images/repository/815/273815-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128194000 +0800" stop="20261128211600 +0800" channel="40.visionplus">
     <title lang="ms">Deadly Vendetta</title>
     <desc lang="ms">When a corrections officer is found dead in his apartment, police wonder if a former inmate got revenge on him; it's soon clear that the murder may not be related to his job, once police uncover their victim's part in a dangerous love triangle</desc>
-  </programme>
-  <programme start="20261128211600 +0800" stop="20261128223800 +0800" channel="40.visionplus">
-    <title lang="ms">Fire Twister</title>
-    <desc lang="ms">A man-made fire twister sweeps through Los Angeles, leaving the city in ruins. However, all is not lost when a group of strangers band together to put an end to the destruction.</desc>
   </programme>
   <programme start="20261128223800 +0800" stop="20261129001800 +0800" channel="40.visionplus">
     <title lang="ms">Mercenary for Justice</title>
@@ -2794,10 +2527,6 @@
     <title lang="ms">The Gardener</title>
     <desc lang="ms">An immigrant living a quiet life as a gardener at a manor house in England has to rely on old skills to save the family he works for from home invaders.</desc>
     <icon src="https://www.visionplus.id/images/repository/815/273815-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129033800 +0800" stop="20261129053900 +0800" channel="40.visionplus">
-    <title lang="ms">Torpedo</title>
-    <desc lang="ms">Torpedo (also known as U-235) follows a team of Belgian resistance fighters during World War II who are assigned a near-impossible mission: steal a German U-boat loaded with uranium from the Belgian Congo and deliver it safely to the United States for the Manhattan Project. Pursued relentlessly by Nazi forces, the crew must survive enemy attacks, deception, and the unforgiving dangers of submarine warfare. Inspired by historical events, the film combines intense action with suspense and wartime drama.</desc>
   </programme>
   <programme start="20261129053900 +0800" stop="20261129072200 +0800" channel="40.visionplus">
     <title lang="ms">Edison</title>
@@ -2898,10 +2627,6 @@
     <desc lang="ms">A young girl encounters a novelist in a bar and quickly falls in love with him. However, it turns out she has fallen into a trap set up by the novelist and his ex-girlfriend.</desc>
     <icon src="https://www.visionplus.id/images/repository/848/52848-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128061500 +0800" stop="20261128081500 +0800" channel="42.visionplus">
-    <title lang="ms">Love Story</title>
-    <desc lang="ms">Ranti and Galih from two different villages are in love and make plans to marry. But the villagers forbid their love as they believe that if the villages are united by a marriage, the disaster will strike.</desc>
-  </programme>
   <programme start="20261128081500 +0800" stop="20261128101500 +0800" channel="42.visionplus">
     <title lang="ms">Megamind</title>
     <desc lang="ms">Evil genius Megamind finally defeats his do-gooder nemesis, Metro Man, but is left without a purpose in a superhero-free world.</desc>
@@ -2911,39 +2636,6 @@
     <title lang="ms">Stop! Or My Mom Will Shoot</title>
     <desc lang="ms">A tough police sergeant's overbearing mother comes to visit him and begins to meddle in his life and career.</desc>
     <icon src="https://www.visionplus.id/images/repository/969/619969-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128121500 +0800" stop="20261128141500 +0800" channel="42.visionplus">
-    <title lang="ms">Four Christmases</title>
-    <desc lang="ms">Sepasang suami istri kesulitan mengunjungi keempat orang tua mereka yang bercerai pada hari Natal.</desc>
-    <icon src="https://www.visionplus.id/images/repository/573/525573-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128141500 +0800" stop="20261128160000 +0800" channel="42.visionplus">
-    <title lang="ms">Bad Teacher</title>
-    <desc lang="ms">A lazy, incompetent middle school teacher who hates her job, her students, and her co-workers is forced to return to teaching to make enough money for breast implants after her wealthy fiancé dumps her.</desc>
-    <icon src="https://www.visionplus.id/images/repository/962/77962-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128160000 +0800" stop="20261128180000 +0800" channel="42.visionplus">
-    <title lang="ms">Love Story</title>
-    <desc lang="ms">Ranti and Galih from two different villages are in love and make plans to marry. But the villagers forbid their love as they believe that if the villages are united by a marriage, the disaster will strike.</desc>
-  </programme>
-  <programme start="20261128180000 +0800" stop="20261128200000 +0800" channel="42.visionplus">
-    <title lang="ms">Mamma Mia! (Hits Movies)</title>
-    <desc lang="ms">Donna, an independent hotelier, is preparing for her daughter's wedding with the help of two old friends. Meanwhile Sophie, the spirited bride, has a plan. She invites three men from her mother's past in hope of meeting her real father.</desc>
-    <icon src="https://www.visionplus.id/images/repository/294/831294-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128200000 +0800" stop="20261128224500 +0800" channel="42.visionplus">
-    <title lang="ms">Apollo 13 (Hits Movies)</title>
-    <desc lang="ms">NASA must devise a strategy to return Apollo 13 to Earth safely after the spacecraft undergoes massive internal damage putting the lives of the three astronauts on board in jeopardy.</desc>
-    <icon src="https://www.visionplus.id/images/repository/277/835277-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128224500 +0800" stop="20261129010000 +0800" channel="42.visionplus">
-    <title lang="ms">Constantine (Hits Movies)</title>
-    <desc lang="ms">Detective Angela approaches Constantine, a demon hunter, to help her investigate her twin sister's mysterious death. As he digs deeper, he realizes that demons are trying to enter the human world.</desc>
-    <icon src="https://www.visionplus.id/images/repository/530/831530-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129010000 +0800" stop="20261129030000 +0800" channel="42.visionplus">
-    <title lang="ms">Love Story</title>
-    <desc lang="ms">Ranti and Galih from two different villages are in love and make plans to marry. But the villagers forbid their love as they believe that if the villages are united by a marriage, the disaster will strike.</desc>
   </programme>
   <programme start="20261129030000 +0800" stop="20261129051500 +0800" channel="42.visionplus">
     <title lang="ms">Mamma Mia!</title>
@@ -2955,69 +2647,25 @@
     <desc lang="ms">NASA must devise a strategy to return Apollo 13 to Earth safely after the spacecraft undergoes massive internal damage putting the lives of the three astronauts on board in jeopardy.</desc>
     <icon src="https://www.visionplus.id/images/repository/867/624867-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128064500 +0800" stop="20261128082000 +0800" channel="44.visionplus">
-    <title lang="ms">Perfect Girls</title>
-    <desc lang="ms">Chi will inherit his dying grandfather's fortune with one condition, he has to be married in a month, otherwise the money goes to his uncle, Robert.</desc>
-    <icon src="https://www.visionplus.id/images/repository/319/78319-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128082000 +0800" stop="20261128102000 +0800" channel="44.visionplus">
     <title lang="ms">Flying Swords Of Dragon Gate</title>
     <desc lang="ms">Set three years after Dragon Inn, innkeeper Jade has disappeared and a new inn has risen from the ashes - one that's staffed by marauders masquerading as law-abiding citizens, who hope to unearth the fabled lost city buried in the desert.</desc>
     <icon src="https://www.visionplus.id/images/repository/644/652644-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128102000 +0800" stop="20261128115500 +0800" channel="44.visionplus">
-    <title lang="ms">Mr. Vampire 3</title>
-    <desc lang="ms">A Taoist priest and his spirit companions must go separate ways after he decides to help a vampire-buster, who wants to defeat an evil witch and her henchmen.</desc>
-    <icon src="https://www.visionplus.id/images/repository/655/658655-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128115500 +0800" stop="20261128132500 +0800" channel="44.visionplus">
     <title lang="ms">The Monkey Is Back</title>
     <desc lang="ms">Stone Monkey, has given hope to a desperate little girl. But Stone Monkey is defeated in a battle with the three-eyed God of War, causing him to lose his power and falls into the mortal world.</desc>
     <icon src="https://www.visionplus.id/images/repository/213/91213-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128132500 +0800" stop="20261128150500 +0800" channel="44.visionplus">
-    <title lang="ms">Prince Charming</title>
-    <desc lang="ms">Chen Li Pin, the nerdy son of a business tycoon, and his friend seek love in Hawaii. Returning home in disappointment, they accidentally find themselves in a messy identity swap.</desc>
-    <icon src="https://www.visionplus.id/images/repository/319/78319-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128150500 +0800" stop="20261128162500 +0800" channel="44.visionplus">
     <title lang="ms">Dragon Master: Dragon Spell</title>
     <desc lang="ms">The Dragon King is locked in a seal by the Dragon Master for 500 years, and his daughter must travel back in the past to kill the Dragon Master as she know that they were close friends back then.</desc>
     <icon src="https://www.visionplus.id/images/repository/515/62515-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128162500 +0800" stop="20261128180000 +0800" channel="44.visionplus">
-    <title lang="ms">My Darling Genie</title>
-    <icon src="https://www.visionplus.id/images/repository/319/78319-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128180000 +0800" stop="20261128193000 +0800" channel="44.visionplus">
-    <title lang="ms">Teenage Dreamers</title>
-    <desc lang="ms">This refreshing musical comedy tempers its fizzy charm with just enough tartness to insure its charming buoyancy. This light look at teenage life even won starlet Chou Hsiu-lan a Hong Kong Film Awards nomination for Best Newcomer.</desc>
-    <icon src="https://www.visionplus.id/images/repository/319/78319-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128193000 +0800" stop="20261128210000 +0800" channel="44.visionplus">
-    <title lang="ms">The Bare-Footed Kid (Celestial Movies)</title>
-    <desc lang="ms">A young man arrives in the city to work with the friend of his dead father. When their dye shop is burnt down by a local strongman, he decides to fight back to protect all of them and save the shop.</desc>
-    <icon src="https://www.visionplus.id/images/repository/614/849614-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128210000 +0800" stop="20261128231000 +0800" channel="44.visionplus">
-    <title lang="ms">Shaolin (Celestial Movies)</title>
-    <desc lang="ms">After ambushing and killing his rival, losing everything in the process, dispirited warlord Hou Jie turns to a Shaolin monastery seeking salvation.</desc>
-    <icon src="https://www.visionplus.id/images/repository/627/849627-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128231000 +0800" stop="20261129004000 +0800" channel="44.visionplus">
-    <title lang="ms">Sixty Million Dollar Man</title>
-    <desc lang="ms">A rich playboy gets blown up by a gangster when he flirts with the gangster's wife. Through a series of circumstances, his professor makes him a synthetic body that allows him to change into anything he wants.</desc>
-    <icon src="https://www.visionplus.id/images/repository/044/660044-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129004000 +0800" stop="20261129021000 +0800" channel="44.visionplus">
     <title lang="ms">Fist Of Legend</title>
     <desc lang="ms">When Chen Zhen studies in Japan, he finds several Chinese students missing and accidentally uncovers the Black Dragon Society's conspiracy.</desc>
     <icon src="https://www.visionplus.id/images/repository/659/81659-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129021000 +0800" stop="20261129042500 +0800" channel="44.visionplus">
-    <title lang="ms">Let The Bullets Fly</title>
-    <desc lang="ms">In 1920s China, a bandit arrives in a remote provincial town posing as its new mayor, where he faces off against a tyrannical local nobleman.</desc>
-    <icon src="https://www.visionplus.id/images/repository/384/798384-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129042500 +0800" stop="20261129060000 +0800" channel="44.visionplus">
     <title lang="ms">Ghost Wedding</title>
@@ -3029,71 +2677,6 @@
     <desc lang="ms">In this prequel, the secrets of “Infernal Affairs” are revealed - the resentment between police superintendent Wong and crime boss Sam, as well as the beginning of the parallel fates of the two moles, Yan and Ming. The keys lie in the hands of Sam's wife, a ruthless kingpin and a righteous cop.</desc>
     <icon src="https://www.visionplus.id/images/repository/016/810016-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128075000 +0800" stop="20261128092500 +0800" channel="45.visionplus">
-    <title lang="ms">The Iron Buddha</title>
-    <desc lang="ms">After a notorious rapist kills his master and entire clan, the Iron Buddha sets out for revenge. He'll need a magic sword first though, naturally.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128092500 +0800" stop="20261128110000 +0800" channel="45.visionplus">
-    <title lang="ms">The Big Sting</title>
-    <desc lang="ms">Three buddies find a rare artifact known as the Double-Faced God but are poisoned by Lady Wu who steals the treasure from them. Before they die, they get their wives to promise to train their children to take it back.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128110000 +0800" stop="20261128123000 +0800" channel="45.visionplus">
-    <title lang="ms">Killers Five</title>
-    <desc lang="ms">The Duke's daughter has been kidnapped by the notorious Golden Dragon Hill bandits. A swordman named Yue Zhen Bei is assigned to save her, and expecting many dangers on the journey.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128123000 +0800" stop="20261128140500 +0800" channel="45.visionplus">
-    <title lang="ms">The Butterfly Chalice</title>
-    <desc lang="ms">Action maestro Chang Cheh tells the story of Chin Feng, who meets the beautiful Ting Hung while on the run for accidentally killing an arrogant bully.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128140500 +0800" stop="20261128154500 +0800" channel="45.visionplus">
-    <title lang="ms">The Proud Youth</title>
-    <desc lang="ms">Ling Hu Chong, a Huashan clan's disciple, is assigned to find the successor to the score 'The Proud One'. Ling identifies Ying for the score but finds out that she is the daughter of the evil clan's leader.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128154500 +0800" stop="20261128172000 +0800" channel="45.visionplus">
-    <title lang="ms">Sweet And Wild</title>
-    <desc lang="ms">Hsiao Fang is a young girl not afraid to fight back against hooligans. Unfortunately, she mistakes the handsome Ma Ta-hai, for one such hoodlum. The two are immediately attracted but refuse to admit their true feelings.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128172000 +0800" stop="20261128190000 +0800" channel="45.visionplus">
-    <title lang="ms">The Reckless Cricket</title>
-    <desc lang="ms">Inspired by “Drunken Master”, this kung fu comedy features a bumbling martial artist creating a cricket-style fighting arts to fight and defeat the different martial artists who have beaten him before.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128190000 +0800" stop="20261128210000 +0800" channel="45.visionplus">
-    <title lang="ms">The Last Tempest</title>
-    <desc lang="ms">This sequel to The Empress Dowager continues the tale of Emperor Guangxu and Empress Dowager Cixi. Despite Guangxu's enthronement, his ability to rule effectively is overshadowed by the ever-present power of Cixi.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128210000 +0800" stop="20261128223000 +0800" channel="45.visionplus">
-    <title lang="ms">The Land Of Many Perfumes</title>
-    <desc lang="ms">Monk Tang San Zang, Monkey, Pigsy and Sha Wu Jing find themselves in Womanland, where women give birth to baby girls by drinking the magical spring water.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128223000 +0800" stop="20261129000500 +0800" channel="45.visionplus">
-    <title lang="ms">Melody Of Love</title>
-    <desc lang="ms">This delightful romance story tells the story of three doctors pursuing three beauties who play hard-to-get in the 'a-go-go' era of the 70s.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129000500 +0800" stop="20261129021000 +0800" channel="45.visionplus">
-    <title lang="ms">The Brave Archer</title>
-    <desc lang="ms">Guo Jing meets Huang Rong and they quickly fall in love. However, Ouyang Ke proposes to marry Huang Rong at the same time, so Huang's father sets up a duel for the two men to compete for her hand.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129021000 +0800" stop="20261129040000 +0800" channel="45.visionplus">
-    <title lang="ms">The Shepherd Girl</title>
-    <desc lang="ms">The Shepherd Girl, a heartwarming 1963 musical from Shaw Brothers! In this musical drama, Julie Yeh Feng stars as Hsiu Hsiu, a beautiful shepherd girl who falls in love with a handsome boatman named Liu Ta-lung</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129040000 +0800" stop="20261129053500 +0800" channel="45.visionplus">
-    <title lang="ms">Super Inframan</title>
-    <desc lang="ms">Transformed from a young laboratory researcher, the thunderbolt-fisted Inframan must battle Princess Dragon Mom who wakes up from hibernation to conquer the earth with her army of mutant monsters.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129053500 +0800" stop="20261129070000 +0800" channel="45.visionplus">
     <title lang="ms">The Bride From Hell</title>
     <desc lang="ms">The 70s idol Hsing Hui and Yon Fan star in this horror movie. Young business man marries pretty, young bride, never knowing that she carries the spirit and everything starts there.</desc>
@@ -3104,19 +2687,9 @@
     <desc lang="ms">David Chiang plays the 13th Prince, a powerful young fighter whose prestigious status provokes jealousy and a gruesome family feud.</desc>
     <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128072000 +0800" stop="20261128090000 +0800" channel="46.visionplus">
-    <title lang="ms">The Ultimate Duo</title>
-    <desc lang="ms">A trouble making veteran detective and a rich rookie detective who go on a work trip to Seoul to re-investigate a mysterious murder.</desc>
-    <icon src="https://www.visionplus.id/images/repository/638/526638-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128090000 +0800" stop="20261128110500 +0800" channel="46.visionplus">
     <title lang="ms">Life Is Beautiful</title>
     <desc lang="ms">Se-yeon, devoted her entire life to her family, suddenly learns she is gravely ill. Now she is determined to live for herself more than ever and looks for her first love with the help of her husband.</desc>
-    <icon src="https://www.visionplus.id/images/repository/698/28698-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128110500 +0800" stop="20261128123500 +0800" channel="46.visionplus">
-    <title lang="ms">Fist &amp; Furious</title>
-    <desc lang="ms">VJ Kuk-hyun is freelance reporter who has six sense of catching exclusive event. Gi-man is a detective who is living through trauma from losing his partner. With these two together, things are about to get ugly.</desc>
     <icon src="https://www.visionplus.id/images/repository/698/28698-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128123500 +0800" stop="20261128142000 +0800" channel="46.visionplus">
@@ -3124,43 +2697,14 @@
     <desc lang="ms">A mystery thriller about what happens when a detective finds out that a case he is working on resembles a novel while investigating the death of a best-selling author's husband.</desc>
     <icon src="https://www.visionplus.id/images/repository/698/28698-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128142000 +0800" stop="20261128160000 +0800" channel="46.visionplus">
-    <title lang="ms">The Ghost Game</title>
-    <desc lang="ms">A mystery horror film that depicts what happens when Ja-yeong, who has a secret from her past, and her school friends perform a necromancy ritual to summon ghosts.</desc>
-    <icon src="https://www.visionplus.id/images/repository/638/526638-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128160000 +0800" stop="20261128180000 +0800" channel="46.visionplus">
-    <title lang="ms">My Puppy (tvN Movies)</title>
-    <desc lang="ms">A groom-to-be sets off with his friend to finding a new owner for his puppy.</desc>
-    <icon src="https://www.visionplus.id/images/repository/974/627974-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128180000 +0800" stop="20261128194000 +0800" channel="46.visionplus">
     <title lang="ms">Escape</title>
     <desc lang="ms">Follows the struggles of a North Korean sergeant who is chased by a ruthless major after he defects.</desc>
     <icon src="https://www.visionplus.id/images/repository/698/28698-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128194000 +0800" stop="20261128220000 +0800" channel="46.visionplus">
-    <title lang="ms">The Witch: The Other One (tvN Movies)</title>
-    <desc lang="ms">After escaping from a secluded laboratory, a young girl with overwhelming power finds herself on the run from several mysterious organizations, seeking refuge with a woman and her younger brother.</desc>
-    <icon src="https://www.visionplus.id/images/repository/330/592330-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128220000 +0800" stop="20261129001000 +0800" channel="46.visionplus">
-    <title lang="ms">Best Friend (tvN Movies)</title>
-    <desc lang="ms">A leader of the opposition party in 1980s South Korea struggles to outwit the government who, unbeknownst to him, has placed a surveillance team in the house next door. Based on the life of Kim Dae-jung, the 8th President of South Korea.</desc>
-    <icon src="https://www.visionplus.id/images/repository/451/849451-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129001000 +0800" stop="20261129020500 +0800" channel="46.visionplus">
-    <title lang="ms">Ditto</title>
-    <desc lang="ms">A voice from the future echoes through an antique radio connects the two living 20 years apart and changed Yong's life forever.</desc>
-    <icon src="https://www.visionplus.id/images/repository/698/28698-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129020500 +0800" stop="20261129040500 +0800" channel="46.visionplus">
     <title lang="ms">I, The Executioner</title>
     <desc lang="ms">Rookie detective Park Sun Woo and Seo Do-Cheol, a veteran of the Violent Crimes Investigation Division team, chase after a serial killer who shakes up their world.</desc>
-    <icon src="https://www.visionplus.id/images/repository/698/28698-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129040500 +0800" stop="20261129060500 +0800" channel="46.visionplus">
-    <title lang="ms">The Childe</title>
     <icon src="https://www.visionplus.id/images/repository/698/28698-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129060500 +0800" stop="20261129075500 +0800" channel="46.visionplus">
@@ -3173,20 +2717,10 @@
     <desc lang="ms">A story about love and family based on the Song Family, who never have a peaceful day.</desc>
     <icon src="https://www.visionplus.id/images/repository/638/526638-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128070000 +0800" stop="20261128093000 +0800" channel="47.visionplus">
-    <title lang="ms">Madaari</title>
-    <desc lang="ms">When Nirmal loses his family in a disaster caused by government corruption, he embarks on a journey seeking accountability and revenge.</desc>
-    <icon src="https://www.visionplus.id/images/repository/268/76268-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128093000 +0800" stop="20261128100000 +0800" channel="47.visionplus">
     <title lang="ms">Song Fillers</title>
     <desc lang="ms">Enjoy Bollywood songs presented by Zee Bioskop!</desc>
     <icon src="https://www.visionplus.id/images/repository/268/76268-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128100000 +0800" stop="20261128130000 +0800" channel="47.visionplus">
-    <title lang="ms">Judgementall Hai Kya</title>
-    <desc lang="ms">Bobby, a dubbing artist who is haunted by a childhood trauma, rents out a portion of her house to Keshav and Rima. However, she repeatedly stalks the young couple and is suspicious of Keshav.</desc>
-    <icon src="https://www.visionplus.id/images/repository/407/58407-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128130000 +0800" stop="20261128160000 +0800" channel="47.visionplus">
     <title lang="ms">Gangubai Kathiawadi</title>
@@ -5109,386 +4643,6 @@
     <desc lang="ms">Rubble goes on paw-some adventures with a whole new crew of pups; the pups use awesome construction vehicles to build and repair things in the town of Builder Cove.</desc>
     <icon src="https://www.visionplus.id/images/repository/484/20484-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128080000 +0800" stop="20261128081500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 15</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128081500 +0800" stop="20261128083000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 16</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128083000 +0800" stop="20261128084500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 17</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128084500 +0800" stop="20261128090000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 18</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128090000 +0800" stop="20261128091500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 19</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128091500 +0800" stop="20261128093000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 20</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128093000 +0800" stop="20261128094500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 21</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128094500 +0800" stop="20261128100000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 22</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128100000 +0800" stop="20261128101500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 23</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128101500 +0800" stop="20261128103000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 24</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128103000 +0800" stop="20261128104500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 25</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128104500 +0800" stop="20261128110000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 26</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128110000 +0800" stop="20261128111500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 27</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128111500 +0800" stop="20261128113000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 28</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128113000 +0800" stop="20261128114500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 29</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128114500 +0800" stop="20261128120000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 30</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128120000 +0800" stop="20261128123000 +0800" channel="63.visionplus">
-    <title lang="ms">Splash And Bubbles S1, Ep 21</title>
-    <desc lang="ms">A group of fish explore the ocean, learning and making new friends along the way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128123000 +0800" stop="20261128130000 +0800" channel="63.visionplus">
-    <title lang="ms">Splash And Bubbles S1, Ep 22</title>
-    <desc lang="ms">A group of fish explore the ocean, learning and making new friends along the way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128130000 +0800" stop="20261128133000 +0800" channel="63.visionplus">
-    <title lang="ms">Splash And Bubbles S1, Ep 23</title>
-    <desc lang="ms">A group of fish explore the ocean, learning and making new friends along the way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128133000 +0800" stop="20261128140000 +0800" channel="63.visionplus">
-    <title lang="ms">Splash And Bubbles S1, Ep 24</title>
-    <desc lang="ms">A group of fish explore the ocean, learning and making new friends along the way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128140000 +0800" stop="20261128141500 +0800" channel="63.visionplus">
-    <title lang="ms">Counting With Paula S5, Ep 51</title>
-    <desc lang="ms">Counting with Paula is back for a 5th season following the exciting adventures of Paula, and her good friends Tim, Billy, Chalky and Calc as they explore new and exciting places from a Magical Garden to Outer Space! Their adventures involve applying math concepts to overcome obstacles along with social development skills embedded within storylines to make the show entertaining and educational.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128141500 +0800" stop="20261128143000 +0800" channel="63.visionplus">
-    <title lang="ms">Counting With Paula S5, Ep 52</title>
-    <desc lang="ms">Counting with Paula is back for a 5th season following the exciting adventures of Paula, and her good friends Tim, Billy, Chalky and Calc as they explore new and exciting places from a Magical Garden to Outer Space! Their adventures involve applying math concepts to overcome obstacles along with social development skills embedded within storylines to make the show entertaining and educational.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128143000 +0800" stop="20261128144500 +0800" channel="63.visionplus">
-    <title lang="ms">Counting With Paula S5, Ep 53</title>
-    <desc lang="ms">Counting with Paula is back for a 5th season following the exciting adventures of Paula, and her good friends Tim, Billy, Chalky and Calc as they explore new and exciting places from a Magical Garden to Outer Space! Their adventures involve applying math concepts to overcome obstacles along with social development skills embedded within storylines to make the show entertaining and educational.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128144500 +0800" stop="20261128150000 +0800" channel="63.visionplus">
-    <title lang="ms">Counting With Paula S5, Ep 54</title>
-    <desc lang="ms">Counting with Paula is back for a 5th season following the exciting adventures of Paula, and her good friends Tim, Billy, Chalky and Calc as they explore new and exciting places from a Magical Garden to Outer Space! Their adventures involve applying math concepts to overcome obstacles along with social development skills embedded within storylines to make the show entertaining and educational.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128150000 +0800" stop="20261128151500 +0800" channel="63.visionplus">
-    <title lang="ms">Counting With Paula S5, Ep 55</title>
-    <desc lang="ms">Counting with Paula is back for a 5th season following the exciting adventures of Paula, and her good friends Tim, Billy, Chalky and Calc as they explore new and exciting places from a Magical Garden to Outer Space! Their adventures involve applying math concepts to overcome obstacles along with social development skills embedded within storylines to make the show entertaining and educational.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128151500 +0800" stop="20261128153000 +0800" channel="63.visionplus">
-    <title lang="ms">Counting With Paula S5, Ep 56</title>
-    <desc lang="ms">Counting with Paula is back for a 5th season following the exciting adventures of Paula, and her good friends Tim, Billy, Chalky and Calc as they explore new and exciting places from a Magical Garden to Outer Space! Their adventures involve applying math concepts to overcome obstacles along with social development skills embedded within storylines to make the show entertaining and educational.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128153000 +0800" stop="20261128154500 +0800" channel="63.visionplus">
-    <title lang="ms">Counting With Paula S5, Ep 57</title>
-    <desc lang="ms">Counting with Paula is back for a 5th season following the exciting adventures of Paula, and her good friends Tim, Billy, Chalky and Calc as they explore new and exciting places from a Magical Garden to Outer Space! Their adventures involve applying math concepts to overcome obstacles along with social development skills embedded within storylines to make the show entertaining and educational.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128154500 +0800" stop="20261128160000 +0800" channel="63.visionplus">
-    <title lang="ms">Counting With Paula S5, Ep 58</title>
-    <desc lang="ms">Counting with Paula is back for a 5th season following the exciting adventures of Paula, and her good friends Tim, Billy, Chalky and Calc as they explore new and exciting places from a Magical Garden to Outer Space! Their adventures involve applying math concepts to overcome obstacles along with social development skills embedded within storylines to make the show entertaining and educational.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128160000 +0800" stop="20261128161500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 49</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128161500 +0800" stop="20261128163000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 50</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128163000 +0800" stop="20261128164500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 51</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128164500 +0800" stop="20261128170000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 52</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128170000 +0800" stop="20261128171500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 53</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128171500 +0800" stop="20261128173000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 54</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128173000 +0800" stop="20261128174500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 55</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128174500 +0800" stop="20261128180000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 56</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128180000 +0800" stop="20261128181500 +0800" channel="63.visionplus">
-    <title lang="ms">ZooMoo's Got Brains S1, Ep 8</title>
-    <desc lang="ms">Do you know a lot about animals? Then join us and test your animal knowledge on ZooMoo’s Got Brains a game show like no other!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128181500 +0800" stop="20261128183000 +0800" channel="63.visionplus">
-    <title lang="ms">ZooMoo's Got Brains S1, Ep 9</title>
-    <desc lang="ms">Calling all animal experts! Do you think you know everything about the creatures that share our planet? Put your knowledge to the test in the exciting game show, ZooMoo's Got Brains!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128183000 +0800" stop="20261128184500 +0800" channel="63.visionplus">
-    <title lang="ms">ZooMoo's Got Brains S1, Ep 10</title>
-    <desc lang="ms">Calling all animal experts! Do you think you know everything about the creatures that share our planet? Put your knowledge to the test in the exciting game show, ZooMoo's Got Brains!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128184500 +0800" stop="20261128190000 +0800" channel="63.visionplus">
-    <title lang="ms">ZooMoo's Got Brains S1, Ep 11</title>
-    <desc lang="ms">Calling all animal experts! Do you think you know everything about the creatures that share our planet? Put your knowledge to the test in the exciting game show, ZooMoo's Got Brains!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128190000 +0800" stop="20261128191500 +0800" channel="63.visionplus">
-    <title lang="ms">Animal All Stars S2, Ep 3</title>
-    <desc lang="ms">Join in the fun with the world’s craziest quiz that’s all about animals. When host Douglas Orang asks the questions, can you find the answers before our two teams of contestants? The fun facts fly fast and furious on Animal All Stars.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128191500 +0800" stop="20261128193000 +0800" channel="63.visionplus">
-    <title lang="ms">Animal All Stars S2, Ep 4</title>
-    <desc lang="ms">Join in the fun with the world’s craziest quiz that’s all about animals. When host Douglas Orang asks the questions, can you find the answers before our two teams of contestants? The fun facts fly fast and furious on Animal All Stars.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128193000 +0800" stop="20261128194500 +0800" channel="63.visionplus">
-    <title lang="ms">Animal All Stars S2, Ep 5</title>
-    <desc lang="ms">Join in the fun with the world’s craziest quiz that’s all about animals. When host Douglas Orang asks the questions, can you find the answers before our two teams of contestants? The fun facts fly fast and furious on Animal All Stars.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128194500 +0800" stop="20261128200000 +0800" channel="63.visionplus">
-    <title lang="ms">Animal All Stars S2, Ep 6</title>
-    <desc lang="ms">Join in the fun with the world’s craziest quiz that’s all about animals. When host Douglas Orang asks the questions, can you find the answers before our two teams of contestants? The fun facts fly fast and furious on Animal All Stars.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128200000 +0800" stop="20261128203000 +0800" channel="63.visionplus">
-    <title lang="ms">Miss Spider S1, Ep 17</title>
-    <desc lang="ms">A young green spider named Squirt - one of the many children of the caring arachnid, Miss Spider - experiences life from a bug's perspective.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128203000 +0800" stop="20261128210000 +0800" channel="63.visionplus">
-    <title lang="ms">Miss Spider S1, Ep 18</title>
-    <desc lang="ms">A young green spider named Squirt - one of the many children of the caring arachnid, Miss Spider - experiences life from a bug's perspective.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128210000 +0800" stop="20261128211500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 15</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128211500 +0800" stop="20261128213000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 16</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128213000 +0800" stop="20261128214500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 17</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128214500 +0800" stop="20261128220000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 18</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128220000 +0800" stop="20261128221500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 19</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128221500 +0800" stop="20261128223000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 20</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128223000 +0800" stop="20261128224500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 21</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128224500 +0800" stop="20261128230000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 22</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128230000 +0800" stop="20261128231500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 23</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128231500 +0800" stop="20261128233000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 24</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128233000 +0800" stop="20261128234500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 25</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128234500 +0800" stop="20261129000000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 26</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129000000 +0800" stop="20261129001500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 27</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129001500 +0800" stop="20261129003000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 28</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129003000 +0800" stop="20261129004500 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 29</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129004500 +0800" stop="20261129010000 +0800" channel="63.visionplus">
-    <title lang="ms">Jelly Jamm S1, Ep 30</title>
-    <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129010000 +0800" stop="20261129013000 +0800" channel="63.visionplus">
-    <title lang="ms">Miss Spider S1, Ep 17</title>
-    <desc lang="ms">A young green spider named Squirt - one of the many children of the caring arachnid, Miss Spider - experiences life from a bug's perspective.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129013000 +0800" stop="20261129020000 +0800" channel="63.visionplus">
-    <title lang="ms">Miss Spider S1, Ep 18</title>
-    <desc lang="ms">A young green spider named Squirt - one of the many children of the caring arachnid, Miss Spider - experiences life from a bug's perspective.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129020000 +0800" stop="20261129021500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 49</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129021500 +0800" stop="20261129023000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 50</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129023000 +0800" stop="20261129024500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 51</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129024500 +0800" stop="20261129030000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 52</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129030000 +0800" stop="20261129031500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 53</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129031500 +0800" stop="20261129033000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 54</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129033000 +0800" stop="20261129034500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 55</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129034500 +0800" stop="20261129040000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Wildlife Ranger S1, Ep 56</title>
-    <desc lang="ms">Junior Wildlife Rangers, Leo and Katie, along with their pet dog, Hero, team up with a local animal welfare agency to rescue and protect the wildlife in Singapore’s very own concrete jungle.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129040000 +0800" stop="20261129043000 +0800" channel="63.visionplus">
-    <title lang="ms">Splash And Bubbles S1, Ep 21</title>
-    <desc lang="ms">A group of fish explore the ocean, learning and making new friends along the way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129043000 +0800" stop="20261129050000 +0800" channel="63.visionplus">
-    <title lang="ms">Splash And Bubbles S1, Ep 22</title>
-    <desc lang="ms">A group of fish explore the ocean, learning and making new friends along the way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129050000 +0800" stop="20261129053000 +0800" channel="63.visionplus">
-    <title lang="ms">Splash And Bubbles S1, Ep 23</title>
-    <desc lang="ms">A group of fish explore the ocean, learning and making new friends along the way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129053000 +0800" stop="20261129060000 +0800" channel="63.visionplus">
-    <title lang="ms">Splash And Bubbles S1, Ep 24</title>
-    <desc lang="ms">A group of fish explore the ocean, learning and making new friends along the way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129060000 +0800" stop="20261129061500 +0800" channel="63.visionplus">
     <title lang="ms">ZooMoo's Got Brains S1, Ep 12</title>
     <desc lang="ms">Calling all animal experts! Do you think you know everything about the creatures that share our planet? Put your knowledge to the test in the exciting game show, ZooMoo's Got Brains!</desc>
@@ -5794,26 +4948,6 @@
     <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
     <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128083000 +0800" stop="20261128090000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 6</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128090000 +0800" stop="20261128093000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 7</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128093000 +0800" stop="20261128100000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 8</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128100000 +0800" stop="20261128103000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 9</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128103000 +0800" stop="20261128110000 +0800" channel="65.visionplus">
     <title lang="ms">Fruits Basket S1, Ep 25</title>
     <desc lang="ms">After Tohru is taken in by the Soma family, she learns that twelve family members transform involuntarily into animals of the Chinese zodiac and helps them deal with the emotional pain caused by the transformations.</desc>
@@ -5854,21 +4988,6 @@
     <desc lang="ms">Living in a fairy tale may seem like a dream, but for this young heroine it is more like a nightmare.</desc>
     <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128143000 +0800" stop="20261128150000 +0800" channel="65.visionplus">
-    <title lang="ms">Witch Watch, Ep 16</title>
-    <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
-    <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128150000 +0800" stop="20261128153000 +0800" channel="65.visionplus">
-    <title lang="ms">Witch Watch, Ep 17</title>
-    <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
-    <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128153000 +0800" stop="20261128160000 +0800" channel="65.visionplus">
-    <title lang="ms">Witch Watch, Ep 18</title>
-    <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
-    <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128160000 +0800" stop="20261128163000 +0800" channel="65.visionplus">
     <title lang="ms">Witch Watch, Ep 19</title>
     <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
@@ -5892,26 +5011,6 @@
   <programme start="20261128180000 +0800" stop="20261128183000 +0800" channel="65.visionplus">
     <title lang="ms">Teasing Master... S3, Ep 6</title>
     <desc lang="ms">If you blush, you lose. Nishikata has been teased mercilessly by Takagi and always winds up blushing! But he vows to one day get back at her.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128183000 +0800" stop="20261128190000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 6</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128190000 +0800" stop="20261128193000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 7</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128193000 +0800" stop="20261128200000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 8</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128200000 +0800" stop="20261128203000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 9</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
     <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128203000 +0800" stop="20261128210000 +0800" channel="65.visionplus">
@@ -5954,21 +5053,6 @@
     <desc lang="ms">Living in a fairy tale may seem like a dream, but for this young heroine it is more like a nightmare.</desc>
     <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261129003000 +0800" stop="20261129010000 +0800" channel="65.visionplus">
-    <title lang="ms">Witch Watch, Ep 16</title>
-    <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
-    <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129010000 +0800" stop="20261129013000 +0800" channel="65.visionplus">
-    <title lang="ms">Witch Watch, Ep 17</title>
-    <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
-    <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129013000 +0800" stop="20261129020000 +0800" channel="65.visionplus">
-    <title lang="ms">Witch Watch, Ep 18</title>
-    <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
-    <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129020000 +0800" stop="20261129023000 +0800" channel="65.visionplus">
     <title lang="ms">Witch Watch, Ep 19</title>
     <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
@@ -5978,26 +5062,6 @@
     <title lang="ms">Witch Watch, Ep 20</title>
     <desc lang="ms">A dire prophecy hangs over the young witch Nico. Can her childhood friend Morihito keep her safe or will Nico's out-of-control magic get in the way?</desc>
     <icon src="https://www.visionplus.id/images/repository/738/526738-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129030000 +0800" stop="20261129033000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 6</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129033000 +0800" stop="20261129040000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 7</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129040000 +0800" stop="20261129043000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 8</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129043000 +0800" stop="20261129050000 +0800" channel="65.visionplus">
-    <title lang="ms">Oshi No Ko, Ep 9</title>
-    <desc lang="ms">A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.</desc>
-    <icon src="https://www.visionplus.id/images/repository/104/78104-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129050000 +0800" stop="20261129053000 +0800" channel="65.visionplus">
     <title lang="ms">Why Raeliana Ended Up..., Ep 6</title>
@@ -6057,16 +5121,6 @@
     <title lang="ms">Boss Baby: Back In Business</title>
     <desc lang="ms">With a little help from his brother and accomplice, Tim, Boss Baby tries to balance family life with his job at Baby Corp headquarters.</desc>
     <icon src="https://www.visionplus.id/images/repository/895/697895-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128103500 +0800" stop="20261128110000 +0800" channel="67.visionplus">
-    <title lang="ms">Dragons: Race To The Edge (DreamWorks)</title>
-    <desc lang="ms">Unlock the secrets of the Dragon Eye and come face to face with more dragons than anyone has ever imagined as Hiccup, Toothless and the Dragon Riders soar to the edge of adventure.</desc>
-    <icon src="https://www.visionplus.id/images/repository/604/838604-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128110000 +0800" stop="20261128112500 +0800" channel="67.visionplus">
-    <title lang="ms">Dawn Of The Croods (DreamWorks)</title>
-    <desc lang="ms">Eep, Grug, Thunk, Ugga, Sandy and Gran are back. Follow them as they meet new friends, outrun new creatures and encounter "firsts" the world has never seen - such as school, slumber parties, hiccups and elections.</desc>
-    <icon src="https://www.visionplus.id/images/repository/480/844480-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128112500 +0800" stop="20261128115000 +0800" channel="67.visionplus">
     <title lang="ms">Trolls: The Beat Goes On!</title>
@@ -6321,19 +5375,9 @@
     <desc lang="ms">Steve Harvey hosts two families competing to guess survey answers. Players face off to pass or play, and the winning team advances to a bonus round for a chance to earn extra cash.</desc>
     <icon src="https://www.visionplus.id/images/repository/591/612591-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128100000 +0800" stop="20261128120000 +0800" channel="68.visionplus">
-    <title lang="ms">American Idol 2026: Top 11</title>
-    <desc lang="ms">The Top 11 contestants take the stage to perform iconic hits, showcasing their vocal talents as they compete for a place in the next round of American Idol.</desc>
-    <icon src="https://www.visionplus.id/images/repository/591/612591-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128120000 +0800" stop="20261128123000 +0800" channel="68.visionplus">
     <title lang="ms">Entertainment Tonight</title>
     <desc lang="ms">The foremost authority on breaking entertainment news since its debut, ENTERTAINMENT TONIGHT is the No. 1 syndicated entertainment newsmagazine in the world.</desc>
-    <icon src="https://www.visionplus.id/images/repository/591/612591-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128123000 +0800" stop="20261128133000 +0800" channel="68.visionplus">
-    <title lang="ms">Hell's Kitchen S25: Revenge</title>
-    <desc lang="ms">In this special episode, the chefs celebrate America's 250th anniversary through a five-dome challenge. One team heads to Boston for a sailing experience, while the other prepares bread. Both teams face a difficult dinner service that leads to multiple eliminations.</desc>
     <icon src="https://www.visionplus.id/images/repository/591/612591-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128133000 +0800" stop="20261128150000 +0800" channel="68.visionplus">
@@ -6366,11 +5410,6 @@
     <desc lang="ms">The foremost authority on breaking entertainment news since its debut, ENTERTAINMENT TONIGHT is the No. 1 syndicated entertainment newsmagazine in the world.</desc>
     <icon src="https://www.visionplus.id/images/repository/591/612591-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128200000 +0800" stop="20261128210000 +0800" channel="68.visionplus">
-    <title lang="ms">Hell's Kitchen S25: Thumb-Thing (Hits Now)</title>
-    <desc lang="ms">The red team gains a new member, while a nasty cut puts another chef's spot in "Hell's Kitchen" at serious risk.</desc>
-    <icon src="https://www.visionplus.id/images/repository/904/849904-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128210000 +0800" stop="20261128220000 +0800" channel="68.visionplus">
     <title lang="ms">Sheriff Country S2: Maria</title>
     <desc lang="ms">As a dangerous manhunt intensifies across Deadwater, Mickey races against time to protect vulnerable lives while long-buried family wounds force her to confront the past.</desc>
@@ -6394,11 +5433,6 @@
   <programme start="20261129000000 +0800" stop="20261129010000 +0800" channel="68.visionplus">
     <title lang="ms">MasterChef S16: Auditions</title>
     <desc lang="ms">GLOBAL GAUNTLET - Eight home cooks kick off the audition rounds inspired by Europe, as flavors and traditions from across the continent take center stage.</desc>
-    <icon src="https://www.visionplus.id/images/repository/591/612591-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129010000 +0800" stop="20261129020000 +0800" channel="68.visionplus">
-    <title lang="ms">Shark Tank S18, Ep 2</title>
-    <desc lang="ms">In its 18th season, aspiring entrepreneurs present their business ideas and products to a panel of experienced investors known as the Sharks. They must convince the investors to fund their ventures and help grow their businesses.</desc>
     <icon src="https://www.visionplus.id/images/repository/591/612591-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129020000 +0800" stop="20261129030000 +0800" channel="68.visionplus">
@@ -6521,14 +5555,6 @@
     <title lang="ms">Road To Kilau Raya: Magical</title>
     <icon src="https://www.visionplus.id/images/repository/422/526422-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128074000 +0800" stop="20261128084000 +0800" channel="73.visionplus">
-    <title lang="ms">Walking Through Village, Ep 5</title>
-    <desc lang="ms">Actor Gu Bon-seung shows the warmth and purity of life in the village along the river, and presents how new history was made and became one's memory.</desc>
-  </programme>
-  <programme start="20261128084000 +0800" stop="20261128090000 +0800" channel="73.visionplus">
-    <title lang="ms">You Can Cook, Sam Kim, Ep 6</title>
-    <desc lang="ms">Star chef Sam Kim will teach you how to make all kinds of delicious dishes, from Italian pasta, Spanish food to desserts! Follow his easy recipes and enjoy cooking!</desc>
-  </programme>
   <programme start="20261128090000 +0800" stop="20261128100000 +0800" channel="73.visionplus">
     <title lang="ms">The Ordinary Jackpot, Ep 1</title>
     <desc lang="ms">Kong Eun Tae, a typical sales employee who can be found anywhere, wins the first prize in the lottery of his dreams. After-tax winnings of 1.3 billion won. It's a lot of money, but is it enough to turn your life around?</desc>
@@ -6559,10 +5585,6 @@
     <desc lang="ms">A spinoff of “GBRB Spinoff: Cafeteria Operation,” where the KKPP Food employees successfully completed their missions and earned the chance to go abroad for an insight trip to help the company grow.</desc>
     <icon src="https://www.visionplus.id/images/repository/746/526746-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128180000 +0800" stop="20261128182000 +0800" channel="73.visionplus">
-    <title lang="ms">You Can Cook, Sam Kim, Ep 6</title>
-    <desc lang="ms">Star chef Sam Kim will teach you how to make all kinds of delicious dishes, from Italian pasta, Spanish food to desserts! Follow his easy recipes and enjoy cooking!</desc>
-  </programme>
   <programme start="20261128182000 +0800" stop="20261128184000 +0800" channel="73.visionplus">
     <title lang="ms">You Can Cook, Sam Kim, Ep 7</title>
     <desc lang="ms">Star chef Sam Kim will teach you how to make all kinds of delicious dishes, from Italian pasta, Spanish food to desserts! Follow his easy recipes and enjoy cooking!</desc>
@@ -6577,24 +5599,10 @@
     <desc lang="ms">Follows a woman who has decided to fall in love and meets two men with different charms on a blind date, and discovers the true meaning of love. Lee Ui Yeong is the representative of the hotel purchasing team.</desc>
     <icon src="https://www.visionplus.id/images/repository/746/526746-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128211500 +0800" stop="20261128231500 +0800" channel="73.visionplus">
-    <title lang="ms">Undercover Chef: Friends, Ep 4 (tvN)</title>
-    <desc lang="ms">Undercover Chef: Friends follows Korean chefs welcoming their former colleagues from Italy and China. Together, they explore Korean kitchens, discover local dishes, and strengthen friendships through cultural and culinary exchanges.</desc>
-    <icon src="https://www.visionplus.id/images/repository/279/849279-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128231500 +0800" stop="20261129005000 +0800" channel="73.visionplus">
-    <title lang="ms">Painfully Delicious!, Ep 3</title>
-    <desc lang="ms">Three chefs, joined by their manager and assistant, travel to Hong Kong for inspiration. In this cultural crossroads, they meet remarkable people, discover new stories, and create fresh recipes for life.</desc>
-    <icon src="https://www.visionplus.id/images/repository/746/526746-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129005000 +0800" stop="20261129030000 +0800" channel="73.visionplus">
     <title lang="ms">Europe Outside: Italy, Ep 6</title>
     <desc lang="ms">In the new season, camping expert Ra Mi Ran is joined by Kwak Sun Young, Lee Joo Bin, and Lee Se Young, as they leave for the Adriatic Sea.</desc>
     <icon src="https://www.visionplus.id/images/repository/746/526746-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129030000 +0800" stop="20261129032000 +0800" channel="73.visionplus">
-    <title lang="ms">You Can Cook, Sam Kim, Ep 6</title>
-    <desc lang="ms">Star chef Sam Kim will teach you how to make all kinds of delicious dishes, from Italian pasta, Spanish food to desserts! Follow his easy recipes and enjoy cooking!</desc>
   </programme>
   <programme start="20261129032000 +0800" stop="20261129044000 +0800" channel="73.visionplus">
     <title lang="ms">Sixth Sense: B-Side, Ep 8</title>
@@ -6606,19 +5614,10 @@
     <desc lang="ms">Each journey exploring trending SNS destinations hides a fake place created by the production team! Join the 'Sixth Sensers' for a brand-new season and distinguish the fake from the real.</desc>
     <icon src="https://www.visionplus.id/images/repository/746/526746-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261129060000 +0800" stop="20261129062000 +0800" channel="73.visionplus">
-    <title lang="ms">You Can Cook, Sam Kim, Ep 6</title>
-    <desc lang="ms">Star chef Sam Kim will teach you how to make all kinds of delicious dishes, from Italian pasta, Spanish food to desserts! Follow his easy recipes and enjoy cooking!</desc>
-  </programme>
   <programme start="20261129062000 +0800" stop="20261129083000 +0800" channel="73.visionplus">
     <title lang="ms">Europe Outside: Italy, Ep 6</title>
     <desc lang="ms">In the new season, camping expert Ra Mi Ran is joined by Kwak Sun Young, Lee Joo Bin, and Lee Se Young, as they leave for the Adriatic Sea.</desc>
     <icon src="https://www.visionplus.id/images/repository/746/526746-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128064000 +0800" stop="20261128084500 +0800" channel="75.visionplus">
-    <title lang="ms">Iron Squad W, Ep 11</title>
-    <desc lang="ms">This time, it's not the male soldiers, but the female soldiers! A military survival program where the best female reserve soldiers form a team and fight for the honor of their unit.</desc>
-    <icon src="https://www.visionplus.id/images/repository/329/20329-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128084500 +0800" stop="20261128101000 +0800" channel="75.visionplus">
     <title lang="ms">Detective Dee: The Ghosts In...</title>
@@ -6630,20 +5629,10 @@
     <desc lang="ms">When expert hacker Tara tries to stop a powerful, sentient A.I. as it takes over the world's military, the A.I. marks her as a terrorist that must be exterminated.</desc>
     <icon src="https://www.visionplus.id/images/repository/541/526541-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128114500 +0800" stop="20261128130000 +0800" channel="75.visionplus">
-    <title lang="ms">Wu Song Vs Ximen Qing</title>
-    <desc lang="ms">Wu Song finds out about his sister-in-law's affair with a rich man, Ximen Qing. Qing sets Song up and have him exiled for a year, during which his hapless brother is murdered and cremated. When Song finally returns home, he takes the case to court but the judge brushes it aside and closes it abruptly. Can Song finally avenge his brother's death?</desc>
-    <icon src="https://www.visionplus.id/images/repository/634/745634-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128130000 +0800" stop="20261128144000 +0800" channel="75.visionplus">
     <title lang="ms">Detective Dee's Seven Deadly...</title>
     <desc lang="ms">Detective Dee is forced to defend himself against the accusations of Empress Wu while investigating a crime spree.</desc>
     <icon src="https://www.visionplus.id/images/repository/974/780974-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128144000 +0800" stop="20261128164500 +0800" channel="75.visionplus">
-    <title lang="ms">Iron Squad W, Ep 11</title>
-    <desc lang="ms">This time, it's not the male soldiers, but the female soldiers! A military survival program where the best female reserve soldiers form a team and fight for the honor of their unit.</desc>
-    <icon src="https://www.visionplus.id/images/repository/329/20329-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128164500 +0800" stop="20261128181000 +0800" channel="75.visionplus">
     <title lang="ms">Detective Dee: The Ghosts In...</title>
@@ -6654,16 +5643,6 @@
     <title lang="ms">Robot Apocalypse</title>
     <desc lang="ms">When expert hacker Tara tries to stop a powerful, sentient A.I. as it takes over the world's military, the A.I. marks her as a terrorist that must be exterminated.</desc>
     <icon src="https://www.visionplus.id/images/repository/541/526541-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128194500 +0800" stop="20261128210000 +0800" channel="75.visionplus">
-    <title lang="ms">Wu Song Vs Ximen Qing (KIX)</title>
-    <desc lang="ms">Wu Song finds out about his sister-in-law's affair with a rich man, Ximen Qing. Qing sets Song up and have him exiled for a year, during which his hapless brother is murdered and cremated. When Song finally returns home, he takes the case to court but the judge brushes it aside and closes it abruptly. Can Song finally avenge his brother's death?</desc>
-    <icon src="https://www.visionplus.id/images/repository/541/839541-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128210000 +0800" stop="20261128223000 +0800" channel="75.visionplus">
-    <title lang="ms">Fong Sai-Yuk: Return Of Heroes (KIX)</title>
-    <desc lang="ms">Movie tells about Fang Shi Yu who gave up personal grievances for the people of the world to live and work in peace and contentment.</desc>
-    <icon src="https://www.visionplus.id/images/repository/652/849652-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128223000 +0800" stop="20261129003500 +0800" channel="75.visionplus">
     <title lang="ms">Iron Squad W, Ep 12</title>
@@ -6975,26 +5954,6 @@
     <desc lang="ms">Design is fun! Design feels good! Cutting-edge images and music guide children to enjoy exploring the ideas and tweaks in the designs all around us.</desc>
     <icon src="https://www.visionplus.id/images/repository/978/77978-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128080000 +0800" stop="20261128090000 +0800" channel="77.visionplus">
-    <title lang="ms">Law &amp; Order: SVU S12, Ep 21</title>
-    <desc lang="ms">Detectives Stabler and Benson's suspicions arise when a teenage Jane Doe takes on two identities.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128090000 +0800" stop="20261128100000 +0800" channel="77.visionplus">
-    <title lang="ms">Beverly Hills 90210 S1, Ep 13</title>
-    <desc lang="ms">Follows the lives of a group of friends living in the wealthy and privileged Beverly Hills area of Los Angeles, California as they transition from high school and into college and then into the adult world.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128100000 +0800" stop="20261128110000 +0800" channel="77.visionplus">
-    <title lang="ms">T. J. Hooker S2, Ep 4</title>
-    <desc lang="ms">The weekly adventures of tough-as-nails veteran police officer Sgt. T.J. Hooker, who rides the beat with his rookie partner Vince Romano.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128110000 +0800" stop="20261128120000 +0800" channel="77.visionplus">
-    <title lang="ms">T. J. Hooker S2, Ep 5</title>
-    <desc lang="ms">The weekly adventures of tough-as-nails veteran police officer Sgt. T.J. Hooker, who rides the beat with his rookie partner Vince Romano.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128120000 +0800" stop="20261128123000 +0800" channel="77.visionplus">
     <title lang="ms">Bewitched S6, Ep 1</title>
     <desc lang="ms">Samantha and Darrin face more humorous challenges in their magical-human marriage, as little Tabitha begins to show signs of her own growing witch powers.</desc>
@@ -7020,24 +5979,9 @@
     <desc lang="ms">Samantha and Darrin face more humorous challenges in their magical-human marriage, as little Tabitha begins to show signs of her own growing witch powers.</desc>
     <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128143000 +0800" stop="20261128153000 +0800" channel="77.visionplus">
-    <title lang="ms">Law &amp; Order: SVU S12, Ep 20</title>
-    <desc lang="ms">Detectives Stabler and Benson's suspicions arise when a teenage Jane Doe takes on two identities.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128153000 +0800" stop="20261128163000 +0800" channel="77.visionplus">
-    <title lang="ms">Law &amp; Order: SVU S12, Ep 21</title>
-    <desc lang="ms">Detectives Stabler and Benson's suspicions arise when a teenage Jane Doe takes on two identities.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128163000 +0800" stop="20261128173000 +0800" channel="77.visionplus">
     <title lang="ms">Law &amp; Order: SVU S12, Ep 22</title>
     <desc lang="ms">Detectives Stabler and Benson's suspicions arise when a teenage Jane Doe takes on two identities.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128173000 +0800" stop="20261128183000 +0800" channel="77.visionplus">
-    <title lang="ms">Beverly Hills 90210 S1, Ep 13</title>
-    <desc lang="ms">Follows the lives of a group of friends living in the wealthy and privileged Beverly Hills area of Los Angeles, California as they transition from high school and into college and then into the adult world.</desc>
     <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128183000 +0800" stop="20261128193000 +0800" channel="77.visionplus">
@@ -7048,16 +5992,6 @@
   <programme start="20261128193000 +0800" stop="20261128203000 +0800" channel="77.visionplus">
     <title lang="ms">Beverly Hills 90210 S1, Ep 15</title>
     <desc lang="ms">Follows the lives of a group of friends living in the wealthy and privileged Beverly Hills area of Los Angeles, California as they transition from high school and into college and then into the adult world.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128203000 +0800" stop="20261128213000 +0800" channel="77.visionplus">
-    <title lang="ms">Murder, She Wrote S10, Ep 15</title>
-    <desc lang="ms">Mystery writer Jessica Fletcher (Angela Lansbury) continues solving murders in her spare time in the wildly popular television series.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128213000 +0800" stop="20261128223000 +0800" channel="77.visionplus">
-    <title lang="ms">Murder, She Wrote S10, Ep 16</title>
-    <desc lang="ms">Mystery writer Jessica Fletcher (Angela Lansbury) continues solving murders in her spare time in the wildly popular television series.</desc>
     <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128223000 +0800" stop="20261128230000 +0800" channel="77.visionplus">
@@ -7085,36 +6019,6 @@
     <desc lang="ms">Jeannie and Tony are married, but their domestic life is full of magical mishaps. Jeannie's quirky spells keep causing trouble, while Tony struggles to keep their secret hidden.</desc>
     <icon src="https://www.visionplus.id/images/repository/517/20517-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261129010000 +0800" stop="20261129013000 +0800" channel="77.visionplus">
-    <title lang="ms">Married With Children S5, Ep 7</title>
-    <desc lang="ms">Al is the quintessential working class dad. Peggy, his wife, always wants more from him. With their children, they go through the highs and lows of ordinary life.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129013000 +0800" stop="20261129020000 +0800" channel="77.visionplus">
-    <title lang="ms">Married With Children S5, Ep 8</title>
-    <desc lang="ms">Al is the quintessential working class dad. Peggy, his wife, always wants more from him. With their children, they go through the highs and lows of ordinary life.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129020000 +0800" stop="20261129030000 +0800" channel="77.visionplus">
-    <title lang="ms">Xena: Warrior... S2, Ep 1</title>
-    <desc lang="ms">Xena, a mighty Warrior Princess with a dark past, sets out to redeem herself. She is joined by small town bard, Gabrielle. Together they journey the ancient world and fight for the greater good against ruthless Warlords and Gods.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129030000 +0800" stop="20261129040000 +0800" channel="77.visionplus">
-    <title lang="ms">Xena: Warrior... S2, Ep 2</title>
-    <desc lang="ms">Xena, a mighty Warrior Princess with a dark past, sets out to redeem herself. She is joined by small town bard, Gabrielle. Together they journey the ancient world and fight for the greater good against ruthless Warlords and Gods.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129040000 +0800" stop="20261129050000 +0800" channel="77.visionplus">
-    <title lang="ms">Xena: Warrior... S2, Ep 3</title>
-    <desc lang="ms">Xena, a mighty Warrior Princess with a dark past, sets out to redeem herself. She is joined by small town bard, Gabrielle. Together they journey the ancient world and fight for the greater good against ruthless Warlords and Gods.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129050000 +0800" stop="20261129060000 +0800" channel="77.visionplus">
-    <title lang="ms">Xena: Warrior... S2, Ep 4</title>
-    <desc lang="ms">Xena, a mighty Warrior Princess with a dark past, sets out to redeem herself. She is joined by small town bard, Gabrielle. Together they journey the ancient world and fight for the greater good against ruthless Warlords and Gods.</desc>
-    <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129060000 +0800" stop="20261129070000 +0800" channel="77.visionplus">
     <title lang="ms">Murder, She Wrote S10, Ep 17</title>
     <desc lang="ms">Mystery writer Jessica Fletcher (Angela Lansbury) continues solving murders in her spare time in the wildly popular television series.</desc>
@@ -7125,115 +6029,15 @@
     <desc lang="ms">Detectives Stabler and Benson's suspicions arise when a teenage Jane Doe takes on two identities.</desc>
     <icon src="https://www.visionplus.id/images/repository/765/526765-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128073000 +0800" stop="20261128081500 +0800" channel="79.visionplus">
-    <title lang="ms">FBI: Most Wanted S6, Ep 18</title>
-    <desc lang="ms">The Fugitive Task Force investigates a string of gruesome killings after a detective is brutally murdered.</desc>
-    <icon src="https://www.visionplus.id/images/repository/200/10200-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128081500 +0800" stop="20261128090500 +0800" channel="79.visionplus">
-    <title lang="ms">FBI: Most Wanted S6, Ep 19</title>
-    <desc lang="ms">The Fugitive Task Force investigates a string of gruesome killings after a detective is brutally murdered.</desc>
-    <icon src="https://www.visionplus.id/images/repository/200/10200-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128090500 +0800" stop="20261128110000 +0800" channel="79.visionplus">
-    <title lang="ms">M3gan</title>
-    <desc lang="ms">When robotics engineer Gemma becomes the guardian of her orphaned niece, Cady, she thinks her new invention, a robotic AI, will be a good companion. However, M3GAN begins to behave in unexpected and shocking ways.</desc>
-    <icon src="https://www.visionplus.id/images/repository/562/650562-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128110000 +0800" stop="20261128115500 +0800" channel="79.visionplus">
-    <title lang="ms">Hudson &amp; Rex S6, Ep 6</title>
-    <desc lang="ms">Charlie and Rex investigate the murder of a wealthy man who leaves only his three dogs to his estranged and secretive friends who expected his fortune.</desc>
-    <icon src="https://www.visionplus.id/images/repository/200/10200-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128115500 +0800" stop="20261128125000 +0800" channel="79.visionplus">
-    <title lang="ms">Hudson &amp; Rex S6, Ep 7</title>
-    <desc lang="ms">An instructor at a prestigious Ballet School dies mysteriously and Charlie and Rex discover he has ties to Russian spies.</desc>
-    <icon src="https://www.visionplus.id/images/repository/200/10200-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128125000 +0800" stop="20261128134500 +0800" channel="79.visionplus">
-    <title lang="ms">Hudson &amp; Rex S6, Ep 8</title>
-    <desc lang="ms">When a police officer is killed in the nightlife district, the case narrows on a group of Navy officers visiting from a ship led by Charlie’s father, Commander Edward Hudson.</desc>
-    <icon src="https://www.visionplus.id/images/repository/200/10200-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128134500 +0800" stop="20261128144000 +0800" channel="79.visionplus">
-    <title lang="ms">Private Eyes S1, Ep 2</title>
-    <desc lang="ms">Former professional hockey player Matt Shade partners with private eye Angie Everett to solve crimes around Toronto.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128144000 +0800" stop="20261128153500 +0800" channel="79.visionplus">
-    <title lang="ms">Private Eyes S1, Ep 3</title>
-    <desc lang="ms">Former professional hockey player Matt Shade partners with private eye Angie Everett to solve crimes around Toronto.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128153500 +0800" stop="20261128163000 +0800" channel="79.visionplus">
-    <title lang="ms">Private Eyes S1, Ep 4</title>
-    <desc lang="ms">Former professional hockey player Matt Shade partners with private eye Angie Everett to solve crimes around Toronto.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128163000 +0800" stop="20261128172500 +0800" channel="79.visionplus">
-    <title lang="ms">Elsbeth S3, Ep 4</title>
-    <desc lang="ms">Emmy Award winner Carrie Preston returns as Elsbeth Tascioni, a brilliant but unconventional attorney working with the NYPD to solve high-profile murders using her sharp intuition. Season 3 brings fresh cases, new faces, and unexpected challenges for Elsbeth and Captain C.W. Wagner.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128172500 +0800" stop="20261128181500 +0800" channel="79.visionplus">
-    <title lang="ms">Elsbeth S3, Ep 5</title>
-    <desc lang="ms">Emmy Award winner Carrie Preston returns as Elsbeth Tascioni, a brilliant but unconventional attorney working with the NYPD to solve high-profile murders using her sharp intuition. Season 3 brings fresh cases, new faces, and unexpected challenges for Elsbeth and Captain C.W. Wagner.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128181500 +0800" stop="20261128191000 +0800" channel="79.visionplus">
     <title lang="ms">Elsbeth S3, Ep 6</title>
     <desc lang="ms">Emmy Award winner Carrie Preston returns as Elsbeth Tascioni, a brilliant but unconventional attorney working with the NYPD to solve high-profile murders using her sharp intuition. Season 3 brings fresh cases, new faces, and unexpected challenges for Elsbeth and Captain C.W. Wagner.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128191000 +0800" stop="20261128200500 +0800" channel="79.visionplus">
-    <title lang="ms">NCIS: Origins S2, Ep 1</title>
-    <desc lang="ms">Follows a young Leroy Jethro Gibbs as he starts his career as part of the Naval Investigative Service operating out of Camp Pendleton.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128200500 +0800" stop="20261128205500 +0800" channel="79.visionplus">
-    <title lang="ms">NCIS: Origins S2, Ep 2</title>
-    <desc lang="ms">Follows a young Leroy Jethro Gibbs as he starts his career as part of the Naval Investigative Service operating out of Camp Pendleton.</desc>
     <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128205500 +0800" stop="20261128214500 +0800" channel="79.visionplus">
     <title lang="ms">NCIS: Origins S2, Ep 3</title>
     <desc lang="ms">Follows a young Leroy Jethro Gibbs as he starts his career as part of the Naval Investigative Service operating out of Camp Pendleton.</desc>
     <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128214500 +0800" stop="20261128224000 +0800" channel="79.visionplus">
-    <title lang="ms">Private Eyes S1, Ep 2</title>
-    <desc lang="ms">Former professional hockey player Matt Shade partners with private eye Angie Everett to solve crimes around Toronto.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128224000 +0800" stop="20261128233500 +0800" channel="79.visionplus">
-    <title lang="ms">Private Eyes S1, Ep 3</title>
-    <desc lang="ms">Former professional hockey player Matt Shade partners with private eye Angie Everett to solve crimes around Toronto.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128233500 +0800" stop="20261129003000 +0800" channel="79.visionplus">
-    <title lang="ms">Private Eyes S1, Ep 4</title>
-    <desc lang="ms">Former professional hockey player Matt Shade partners with private eye Angie Everett to solve crimes around Toronto.</desc>
-    <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129003000 +0800" stop="20261129022500 +0800" channel="79.visionplus">
-    <title lang="ms">M3gan</title>
-    <desc lang="ms">When robotics engineer Gemma becomes the guardian of her orphaned niece, Cady, she thinks her new invention, a robotic AI, will be a good companion. However, M3GAN begins to behave in unexpected and shocking ways.</desc>
-    <icon src="https://www.visionplus.id/images/repository/562/650562-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129022500 +0800" stop="20261129032000 +0800" channel="79.visionplus">
-    <title lang="ms">Coroner S3, Ep 3</title>
-    <desc lang="ms">A newly appointed coroner investigates a string of mysterious deaths in Toronto.</desc>
-    <icon src="https://www.visionplus.id/images/repository/200/10200-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129032000 +0800" stop="20261129041000 +0800" channel="79.visionplus">
-    <title lang="ms">FBI: Most Wanted S6, Ep 18</title>
-    <desc lang="ms">The Fugitive Task Force investigates a string of gruesome killings after a detective is brutally murdered.</desc>
-    <icon src="https://www.visionplus.id/images/repository/200/10200-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129041000 +0800" stop="20261129050500 +0800" channel="79.visionplus">
-    <title lang="ms">FBI: Most Wanted S6, Ep 19</title>
-    <desc lang="ms">The Fugitive Task Force investigates a string of gruesome killings after a detective is brutally murdered.</desc>
-    <icon src="https://www.visionplus.id/images/repository/200/10200-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129050500 +0800" stop="20261129060000 +0800" channel="79.visionplus">
     <title lang="ms">FBI: Most Wanted S6, Ep 20</title>
@@ -7255,79 +6059,9 @@
     <desc lang="ms">Follows a young Leroy Jethro Gibbs as he starts his career as part of the Naval Investigative Service operating out of Camp Pendleton.</desc>
     <icon src="https://www.visionplus.id/images/repository/582/526582-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128074500 +0800" stop="20261128084500 +0800" channel="80.visionplus">
-    <title lang="ms">Earth Sweepers, Ep 2</title>
-    <desc lang="ms">When they discover a humanoid robot named Dorothy that's known to be a weapon of mass destruction, they get involved in a risky business deal.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128084500 +0800" stop="20261128091500 +0800" channel="80.visionplus">
-    <title lang="ms">Meals In Minutes S4, Ep 11</title>
-    <desc lang="ms">In this fresh take on the quick, easy, and yummy meals that made her a star, Rachael Ray welcomes viewers into her personal home kitchen and guides them through complete Meals in Minutes ranging from simple comfort food to more sophisticated fare.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128091500 +0800" stop="20261128094500 +0800" channel="80.visionplus">
-    <title lang="ms">Meals In Minutes S4, Ep 12</title>
-    <desc lang="ms">In this fresh take on the quick, easy, and yummy meals that made her a star, Rachael Ray welcomes viewers into her personal home kitchen and guides them through complete Meals in Minutes ranging from simple comfort food to more sophisticated fare.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128094500 +0800" stop="20261128101500 +0800" channel="80.visionplus">
     <title lang="ms">Meals In Minutes S4, Ep 13</title>
     <desc lang="ms">In this fresh take on the quick, easy, and yummy meals that made her a star, Rachael Ray welcomes viewers into her personal home kitchen and guides them through complete Meals in Minutes ranging from simple comfort food to more sophisticated fare.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128101500 +0800" stop="20261128111500 +0800" channel="80.visionplus">
-    <title lang="ms">Dr. Pimple: Breaking S1, Ep 11</title>
-    <desc lang="ms">promises to delve into the personal stories of three individuals facing unique skin challenges.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128111500 +0800" stop="20261128121500 +0800" channel="80.visionplus">
-    <title lang="ms">Dr. Pimple: Breaking S1, Ep 12</title>
-    <desc lang="ms">promises to delve into the personal stories of three individuals facing unique skin challenges.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128121500 +0800" stop="20261128124500 +0800" channel="80.visionplus">
-    <title lang="ms">1,000 Ways To Dine, Ep 19</title>
-    <desc lang="ms">Host Michael Yo explores some of the most unusual dining establishments on earth.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128124500 +0800" stop="20261128131500 +0800" channel="80.visionplus">
-    <title lang="ms">1,000 Ways To Dine, Ep 20</title>
-    <desc lang="ms">Host Michael Yo explores some of the most unusual dining establishments on earth.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128131500 +0800" stop="20261128134500 +0800" channel="80.visionplus">
-    <title lang="ms">Oceanfront Property S1, Ep 1</title>
-    <desc lang="ms">Dawn met Carey while working on the West Coast where they started their family; now that Carey has retired, Dawn has convinced him to move back home with her to the East Coast; Carey's only requirement is to live by the ocean.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128134500 +0800" stop="20261128141500 +0800" channel="80.visionplus">
-    <title lang="ms">Oceanfront Property S1, Ep 2</title>
-    <desc lang="ms">Dawn met Carey while working on the West Coast where they started their family; now that Carey has retired, Dawn has convinced him to move back home with her to the East Coast; Carey's only requirement is to live by the ocean.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128141500 +0800" stop="20261128144500 +0800" channel="80.visionplus">
-    <title lang="ms">Oceanfront Property S1, Ep 3</title>
-    <desc lang="ms">Dawn met Carey while working on the West Coast where they started their family; now that Carey has retired, Dawn has convinced him to move back home with her to the East Coast; Carey's only requirement is to live by the ocean.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128144500 +0800" stop="20261128151000 +0800" channel="80.visionplus">
-    <title lang="ms">Oceanfront Property S1, Ep 4</title>
-    <desc lang="ms">Dawn met Carey while working on the West Coast where they started their family; now that Carey has retired, Dawn has convinced him to move back home with her to the East Coast; Carey's only requirement is to live by the ocean.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128151000 +0800" stop="20261128153500 +0800" channel="80.visionplus">
-    <title lang="ms">Oceanfront Property S1, Ep 5</title>
-    <desc lang="ms">Dawn met Carey while working on the West Coast where they started their family; now that Carey has retired, Dawn has convinced him to move back home with her to the East Coast; Carey's only requirement is to live by the ocean.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128153500 +0800" stop="20261128163500 +0800" channel="80.visionplus">
-    <title lang="ms">MasterChef Australia S18, Ep 33</title>
-    <desc lang="ms">returning contestants battle for the title and A$250,000 prize. Hosted by Andy Allen, Sofia Levin, Jean‑Christophe Novelli, and Poh Ling Yeow, with Gordon Ramsay kicking off the competition.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128163500 +0800" stop="20261128173500 +0800" channel="80.visionplus">
-    <title lang="ms">MasterChef Australia S18, Ep 34</title>
-    <desc lang="ms">returning contestants battle for the title and A$250,000 prize. Hosted by Andy Allen, Sofia Levin, Jean‑Christophe Novelli, and Poh Ling Yeow, with Gordon Ramsay kicking off the competition.</desc>
     <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
   </programme>
   <programme start="20261128173500 +0800" stop="20261128184000 +0800" channel="80.visionplus">
@@ -7350,25 +6084,10 @@
     <desc lang="ms">44 returning contestants battle for the title and A$250,000 prize. Hosted by Andy Allen, Sofia Levin, Jean‑Christophe Novelli, and Poh Ling Yeow, with Gordon Ramsay kicking off the competition.</desc>
     <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128220000 +0800" stop="20261128233500 +0800" channel="80.visionplus">
-    <title lang="ms">Taken At A Truck Stop</title>
-    <desc lang="ms">A determined trucker mobilizes her network and social media following to find her missing niece when police efforts stall, exposing harsh truths about online dangers and racial bias in missing persons cases.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261128233500 +0800" stop="20261129011000 +0800" channel="80.visionplus">
     <title lang="ms">Killer Fortune Teller</title>
     <desc lang="ms">After a Tarot card reader predicts a chance meeting, Shane starts to believe in fate, seeking further advice for both his love life and his business.</desc>
     <icon src="https://www.visionplus.id/images/repository/952/358952-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129011000 +0800" stop="20261129024500 +0800" channel="80.visionplus">
-    <title lang="ms">Eat Pray Lie</title>
-    <desc lang="ms">After discovering her husband cheated on her, Sophia decides to go on a remote Yoga Therapy getaway to detox her life. Little does she know that while she is at the secluded oasis, someone is watching and recording her every move.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261129024500 +0800" stop="20261129042500 +0800" channel="80.visionplus">
-    <title lang="ms">Murder At The Hotel</title>
-    <desc lang="ms">Stranded at a hotel during a snowstorm, a woman runs into her high school sweetheart, sparking tension as her husband and daughter both disappear. Unsure who to trust, she must navigate a night of secrets, danger, and her own past to save her family.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
   </programme>
   <programme start="20261129042500 +0800" stop="20261129060500 +0800" channel="80.visionplus">
     <title lang="ms">Don't Scream, It's Me</title>
@@ -7394,10 +6113,6 @@
     <title lang="ms">Rachael Ray In Tuscany, Ep 28</title>
     <desc lang="ms">Rachael Ray brings you her mouth-watering Italian specialties from her very own kitchen in her Tuscan villa, utilizing the best local ingredients from the region with her own personal twists.</desc>
     <icon src="https://www.visionplus.id/images/repository/382/74382-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128080000 +0800" stop="20261128100000 +0800" channel="87.visionplus">
-    <title lang="ms">XXL: Double Extra Large</title>
-    <desc lang="ms">Kasep was asked to continue his father's leadership in a gang of Sundanese ethnic background, Barudak Lieur. Since Kasep's father disappeared indefinitely in the jungle, Barudak Lieur experienced a crisis because he was constantly pressured by a rival gang named Wong Kenthir led by Soemanto. It's a heavy responsibility to take responsibility. One of the reasons, Kasep felt inferior because the size of his genitals did not support.</desc>
   </programme>
   <programme start="20261128100000 +0800" stop="20261128120000 +0800" channel="87.visionplus">
     <title lang="ms">Terikat Janji</title>
@@ -7609,18 +6324,6 @@
     <desc lang="ms">After a treacherous warlord kills their master and banishes their kind, 47 leaderless samurai vow to seek vengeance and restore honour to their people.</desc>
     <icon src="https://www.visionplus.id/images/repository/191/346191-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128071500 +0800" stop="20261128085000 +0800" channel="93.visionplus">
-    <title lang="ms">Tin Man, Pt 1</title>
-    <desc lang="ms">A storm carries a woman to another world where she's joined by 3 strange travelers as a sorceress hunts her.</desc>
-  </programme>
-  <programme start="20261128085000 +0800" stop="20261128102000 +0800" channel="93.visionplus">
-    <title lang="ms">Tin Man, Pt 2</title>
-    <desc lang="ms">Cain and Glitch rescue DG and Raw from the tower, and the group goes in search of the emerald. Meanwhile, Azkadellia plants a spy into their group so that she can use them to find the emerald for herself.</desc>
-  </programme>
-  <programme start="20261128102000 +0800" stop="20261128115000 +0800" channel="93.visionplus">
-    <title lang="ms">Tin Man, Pt 3</title>
-    <desc lang="ms">After DG finds a message left to her by her mother, the group goes in search of her father so that he can help them uncover the mystery of the Gray Gale, find the emerald, and stop Azkadellia from using the sunseeder to destroy the O.Z.</desc>
-  </programme>
   <programme start="20261128115000 +0800" stop="20261128134000 +0800" channel="93.visionplus">
     <title lang="ms">Daylight</title>
     <desc lang="ms">Disaster in a New York tunnel as explosions collapse both ends of it. One hero tries to help the people inside find their way to safety.</desc>
@@ -7636,38 +6339,6 @@
     <desc lang="ms">A disillusioned navigator, shot down over war-torn Bosnia, goes on the run from the local military as well as an assassin, while his commanding officer risks all to save him.</desc>
     <icon src="https://www.visionplus.id/images/repository/300/526300-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128165000 +0800" stop="20261128184000 +0800" channel="93.visionplus">
-    <title lang="ms">Ghost Rider (Rock Action)</title>
-    <desc lang="ms">A motorcycle stuntman who sold his soul becomes a supernatural agent of vengeance.</desc>
-    <icon src="https://www.visionplus.id/images/repository/773/836773-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128184000 +0800" stop="20261128205500 +0800" channel="93.visionplus">
-    <title lang="ms">L.A. Confidential (Rock Action)</title>
-    <desc lang="ms">As corruption grows in 1950s Los Angeles, three policemen - one strait-laced, one brutal, and one sleazy - investigate a series of murders with their own brand of justice.</desc>
-    <icon src="https://www.visionplus.id/images/repository/902/780902-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128205500 +0800" stop="20261128223000 +0800" channel="93.visionplus">
-    <title lang="ms">7500 (Rock Action)</title>
-    <desc lang="ms">When terrorists try to seize control of a Berlin-Paris flight, a soft-spoken American co-pilot struggles to save the lives of the passengers and crew while forging a surprising connection with one of the hijackers.</desc>
-    <icon src="https://www.visionplus.id/images/repository/948/849948-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128223000 +0800" stop="20261129000500 +0800" channel="93.visionplus">
-    <title lang="ms">Tin Man, Pt 1</title>
-    <desc lang="ms">A storm carries a woman to another world where she's joined by 3 strange travelers as a sorceress hunts her.</desc>
-  </programme>
-  <programme start="20261129000500 +0800" stop="20261129013500 +0800" channel="93.visionplus">
-    <title lang="ms">Tin Man, Pt 2</title>
-    <desc lang="ms">Cain and Glitch rescue DG and Raw from the tower, and the group goes in search of the emerald. Meanwhile, Azkadellia plants a spy into their group so that she can use them to find the emerald for herself.</desc>
-  </programme>
-  <programme start="20261129013500 +0800" stop="20261129031000 +0800" channel="93.visionplus">
-    <title lang="ms">Tin Man, Pt 3</title>
-    <desc lang="ms">After DG finds a message left to her by her mother, the group goes in search of her father so that he can help them uncover the mystery of the Gray Gale, find the emerald, and stop Azkadellia from using the sunseeder to destroy the O.Z.</desc>
-  </programme>
-  <programme start="20261129031000 +0800" stop="20261129045500 +0800" channel="93.visionplus">
-    <title lang="ms">Across The Tracks</title>
-    <desc lang="ms">Two brothers: one a drug-dealing layabout, while the other is a hardworking "model son." When the one begins straightening himself out by becoming a high school track star, the other is jealous and retreats into alcohol.</desc>
-    <icon src="https://www.visionplus.id/images/repository/300/526300-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261129045500 +0800" stop="20261129063500 +0800" channel="93.visionplus">
     <title lang="ms">The Dark Tower</title>
     <desc lang="ms">A boy haunted by visions of a dark tower from a parallel reality teams up with the tower's guardian to stop an evil that want to destroy the tower and open the gates of Hell.</desc>
@@ -7677,52 +6348,9 @@
     <desc lang="ms">Corrupt tycoon kills witness to a crime. Only the girlfriend of a businessman with Chinese govt. ties saw it. Beijing bodyguard helps Hong Kong police protect her. But he and the witness develop feelings, complicating matters.</desc>
     <icon src="https://www.visionplus.id/images/repository/300/526300-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261128074500 +0800" stop="20261128084000 +0800" channel="95.visionplus">
-    <title lang="ms">Murder At The Motel S1, Ep 7</title>
-    <desc lang="ms">The Sheriff's Office in DeRidder, Louisiana, receives a distressing phone call from the owner of Dee's Motel.</desc>
-  </programme>
-  <programme start="20261128084000 +0800" stop="20261128093500 +0800" channel="95.visionplus">
-    <title lang="ms">Taking The Stand S2, Ep 1</title>
-    <desc lang="ms">When an off-duty Dallas police officer shoots a man in his own apartment, the jury will have to decide if it was murder or a tragic mistake. Amber Guyger takes the stand in her own defense.</desc>
-    <icon src="https://www.visionplus.id/images/repository/683/76683-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128093500 +0800" stop="20261128103000 +0800" channel="95.visionplus">
-    <title lang="ms">Undercover: On Tape, Ep 5</title>
-    <desc lang="ms">Undercover: Caught on Tape' by Green Leaf Productions discusses the real-life stories of dangerous undercover police work through detective interviews, video footage and audio recordings of police officers in the moment.</desc>
-  </programme>
-  <programme start="20261128103000 +0800" stop="20261128112500 +0800" channel="95.visionplus">
-    <title lang="ms">Ozark Law S1, Ep 5</title>
-    <desc lang="ms">Missouri's Lake of the Ozarks sees a population surge during summer, with millions of tourists flocking to the area. Local law enforcement faces challenges in maintaining order and ensuring safety in this vibrant vacation destination.</desc>
-  </programme>
   <programme start="20261128112500 +0800" stop="20261128122000 +0800" channel="95.visionplus">
     <title lang="ms">Killer Investigations S1, Ep 8</title>
     <desc lang="ms">A gay health care executive reported missing by his husband is found murdered in an apartment he used for sexual encounters; was it a hate crime?</desc>
-  </programme>
-  <programme start="20261128122000 +0800" stop="20261128131500 +0800" channel="95.visionplus">
-    <title lang="ms">Accused: Did I Do It?, Ep 9</title>
-    <desc lang="ms">First person accounts from the accused themselves, law enforcement and witnesses take viewers into the crime itself, walking through every step of the proceedings, to answer the question: did I do it?</desc>
-  </programme>
-  <programme start="20261128131500 +0800" stop="20261128141000 +0800" channel="95.visionplus">
-    <title lang="ms">Accused: Did I Do It?, Ep 10</title>
-    <desc lang="ms">First person accounts from the accused themselves, law enforcement and witnesses take viewers into the crime itself, walking through every step of the proceedings, to answer the question: did I do it?</desc>
-  </programme>
-  <programme start="20261128141000 +0800" stop="20261128143500 +0800" channel="95.visionplus">
-    <title lang="ms">Court Cam S6, Ep 161</title>
-    <desc lang="ms">A lawyer runs into trouble before he steps into the courtroom, a husband is brought to justice for the murder of his estranged wife, an attempted courtroom escape ends in physical confrontation, and more.</desc>
-    <icon src="https://www.visionplus.id/images/repository/683/76683-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128143500 +0800" stop="20261128150500 +0800" channel="95.visionplus">
-    <title lang="ms">Court Cam S6, Ep 163</title>
-    <desc lang="ms">A lawyer runs into trouble before he steps into the courtroom, a husband is brought to justice for the murder of his estranged wife, an attempted courtroom escape ends in physical confrontation, and more.</desc>
-    <icon src="https://www.visionplus.id/images/repository/683/76683-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261128150500 +0800" stop="20261128160000 +0800" channel="95.visionplus">
-    <title lang="ms">Alaska State Troopers S9, Ep 6</title>
-    <desc lang="ms">Cameras ride along with Troopers as they keep the streets safe and hunters honest while at the same time taking advantage of the breathtaking landscape that Alaska State Troopers are lucky enough to call "their office."</desc>
-  </programme>
-  <programme start="20261128160000 +0800" stop="20261128165500 +0800" channel="95.visionplus">
-    <title lang="ms">Murder At The Motel S1, Ep 7</title>
-    <desc lang="ms">The Sheriff's Office in DeRidder, Louisiana, receives a distressing phone call from the owner of Dee's Motel.</desc>
   </programme>
   <programme start="20261128165500 +0800" stop="20261128174500 +0800" channel="95.visionplus">
     <title lang="ms">Interrogation Raw S2, Ep 18</title>
