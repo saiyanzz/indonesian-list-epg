@@ -324,7 +324,7 @@
   <programme start="20261216073000 +0800" stop="20261216084500 +0800" channel="03.visionplus">
     <title lang="ms">Kiko (GTV)</title>
     <desc lang="ms">In an underwater town, a cheerful fish-boy and his pals laugh, learn and play while a rival catfish and an eel cast problems their way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/401/525401-POSTER-l.jpg"/>
+    <icon src="https://www.visionplus.id/images/repository/058/864058-POSTER-l.jpg"/>
   </programme>
   <programme start="20261216084500 +0800" stop="20261216130000 +0800" channel="03.visionplus">
     <title lang="ms">Pada Zaman Dahulu</title>
@@ -391,7 +391,7 @@
   <programme start="20261217073000 +0800" stop="20261217084500 +0800" channel="03.visionplus">
     <title lang="ms">Kiko (GTV)</title>
     <desc lang="ms">In an underwater town, a cheerful fish-boy and his pals laugh, learn and play while a rival catfish and an eel cast problems their way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/401/525401-POSTER-l.jpg"/>
+    <icon src="https://www.visionplus.id/images/repository/058/864058-POSTER-l.jpg"/>
   </programme>
   <programme start="20261216080000 +0800" stop="20261216081500 +0800" channel="04.visionplus">
     <title lang="ms">Special Report</title>
@@ -422,12 +422,12 @@
     <desc lang="ms">The daily news program broadcast on the iNews television network replaces the Sindo news program.</desc>
     <icon src="https://www.visionplus.id/images/repository/226/545226-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216140000 +0800" stop="20261216143000 +0800" channel="04.visionplus">
-    <title lang="ms">Pemimpin Rakyat (L)</title>
-    <desc lang="ms">The leader chosen by the people in the simultaneous Regional Head Election process in 2024.</desc>
+  <programme start="20261216140000 +0800" stop="20261216141800 +0800" channel="04.visionplus">
+    <title lang="ms">iNews Update: Pemkab Kudus</title>
+    <desc lang="ms">A special news program covering activities, policies, government initiatives, and development updates from the Kudus Regency administration.</desc>
     <icon src="https://www.visionplus.id/images/repository/416/525416-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216143000 +0800" stop="20261216154500 +0800" channel="04.visionplus">
+  <programme start="20261216141800 +0800" stop="20261216154500 +0800" channel="04.visionplus">
     <title lang="ms">Breaking News (Inews)</title>
     <desc lang="ms">Breaking News delivers fast and accurate coverage of major events from Indonesia and around the world, featuring live reports and the latest developments as they happen.</desc>
     <icon src="https://www.visionplus.id/images/repository/434/775434-POSTER-l.jpg"/>
@@ -437,12 +437,12 @@
     <desc lang="ms">A news program that looks at events from the angle of reality that really happened and reveals facts that have never been revealed.</desc>
     <icon src="https://www.visionplus.id/images/repository/025/526025-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216170000 +0800" stop="20261216193500 +0800" channel="04.visionplus">
+  <programme start="20261216170000 +0800" stop="20261216192500 +0800" channel="04.visionplus">
     <title lang="ms">Inews Sore (Live)</title>
     <desc lang="ms">A daily news program that airs every afternoon, providing information on various topics ranging from politics, law, social issues, culture, economics, and sports, both domestic and international.</desc>
     <icon src="https://www.visionplus.id/images/repository/433/531433-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216193500 +0800" stop="20261216194000 +0800" channel="04.visionplus">
+  <programme start="20261216192500 +0800" stop="20261216194000 +0800" channel="04.visionplus">
     <title lang="ms">iNews Terkini (L)</title>
     <desc lang="ms">iNews Terkini delivers the latest news with live reports from various regions, providing timely, fast, and reliable information on today’s key developments.</desc>
     <icon src="https://www.visionplus.id/images/repository/416/525416-POSTER-l.jpg"/>
@@ -855,31 +855,31 @@
     <desc lang="ms">With Qatar’s iconic night-race atmosphere, fans are treated to breathtaking overtakes, intense rider duels, and thrilling moments all around the track.</desc>
     <icon src="https://www.visionplus.id/images/repository/515/525515-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216070000 +0800" stop="20261216081500 +0800" channel="08.visionplus">
+  <programme start="20261216070000 +0800" stop="20261216080500 +0800" channel="08.visionplus">
     <title lang="ms">Hot Shot</title>
     <desc lang="ms">The show features exclusive coverage of celebrities, their personal lives, careers, and trending topics in the spotlight.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216081500 +0800" stop="20261216091500 +0800" channel="08.visionplus">
+  <programme start="20261216080500 +0800" stop="20261216090900 +0800" channel="08.visionplus">
     <title lang="ms">Pop Up!</title>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216091500 +0800" stop="20261216110000 +0800" channel="08.visionplus">
-    <title lang="ms">Bidadari Surgamu</title>
-    <desc lang="ms">A girl named Sakinah who lives a life full of stress due to slander and is forced to marry someone who doesn’t love her. Not only that, but Sakinah is even prevented from finding out who her biological mother is the woman who had the heart to abandon her.</desc>
+  <programme start="20261216090900 +0800" stop="20261216104800 +0800" channel="08.visionplus">
+    <title lang="ms">Mermaid In Love</title>
+    <desc lang="ms">Ariel (Amanda Manopo) is a mermaid who lives far from the seabed. Unable to stay still, she constantly seeks a new life and is fascinated by the human world. She is particularly envious of life on land, where people frequently post pictures of their food on social media. Ariel is rarely without her gadgets and uniquely carries a mobile phone around her neck.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216110000 +0800" stop="20261216130000 +0800" channel="08.visionplus">
+  <programme start="20261216104800 +0800" stop="20261216124300 +0800" channel="08.visionplus">
     <title lang="ms">Biar Ndeso Tapi Bisa Romantis</title>
     <desc lang="ms">Dara (Andi Viola) comes from a small village and is known as a country girl. Dara actually came to Jakarta to search for her biological mother, but instead she met Eza (Hardi Fadhillah). Meanwhile, it turns out that Eza has been instructed by his grandmother to make Dara his wife even though he already has a girlfriend who is very beautiful and fashionable.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216130000 +0800" stop="20261216133000 +0800" channel="08.visionplus">
+  <programme start="20261216124300 +0800" stop="20261216131900 +0800" channel="08.visionplus">
     <title lang="ms">Liputan 6 Siang (L)</title>
     <desc lang="ms">A news program that presents a collection of current reports from within the country and abroad.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216133000 +0800" stop="20261216163000 +0800" channel="08.visionplus">
+  <programme start="20261216131900 +0800" stop="20261216163000 +0800" channel="08.visionplus">
     <title lang="ms">Samudra Cinta</title>
     <desc lang="ms">The story begins in a simple house, Rusdi with his wife Novi and their three children: Andra, Novan and Vina are chatting in the living room while watching television. Because Vina couldn't sleep, Novi asked Rusdi to turn off the TV. It was then, they just heard the sound of a baby crying that seemed to come from the front of the house. Curious Rusdi and Novi finally put Vina in the baby box and stepped outside to check on the baby. Novi and Rusdi checked to the front and were very surprised to find Lila holding a baby. Lila begs Rusdi to take care of her flesh and blood, which is named Cinta.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
@@ -889,47 +889,27 @@
     <desc lang="ms">A beautiful woman in her 30s, a full-time housewife living a life of luxury. Afifah felt her life was perfect with her husband, Aris, who had a brilliant career, and their daughter, Kiara. However, Afifah never realized that disaster was threatening her marriage.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216180000 +0800" stop="20261216191500 +0800" channel="08.visionplus">
+  <programme start="20261216180000 +0800" stop="20261216192900 +0800" channel="08.visionplus">
     <title lang="ms">Cinta Seluas Samudra</title>
     <desc lang="ms">Maya is trapped in a fake marriage with Andrian, the heir to a business empire who gradually falls in love with her. However, Hana’s revenge leads Maya to fall into an abyss and she is presumed dead. When Maya is revealed to be alive and in Roni’s hands, a conspiracy makes her believe that Andrian has betrayed her.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216191500 +0800" stop="20261216210000 +0800" channel="08.visionplus">
+  <programme start="20261216192900 +0800" stop="20261216210000 +0800" channel="08.visionplus">
     <title lang="ms">Cahaya Bidadari</title>
     <desc lang="ms">An Indonesian television series produced by SinemArt and Ess Jay Studios, which premiered on December 14, 2026, at 6:25 p.m. WIB on SCTV.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216210000 +0800" stop="20261216223000 +0800" channel="08.visionplus">
+  <programme start="20261216210000 +0800" stop="20261216222900 +0800" channel="08.visionplus">
     <title lang="ms">Wajah Cinta Yang Lain</title>
     <desc lang="ms">A single act of betrayal changes Asti's life forever. Stripped of her face, her family, and the life she once believed in, she rises with a new identity to uncover the conspiracy that destroyed everything she held dear. As each hidden truth comes to light, Asti must choose between seeking revenge and fighting for the future of her child—the only reason she continues to live.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216223000 +0800" stop="20261217000000 +0800" channel="08.visionplus">
+  <programme start="20261216222900 +0800" stop="20261216235400 +0800" channel="08.visionplus">
     <title lang="ms">Kesetiaan</title>
     <desc lang="ms">A television film that tells a romantic story of life with interesting conflicts.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217000000 +0800" stop="20261217013000 +0800" channel="08.visionplus">
-    <title lang="ms">Polwan Cantik Nyangkut Di Hati</title>
-    <desc lang="ms">Gita (Debi Sagita), a policewoman, is forced to issue a ticket to Eza Gionino (Juki). Juki had to drive at high speed because he was in a rush to take his sister, who was about to give birth, to the hospital. Unwilling to accept the ticket, Juki eventually reports Gita to her superior. It turns out Gita had already received ten complaints from the public, so her superior summoned her and transferred her to the investigations unit. Gita is assigned to stake out a drug dealer at the fish market, but there she runs into Juki again who turns out to be a vendor at that very market.</desc>
-    <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217013000 +0800" stop="20261217024500 +0800" channel="08.visionplus">
-    <title lang="ms">Pembantu Tajir Itu, Pacarku</title>
-    <desc lang="ms">In the middle of the day, Keila and her mother received a suitcase containing 1 billion rupiah. They quickly hid the suitcase under the bed. Suddenly, a man burst into Keila’s house without knocking, rushing in as if he were being chased. The man was Dante, the son of a wealthy man who had run away from home and was being chased by his bodyguard because he didn’t want to marry the woman his father had chosen for him. Keila and her mother were startled, fearing Dante was a robber. Feeling sorry for Dante, Keila helped him pose as a housekeeper in her home and claimed the suitcase in her house contained medicine rather than money, because she didn’t want Dante to know the truth.</desc>
-    <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217024500 +0800" stop="20261217040000 +0800" channel="08.visionplus">
-    <title lang="ms">26 Hari Mengejar Cinta</title>
-    <desc lang="ms">A man named Juna, who had just returned from abroad, was forced by his parents to look for a job as punishment for his extravagant spending. A woman named Anjani Dina left her village to move to Jakarta in search of work; she was very excited and full of hope that she would find a job. The two met along the way, and although they argued and bickered at their workplace, they shared deep feelings for one another.</desc>
-    <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217040000 +0800" stop="20261217050000 +0800" channel="08.visionplus">
-    <title lang="ms">Pulang Malu Nggak Pulang Rindu</title>
-    <desc lang="ms">Pandu (Rio Dewanto) and Pulung (Eko Mulyadi) are a driver and his assistant at a freight forwarding company owned by Rima’s (Prisia Nasution) father. Pandu’s father manages the day-to-day operations of the company. One day, Rima, who lives in Jakarta, heads to Yogyakarta to check on her company. Accompanied by her best friend Lulu (Caroline Mendeng), their car breaks down partway through the trip. They hitch a ride in the back of Pandu’s truck. Rima feels humiliated, even though the company belongs to her. She eventually fires both of them.</desc>
-    <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217050000 +0800" stop="20261217053000 +0800" channel="08.visionplus">
+  <programme start="20261217050300 +0800" stop="20261217053000 +0800" channel="08.visionplus">
     <title lang="ms">Barakallah</title>
     <desc lang="ms">Each episode features a host and guest stars who share stories, experiences, and solutions grounded in Islamic teachings ranging from marital matters, friendships, to modern social challenges.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
@@ -969,11 +949,6 @@
     <desc lang="ms">Each episode presents in-depth reports on politics, economy, social issues, and other important events, complete with expert analysis.</desc>
     <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216143000 +0800" stop="20261216160000 +0800" channel="09.visionplus">
-    <title lang="ms">Rahasia Dibalik Akun Palsu</title>
-    <desc lang="ms">Watch Today's Special True Story.</desc>
-    <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261216160000 +0800" stop="20261216183000 +0800" channel="09.visionplus">
     <title lang="ms">BRI Super League 2026/27</title>
     <desc lang="ms">BRI Super League 2026/27 brings together 18 of Indonesia’s top football clubs in a competitive battle for the league title. Each match provides an opportunity for the participating teams to earn points, climb the standings, and strengthen their chances of becoming champions of Indonesia’s top-flight football competition.</desc>
@@ -987,21 +962,6 @@
   <programme start="20261216200000 +0800" stop="20261217000000 +0800" channel="09.visionplus">
     <title lang="ms">D'Academy S8</title>
     <desc lang="ms">D'Academy Season 8 is Indonesia's premier dangdut singing talent competition, bringing together the country's most promising singers from across the archipelago.</desc>
-    <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217000000 +0800" stop="20261217020000 +0800" channel="09.visionplus">
-    <title lang="ms">Firestorm</title>
-    <desc lang="ms">Firefighter Jesse Graves has to save ornithologist Jennifer and other people caught in a forest fire, which was set up by the lawyer of convicted killer Earl Shaye, who escaped from the prison with several of his inmates posing as firefighters to recover thirty-seven million dollars in stashed loot.</desc>
-    <icon src="https://www.visionplus.id/images/repository/308/77308-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217020000 +0800" stop="20261217040000 +0800" channel="09.visionplus">
-    <title lang="ms">Fight Against Evil I</title>
-    <desc lang="ms">An honest police officer with a strong sense of Justice goes on vacation with his wife to her hometown and discovers his father-in-law is involved in current crime related incidents. He then teams up with local police to fight gangsters.</desc>
-    <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217040000 +0800" stop="20261217053000 +0800" channel="09.visionplus">
-    <title lang="ms">Legend Of The Wolf</title>
-    <desc lang="ms">Fung Hin-Man (Donnie Yen) is a legendary warrior who lives now elderly, along with a friend, their memories and their remorse. When a young man comes to him, Fung tells him the story of when he saved the villagers from their oppressors and speaks of the death of the woman he loved. But the young man does not know that it is actually a hit man who wants to kill Fung for the fame that this murder would bring.</desc>
     <icon src="https://www.visionplus.id/images/repository/979/570979-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217053000 +0800" stop="20261217063000 +0800" channel="09.visionplus">
@@ -1039,27 +999,9 @@
     <desc lang="ms">Udne Ki Aasha tells the story of Sachin and Sailee, a middle-class couple, as they navigate the complexities of their relationship. The story centers on Sailee’s struggles as she faces resistance from her husband and her efforts to inspire change not only for their own growth but also for the well-being of their entire family.</desc>
     <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216181500 +0800" stop="20261216201500 +0800" channel="10.visionplus">
-    <title lang="ms">Tutur Tinular 1</title>
-    <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261216201500 +0800" stop="20261216211500 +0800" channel="10.visionplus">
     <title lang="ms">Pursuit Of Jade</title>
     <desc lang="ms">Changyu Fan and Zheng Xie enter a fake marriage for separate reasons, but their love grows. Separated by conflict, they reunite on the battlefield, fighting together for justice, truth, and their love.</desc>
-    <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216211500 +0800" stop="20261216223000 +0800" channel="10.visionplus">
-    <title lang="ms">Santet 2: Wanita Harimau</title>
-    <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216223000 +0800" stop="20261217003000 +0800" channel="10.visionplus">
-    <title lang="ms">Dreadnaught</title>
-    <desc lang="ms">Mousy, the laundry guy, is attacked several times by an angry theatre troupe member. Although he survives, his friend doesn't. So, he overcomes his cowardice and decides to avenge his friend's death.</desc>
-    <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217003000 +0800" stop="20261217020000 +0800" channel="10.visionplus">
-    <title lang="ms">Bidadari Pulau Misteri</title>
-    <desc lang="ms">Evan (Albern Sultan) and Gesti (Khadjah Shyalimar) are a couple who are doing a pre-wedding photo shoot on an island known as “Ghost Island” or “Island of Death.” The island is famous for the ghost of a woman carrying a machete and wearing a wedding dress. The couple didn’t go alone; they were accompanied by Roman (Gian Sugianto), a photographer; Remi (Mongol Stres), a flamboyant makeup artist; Vidi (Cariesta Maya), Gesti’s cousin; and a woman named Tilda (Nadia Zuhra).</desc>
     <icon src="https://www.visionplus.id/images/repository/070/587070-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217020000 +0800" stop="20261217033000 +0800" channel="10.visionplus">
@@ -1237,10 +1179,6 @@
   </programme>
   <programme start="20261216210000 +0800" stop="20261216220000 +0800" channel="12.visionplus">
     <title lang="ms">Kabar Utama 2</title>
-    <icon src="https://www.visionplus.id/images/repository/525/525525-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216220000 +0800" stop="20261216230000 +0800" channel="12.visionplus">
-    <title lang="ms">Indonesia Business Forum (L)</title>
     <icon src="https://www.visionplus.id/images/repository/525/525525-POSTER-l.jpg"/>
   </programme>
   <programme start="20261216230000 +0800" stop="20261216233000 +0800" channel="12.visionplus">
@@ -2020,20 +1958,6 @@
     <desc lang="ms">A talk show discussing government policies and agendas, particularly issues receiving the President's attention. Featuring ministers, government officials, and guests from the Presidential Palace who share information and insights with the public.</desc>
     <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216210000 +0800" stop="20261216233000 +0800" channel="16.visionplus">
-    <title lang="ms">Anugerah Gatra Kencana 2026</title>
-    <desc lang="ms">TVRI's annual awards ceremony celebrating outstanding creative works from regional TVRI stations across Indonesia. The event highlights creativity, achievements, and inspiring productions in culture, education, entertainment, and information.</desc>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216233000 +0800" stop="20261217000000 +0800" channel="16.visionplus">
-    <title lang="ms">Anugerah Gatra Kencana 2026</title>
-    <desc lang="ms">TVRI's annual awards ceremony celebrating outstanding creative works from regional TVRI stations across Indonesia. The event highlights creativity, achievements, and inspiring productions in culture, education, entertainment, and information.</desc>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="16.visionplus">
-    <title lang="ms">Jadi Tahu</title>
-    <icon src="https://www.visionplus.id/images/repository/081/587081-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261217003000 +0800" stop="20261217010000 +0800" channel="16.visionplus">
     <title lang="ms">Berita Malam</title>
     <desc lang="ms">A nightly news program delivering important updates, reports, and analysis of national and international events.</desc>
@@ -2488,10 +2412,6 @@
     <desc lang="ms">What does a day in the life of Burna Boy look like? It starts with plenty of water and a bowl of his limited edition Burna Boy Space Puffs cereal. Burna Boy wakes up to a press shoot in Lagos before boarding a jet to London to promote his new album, ending with a performance on the Tonight Show with Jimmy Fallon.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216144700 +0800" stop="20261216160800 +0800" channel="36.visionplus">
-    <title lang="ms">I Used To Go Here</title>
-    <desc lang="ms">Following the launch of her new novel, 35-year-old writer Kate's former professor invites her to speak at her alma mater. After accepting the invitation, Kate finds herself deeply enmeshed in the lives of a group of college students.</desc>
-  </programme>
   <programme start="20261216160800 +0800" stop="20261216161700 +0800" channel="36.visionplus">
     <title lang="ms">73 Questions With Emily Blunt</title>
     <desc lang="ms">While Anna Wintour is abroad, Emily Blunt fills her shoes and takes charge at the Vogue office while answering 73 questions. As Emily fulfills her duties as Vogue's Editor-in-Chief, she talks about the pizza in New York City, becoming Mary Poppins, and what she's learned about fashion from her movie roles.</desc>
@@ -2514,10 +2434,6 @@
     <title lang="ms">73 Questions With Emily Blunt</title>
     <desc lang="ms">While Anna Wintour is abroad, Emily Blunt fills her shoes and takes charge at the Vogue office while answering 73 questions. As Emily fulfills her duties as Vogue's Editor-in-Chief, she talks about the pizza in New York City, becoming Mary Poppins, and what she's learned about fashion from her movie roles.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216181700 +0800" stop="20261216193900 +0800" channel="36.visionplus">
-    <title lang="ms">Human Traces</title>
-    <desc lang="ms">Working to restore the ecosystem of an isolated Sub-Antarctic island, Glenn and Sarah live far removed from civilization until the arrival of an enigmatic young man disrupts their quiet existence. As communication with the outside world is cut off, hidden truths, mistrust, and emotional tensions surface, turning the research station into a place of uncertainty and psychological conflict. Set against the stark beauty of New Zealand's remote landscapes, Human Traces is an atmospheric thriller exploring isolation, guilt, and the complexities of human nature.</desc>
   </programme>
   <programme start="20261216193900 +0800" stop="20261216194300 +0800" channel="36.visionplus">
     <title lang="ms">24 Hours With A$Ap Ferg</title>
@@ -2582,10 +2498,6 @@
     <desc lang="ms">It’s all about fashion, philanthropy, and a few tourist attractions. Watch as singer Sofia Carson spends her day walking Brooklyn Bridge in the snow and ice skating before heading out to the UNICEF Snowflake Ball.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217013100 +0800" stop="20261217030300 +0800" channel="36.visionplus">
-    <title lang="ms">Noel</title>
-    <desc lang="ms">Five New Yorkers come together on Christmas Eve, seeking a miracle.</desc>
-  </programme>
   <programme start="20261217030300 +0800" stop="20261217043500 +0800" channel="36.visionplus">
     <title lang="ms">Legendary Voyages</title>
   </programme>
@@ -2597,11 +2509,6 @@
   <programme start="20261217044300 +0800" stop="20261217045300 +0800" channel="36.visionplus">
     <title lang="ms">73 Questions With D. Zoolander</title>
     <desc lang="ms">The international male supermodel gives us a tour of his luxe pad, all while revealing his favorite fashion trend of all time, the truth about his relationship with Hansel, the superpower he wishes he had, and the secret to becoming a model.</desc>
-    <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217045300 +0800" stop="20261217062800 +0800" channel="36.visionplus">
-    <title lang="ms">Synchronicity</title>
-    <desc lang="ms">A physicist who invents a time machine must travel back to the past to uncover the truth about his creation and the woman who is trying to steal it.</desc>
     <icon src="https://www.visionplus.id/images/repository/735/273735-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217062800 +0800" stop="20261217063600 +0800" channel="36.visionplus">
@@ -2633,11 +2540,6 @@
     <desc lang="ms">Presented in a fun and curious style, each episode showcases remarkable home innovations while delivering educational entertainment for the whole family.</desc>
     <icon src="https://www.visionplus.id/images/repository/684/525684-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216173800 +0800" stop="20261216192400 +0800" channel="37.visionplus">
-    <title lang="ms">Twelve (Buddy Star)</title>
-    <desc lang="ms">A young boy, with help from his family, lets nothing stand between him and his dream to play in the twelve-year-old world series.</desc>
-    <icon src="https://www.visionplus.id/images/repository/753/850753-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261216192400 +0800" stop="20261216211100 +0800" channel="37.visionplus">
     <title lang="ms">Space Racers</title>
     <desc lang="ms">Join the students at Stardust Space Academy, while they go on missions to learn new facts while having fun. With engaging and fun characters the leader of the Space Racers, and Hawk.</desc>
@@ -2652,20 +2554,6 @@
     <title lang="ms">Faunutland And The Lost Magic</title>
     <desc lang="ms">Emily and her mother live alone after losing her father. He wants to help his mother find happiness and get to know the father she never knew.</desc>
     <icon src="https://www.visionplus.id/images/repository/463/465463-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217003600 +0800" stop="20261217020400 +0800" channel="37.visionplus">
-    <title lang="ms">Daphne &amp; Velma</title>
-    <desc lang="ms">The female future members of Mystery Inc. investigate strange goings-on in their school.</desc>
-    <icon src="https://www.visionplus.id/images/repository/684/525684-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217020400 +0800" stop="20261217034900 +0800" channel="37.visionplus">
-    <title lang="ms">Angels In The Snow</title>
-    <desc lang="ms">Charles and Judith Montgomery hope a Christmas getaway will help repair their strained family relationships, but a severe snowstorm leaves them isolated in their mountain cabin. When a stranded family arrives seeking shelter, the Montgomerys are forced to share their home and confront the tensions that have been pulling them apart. Through compassion, unexpected friendships, and a touch of holiday magic, Angels in the Snow tells a heartfelt story about forgiveness, rediscovering love, and the possibility of a second chance.</desc>
-  </programme>
-  <programme start="20261217034900 +0800" stop="20261217053500 +0800" channel="37.visionplus">
-    <title lang="ms">My Pet Dinosaur</title>
-    <desc lang="ms">A troubled town is plunged into chaos when a boy accidentally makes a new friend.</desc>
-    <icon src="https://www.visionplus.id/images/repository/616/427616-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217053500 +0800" stop="20261217070000 +0800" channel="37.visionplus">
     <title lang="ms">A Fairy Tale After All</title>
@@ -2746,30 +2634,12 @@
   <programme start="20261216133800 +0800" stop="20261216152000 +0800" channel="39.visionplus">
     <title lang="ms">Deadly Secrets: The Confession</title>
   </programme>
-  <programme start="20261216152000 +0800" stop="20261216170400 +0800" channel="39.visionplus">
-    <title lang="ms">Show Dogs</title>
-    <desc lang="ms">Max, a macho, solitary Rottweiler police dog is ordered to go undercover as a primped show dog in a prestigious Dog Show, along with his human partner, to avert a disaster from happening.</desc>
-    <icon src="https://www.visionplus.id/images/repository/242/78242-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216170400 +0800" stop="20261216185000 +0800" channel="39.visionplus">
-    <title lang="ms">Obvious Child</title>
-    <desc lang="ms">A twenty-something comedienne's unplanned pregnancy forces her to confront the realities of independent womanhood for the first time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/815/273815-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216185000 +0800" stop="20261216204300 +0800" channel="39.visionplus">
-    <title lang="ms">Dating To Kill</title>
-    <desc lang="ms">Single mother Jessica seems to have a warm relationship with her 18 year old daughter Tessa, until Tessa begins dating an older man who's revealed to have a deadly history with her mother.</desc>
-  </programme>
   <programme start="20261216204300 +0800" stop="20261216231500 +0800" channel="39.visionplus">
     <title lang="ms">Princess Cursed In Time...</title>
     <desc lang="ms">Princess Ellena whom awakes to the same day over and over has to overcome an old spell which threatens to destroy the kingdom and defeat the evil witch.</desc>
   </programme>
   <programme start="20261216231500 +0800" stop="20261217005000 +0800" channel="39.visionplus">
     <title lang="ms">Rebel Force: The Invasion</title>
-  </programme>
-  <programme start="20261217005000 +0800" stop="20261217025600 +0800" channel="39.visionplus">
-    <title lang="ms">Harlem Aria</title>
-    <desc lang="ms">Chasing his dream, Anton leaves his aunt's home in Harlem for downtown New York City, where a quick-witted street hustler named Wes cons him out of his life savings. Homeless and empty-handed, Matthew, a street musician stalled in his own dreams, invites Anton to perform with him in the park.</desc>
   </programme>
   <programme start="20261217025600 +0800" stop="20261217051600 +0800" channel="39.visionplus">
     <title lang="ms">Lost Souls: The Return</title>
@@ -2828,10 +2698,6 @@
   <programme start="20261217033000 +0800" stop="20261217050200 +0800" channel="40.visionplus">
     <title lang="ms">Deadly Vendetta</title>
     <desc lang="ms">When a corrections officer is found dead in his apartment, police wonder if a former inmate got revenge on him; it's soon clear that the murder may not be related to his job, once police uncover their victim's part in a dangerous love triangle</desc>
-  </programme>
-  <programme start="20261217050200 +0800" stop="20261217063600 +0800" channel="40.visionplus">
-    <title lang="ms">Redemption Day</title>
-    <desc lang="ms">When the love of his life is kidnapped and held for ransom by terrorists, a war hero Brad Paxton races against the clock to rescue her in a daring and deadly operation that pits him against the most powerful and shadowy forces.</desc>
   </programme>
   <programme start="20261217063600 +0800" stop="20261217082800 +0800" channel="40.visionplus">
     <title lang="ms">Mob Land</title>
@@ -2935,21 +2801,6 @@
     <desc lang="ms">After a tragic car accident that kills his wife, a man discovers he can communicate with the dead, and he uses that gift to con people. However, when a demonic spirit appears, he may be the only one who can stop it from killing the living and the dead.</desc>
     <icon src="https://www.visionplus.id/images/repository/835/820835-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216181500 +0800" stop="20261216200000 +0800" channel="42.visionplus">
-    <title lang="ms">Tremors (Hits Movies)</title>
-    <desc lang="ms">Inhabitants of a small isolated town defend themselves against strange underground creatures which are killing them one by one.</desc>
-    <icon src="https://www.visionplus.id/images/repository/808/863808-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216200000 +0800" stop="20261216220000 +0800" channel="42.visionplus">
-    <title lang="ms">The Smurfs (Hits Movies)</title>
-    <desc lang="ms">When the evil wizard Gargamel chases the tiny blue Smurfs out of their village, they tumble from their magical world into New York City.</desc>
-    <icon src="https://www.visionplus.id/images/repository/818/859818-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216220000 +0800" stop="20261217003000 +0800" channel="42.visionplus">
-    <title lang="ms">The Blind Side (Hits Movies)</title>
-    <desc lang="ms">The story of Michael Oher, a homeless and traumatized boy who became an All-American football player and first-round NFL draft pick with the help of a caring woman and her family.</desc>
-    <icon src="https://www.visionplus.id/images/repository/258/838258-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261217003000 +0800" stop="20261217030000 +0800" channel="42.visionplus">
     <title lang="ms">Red Dragon</title>
     <desc lang="ms">A retired FBI agent with psychological gifts is assigned to help track down "The Tooth Fairy", a mysterious serial killer. Aiding him is imprisoned forensic psychiatrist Dr. Hannibal "The Cannibal" Lecter.</desc>
@@ -3008,16 +2859,6 @@
     <title lang="ms">Hidden Heroine</title>
     <desc lang="ms">A drug cartel is entrenched in the Dong Zhou area. Mei Jing of the Thunderbolt Women's Commando Unit, leads her team to attack the drug base, but they are being ambushed and the identity of Mei's father is exposed.</desc>
     <icon src="https://www.visionplus.id/images/repository/744/56744-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216192000 +0800" stop="20261216210000 +0800" channel="44.visionplus">
-    <title lang="ms">Justice, My Foot! (Celestial Movies)</title>
-    <desc lang="ms">A crooked but highly successful lawyer takes on a complicated case of murder, after his martial arts expert wife insists on it, which involves him going up against a few corrupt judges.</desc>
-    <icon src="https://www.visionplus.id/images/repository/414/842414-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216210000 +0800" stop="20261216224500 +0800" channel="44.visionplus">
-    <title lang="ms">Infernal Affairs (Celestial Movies)</title>
-    <desc lang="ms">Ming is a mole in the police department and Yan is a police mole in the Triads. Leading parallel lives, Ming and Yan are feeling increasingly trapped in their false surroundings and they're desperate to find a way out.</desc>
-    <icon src="https://www.visionplus.id/images/repository/527/839527-POSTER-l.jpg"/>
   </programme>
   <programme start="20261216224500 +0800" stop="20261217002000 +0800" channel="44.visionplus">
     <title lang="ms">Mr. Vampire Saga 4</title>
@@ -3109,11 +2950,6 @@
     <desc lang="ms">The third installment of The Brave Archer series brings Guo Jing and Huang Rong closer together as they struggle to find a cure for the Iron Palm Clan's deadly blows.</desc>
     <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217035000 +0800" stop="20261217053000 +0800" channel="45.visionplus">
-    <title lang="ms">Woman Of The Night</title>
-    <desc lang="ms">Three stories of obsession: A voyeur spies on his female roommates, a manager yearns after his secretary and a crippled father shuns his family but then must save his daughter's life.</desc>
-    <icon src="https://www.visionplus.id/images/repository/051/77051-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261217053000 +0800" stop="20261217072000 +0800" channel="45.visionplus">
     <title lang="ms">Legend Of The Bat</title>
     <desc lang="ms">Charismatic swordsman Chu Liu Hsiang, whose battlefield exploits rival his bedroom antics, travels to the Island of Bats, where he encounters monks, women and plenty of action!</desc>
@@ -3143,21 +2979,6 @@
     <title lang="ms">Hijack 1971</title>
     <desc lang="ms">The movie depics the story of people fighting for their lives in an extreme situation when a passenger plane is hijacked in the airspace of Korea in 1971.</desc>
     <icon src="https://www.visionplus.id/images/repository/698/28698-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216154500 +0800" stop="20261216175500 +0800" channel="46.visionplus">
-    <title lang="ms">Hopeless (tvN Movies)</title>
-    <desc lang="ms">A teenager wants to escape his hometown where violence is commonly enacted among neighbours. Desperate for money, he joins a gang to help his family. His new life begins to fall more and more into dangerous circumstances as he fights to survive.</desc>
-    <icon src="https://www.visionplus.id/images/repository/937/679937-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216175500 +0800" stop="20261216195500 +0800" channel="46.visionplus">
-    <title lang="ms">Love Barista (tvN Movies)</title>
-    <desc lang="ms">Deals with the exciting and unpredictable romance between Korea's top star actor and a pure and ordinary Vietnamese woman.</desc>
-    <icon src="https://www.visionplus.id/images/repository/500/796500-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216195500 +0800" stop="20261216220000 +0800" channel="46.visionplus">
-    <title lang="ms">Montage (tvN Movies)</title>
-    <desc lang="ms">15 years ago, a mother lost her child in a kidnapping case. A similar crime happens again and she won't let him go this time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/932/601932-POSTER-l.jpg"/>
   </programme>
   <programme start="20261216220000 +0800" stop="20261216235500 +0800" channel="46.visionplus">
     <title lang="ms">Homme Fatale</title>
@@ -5046,47 +4867,9 @@
     <desc lang="ms">Rubble goes on paw-some adventures with a whole new crew of pups; the pups use awesome construction vehicles to build and repair things in the town of Builder Cove.</desc>
     <icon src="https://www.visionplus.id/images/repository/484/20484-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216080000 +0800" stop="20261216080500 +0800" channel="63.visionplus">
-    <title lang="ms">Animal Alphabet S1, Ep 5</title>
-    <desc lang="ms">Come and learn the Alphabet with this ABC song from ZooMoo. See what different animals know the ABCs!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216080500 +0800" stop="20261216081000 +0800" channel="63.visionplus">
-    <title lang="ms">Animal Alphabet S1, Ep 6</title>
-    <desc lang="ms">Come and learn the Alphabet with this ABC song from ZooMoo. See what different animals know the ABCs!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216081000 +0800" stop="20261216081500 +0800" channel="63.visionplus">
-    <title lang="ms">Animal Alphabet S1, Ep 7</title>
-    <desc lang="ms">Come and learn the Alphabet with this ABC song from ZooMoo. See what different animals know the ABCs!</desc>
-  </programme>
-  <programme start="20261216081500 +0800" stop="20261216082000 +0800" channel="63.visionplus">
-    <title lang="ms">What's That Noise? S1, Ep 75</title>
-    <desc lang="ms">Get ready to embark on a whirlwind adventure of sound on ZooMoo's "What's That Noise?" In this ear-tickling show, join Baby Orang in his world's noisiest bedroom as bedtime rolls around. But hold on! The jungle outside erupts in a cacophony of strange animal noises.</desc>
-  </programme>
-  <programme start="20261216082000 +0800" stop="20261216082500 +0800" channel="63.visionplus">
-    <title lang="ms">What's That Noise? S1, Ep 77</title>
-    <desc lang="ms">Get ready to embark on a whirlwind adventure of sound on ZooMoo's "What's That Noise?" In this ear-tickling show, join Baby Orang in his world's noisiest bedroom as bedtime rolls around. But hold on! The jungle outside erupts in a cacophony of strange animal noises.</desc>
-  </programme>
-  <programme start="20261216082500 +0800" stop="20261216083000 +0800" channel="63.visionplus">
-    <title lang="ms">What's That Noise? S1, Ep 78</title>
-    <desc lang="ms">Get ready to embark on a whirlwind adventure of sound on ZooMoo's "What's That Noise?" In this ear-tickling show, join Baby Orang in his world's noisiest bedroom as bedtime rolls around. But hold on! The jungle outside erupts in a cacophony of strange animal noises.</desc>
-  </programme>
   <programme start="20261216083000 +0800" stop="20261216084500 +0800" channel="63.visionplus">
     <title lang="ms">LOST! S1, Ep 9</title>
     <desc lang="ms">Flash, a wildlife photographer, leads a life of crazy adventures in dangerous places, knowing he can count on his friends when he gets into a bind.</desc>
-  </programme>
-  <programme start="20261216084500 +0800" stop="20261216085000 +0800" channel="63.visionplus">
-    <title lang="ms">What's For Dinner? S1, Ep 23</title>
-    <desc lang="ms">Inside the ZooMoo kitchen, Ninja Gorilla is preparing a mystery meal for Dino’s dinner. On the menu this month are gruesome grubs, awful ants, and a plate of manatee poop! Can you help Dino work out What’s For Dinner and who on earth would want to eat the curious cuisine?</desc>
-  </programme>
-  <programme start="20261216085000 +0800" stop="20261216085500 +0800" channel="63.visionplus">
-    <title lang="ms">What's For Dinner? S1, Ep 24</title>
-    <desc lang="ms">Inside the ZooMoo kitchen, Ninja Gorilla is preparing a mystery meal for Dino’s dinner. On the menu this month are gruesome grubs, awful ants, and a plate of manatee poop! Can you help Dino work out What’s For Dinner and who on earth would want to eat the curious cuisine?</desc>
-  </programme>
-  <programme start="20261216085500 +0800" stop="20261216090000 +0800" channel="63.visionplus">
-    <title lang="ms">What's For Dinner? S1, Ep 27</title>
-    <desc lang="ms">Inside the ZooMoo kitchen, Ninja Gorilla is preparing a mystery meal for Dino’s dinner. On the menu this month are gruesome grubs, awful ants, and a plate of manatee poop! Can you help Dino work out What’s For Dinner and who on earth would want to eat the curious cuisine?</desc>
   </programme>
   <programme start="20261216090000 +0800" stop="20261216091500 +0800" channel="63.visionplus">
     <title lang="ms">ZooMoo's Got Brains S1, Ep 12</title>
@@ -5128,426 +4911,6 @@
     <desc lang="ms">Join in the fun with the world’s craziest quiz that’s all about animals. When host Douglas Orang asks the questions, can you find the answers before our two teams of contestants? The fun facts fly fast and furious on Animal All Stars.</desc>
     <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216120000 +0800" stop="20261216120500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 907</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216120500 +0800" stop="20261216121000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 908</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216121000 +0800" stop="20261216121500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 909</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216121500 +0800" stop="20261216122000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 49</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216122000 +0800" stop="20261216122500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 50</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216122500 +0800" stop="20261216123000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 51</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216123000 +0800" stop="20261216123500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 910</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216123500 +0800" stop="20261216124000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 911</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216124000 +0800" stop="20261216124500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 912</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216124500 +0800" stop="20261216125000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 52</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216125000 +0800" stop="20261216125500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 53</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216125500 +0800" stop="20261216130000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 54</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216130000 +0800" stop="20261216130500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 913</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216130500 +0800" stop="20261216131000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 914</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216131000 +0800" stop="20261216131500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 915</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216131500 +0800" stop="20261216132000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 55</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216132000 +0800" stop="20261216132500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 56</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216132500 +0800" stop="20261216133000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 57</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216133000 +0800" stop="20261216133500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 916</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216133500 +0800" stop="20261216134000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 917</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216134000 +0800" stop="20261216134500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 918</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216134500 +0800" stop="20261216135000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 58</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216135000 +0800" stop="20261216135500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 59</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216135500 +0800" stop="20261216140000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 60</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216140000 +0800" stop="20261216140500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 919</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216140500 +0800" stop="20261216141000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 1</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216141000 +0800" stop="20261216141500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 2</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216141500 +0800" stop="20261216142000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 61</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216142000 +0800" stop="20261216142500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 62</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216142500 +0800" stop="20261216143000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 63</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216143000 +0800" stop="20261216143500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 3</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216143500 +0800" stop="20261216144000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 4</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216144000 +0800" stop="20261216144500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 6</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216144500 +0800" stop="20261216145000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 64</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216145000 +0800" stop="20261216145500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 65</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216145500 +0800" stop="20261216150000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 66</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216150000 +0800" stop="20261216150500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 7</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216150500 +0800" stop="20261216151000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 8</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216151000 +0800" stop="20261216151500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 10</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216151500 +0800" stop="20261216152000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 67</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216152000 +0800" stop="20261216152500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 68</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216152500 +0800" stop="20261216153000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 69</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216153000 +0800" stop="20261216153500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 11</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216153500 +0800" stop="20261216154000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 12</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216154000 +0800" stop="20261216154500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 13</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216154500 +0800" stop="20261216155000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 70</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216155000 +0800" stop="20261216155500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 71</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216155500 +0800" stop="20261216160000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 72</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216160000 +0800" stop="20261216160500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 907</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216160500 +0800" stop="20261216161000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 908</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216161000 +0800" stop="20261216161500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 909</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216161500 +0800" stop="20261216162000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 49</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216162000 +0800" stop="20261216162500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 50</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216162500 +0800" stop="20261216163000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 51</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216163000 +0800" stop="20261216163500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 910</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216163500 +0800" stop="20261216164000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 911</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216164000 +0800" stop="20261216164500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 912</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216164500 +0800" stop="20261216165000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 52</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216165000 +0800" stop="20261216165500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 53</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216165500 +0800" stop="20261216170000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 54</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216170000 +0800" stop="20261216170500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 913</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216170500 +0800" stop="20261216171000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 914</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216171000 +0800" stop="20261216171500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 915</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216171500 +0800" stop="20261216172000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 55</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216172000 +0800" stop="20261216172500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 56</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216172500 +0800" stop="20261216173000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 57</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216173000 +0800" stop="20261216173500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 916</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216173500 +0800" stop="20261216174000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 917</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216174000 +0800" stop="20261216174500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 918</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216174500 +0800" stop="20261216175000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 58</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216175000 +0800" stop="20261216175500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 59</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216175500 +0800" stop="20261216180000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 60</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216180000 +0800" stop="20261216180500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 919</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216180500 +0800" stop="20261216181000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 1</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216181000 +0800" stop="20261216181500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 2</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-  </programme>
-  <programme start="20261216181500 +0800" stop="20261216182000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 61</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216182000 +0800" stop="20261216182500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 62</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216182500 +0800" stop="20261216183000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 63</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216183000 +0800" stop="20261216183500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 3</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216183500 +0800" stop="20261216184000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 4</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216184000 +0800" stop="20261216184500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 6</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216184500 +0800" stop="20261216185000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 64</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216185000 +0800" stop="20261216185500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 65</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216185500 +0800" stop="20261216190000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 66</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216190000 +0800" stop="20261216190500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 7</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216190500 +0800" stop="20261216191000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 8</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216191000 +0800" stop="20261216191500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 10</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216191500 +0800" stop="20261216192000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 67</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216192000 +0800" stop="20261216192500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 68</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216192500 +0800" stop="20261216193000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 69</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216193000 +0800" stop="20261216193500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 11</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216193500 +0800" stop="20261216194000 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 12</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216194000 +0800" stop="20261216194500 +0800" channel="63.visionplus">
-    <title lang="ms">Ninja Pop S1, Ep 13</title>
-    <desc lang="ms">Question: What do you get if you take a big bunch of balloons and the Ninja Gorilla? Answer: The world's most amazing animals built from balloons! Watch as Ninja Gorilla uses his Ninja super powers to transform ordinary balloons into fantastic animals.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216194500 +0800" stop="20261216195000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 70</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216195000 +0800" stop="20261216195500 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 71</title>
-    <desc lang="ms">A vibrant and interactive show that's equal parts fun and educational.</desc>
-  </programme>
-  <programme start="20261216195500 +0800" stop="20261216200000 +0800" channel="63.visionplus">
-    <title lang="ms">Draw It S1, Ep 72</title>
-    <desc lang="ms">Say “Bonjour” to Lemur. He’s artistic, talented, and emotional, and he is very French. His mission is to create a portrait of the world’s wonderful wildlife, one creature at a time.</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261216200000 +0800" stop="20261216201500 +0800" channel="63.visionplus">
     <title lang="ms">Jelly Jamm S1, Ep 19</title>
     <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
@@ -5568,67 +4931,9 @@
     <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
     <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216210000 +0800" stop="20261216211500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Singapore... S1, Ep 11</title>
-    <desc lang="ms">Leo the Wildlife Ranger features action-packed, animal-centric missions that are tackled with the help of animal facts that are uncovered along the way. Join the junior rangers on their exciting adventures to discover animals in the world around us!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216211500 +0800" stop="20261216213000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Singapore... S1, Ep 12</title>
-    <desc lang="ms">Leo the Wildlife Ranger features action-packed, animal-centric missions that are tackled with the help of animal facts that are uncovered along the way. Join the junior rangers on their exciting adventures to discover animals in the world around us!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216213000 +0800" stop="20261216214500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Singapore... S1, Ep 13</title>
-    <desc lang="ms">Leo the Wildlife Ranger features action-packed, animal-centric missions that are tackled with the help of animal facts that are uncovered along the way. Join the junior rangers on their exciting adventures to discover animals in the world around us!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216214500 +0800" stop="20261216220000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Singapore... S1, Ep 14</title>
-    <desc lang="ms">Leo the Wildlife Ranger features action-packed, animal-centric missions that are tackled with the help of animal facts that are uncovered along the way. Join the junior rangers on their exciting adventures to discover animals in the world around us!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216220000 +0800" stop="20261216220500 +0800" channel="63.visionplus">
-    <title lang="ms">Animal Alphabet S1, Ep 5</title>
-    <desc lang="ms">Come and learn the Alphabet with this ABC song from ZooMoo. See what different animals know the ABCs!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216220500 +0800" stop="20261216221000 +0800" channel="63.visionplus">
-    <title lang="ms">Animal Alphabet S1, Ep 6</title>
-    <desc lang="ms">Come and learn the Alphabet with this ABC song from ZooMoo. See what different animals know the ABCs!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216221000 +0800" stop="20261216221500 +0800" channel="63.visionplus">
-    <title lang="ms">Animal Alphabet S1, Ep 7</title>
-    <desc lang="ms">Come and learn the Alphabet with this ABC song from ZooMoo. See what different animals know the ABCs!</desc>
-  </programme>
-  <programme start="20261216221500 +0800" stop="20261216222000 +0800" channel="63.visionplus">
-    <title lang="ms">What's That Noise? S1, Ep 75</title>
-    <desc lang="ms">Get ready to embark on a whirlwind adventure of sound on ZooMoo's "What's That Noise?" In this ear-tickling show, join Baby Orang in his world's noisiest bedroom as bedtime rolls around. But hold on! The jungle outside erupts in a cacophony of strange animal noises.</desc>
-  </programme>
-  <programme start="20261216222000 +0800" stop="20261216222500 +0800" channel="63.visionplus">
-    <title lang="ms">What's That Noise? S1, Ep 77</title>
-    <desc lang="ms">Get ready to embark on a whirlwind adventure of sound on ZooMoo's "What's That Noise?" In this ear-tickling show, join Baby Orang in his world's noisiest bedroom as bedtime rolls around. But hold on! The jungle outside erupts in a cacophony of strange animal noises.</desc>
-  </programme>
-  <programme start="20261216222500 +0800" stop="20261216223000 +0800" channel="63.visionplus">
-    <title lang="ms">What's That Noise? S1, Ep 78</title>
-    <desc lang="ms">Get ready to embark on a whirlwind adventure of sound on ZooMoo's "What's That Noise?" In this ear-tickling show, join Baby Orang in his world's noisiest bedroom as bedtime rolls around. But hold on! The jungle outside erupts in a cacophony of strange animal noises.</desc>
-  </programme>
   <programme start="20261216223000 +0800" stop="20261216224500 +0800" channel="63.visionplus">
     <title lang="ms">LOST! S1, Ep 9</title>
     <desc lang="ms">Flash, a wildlife photographer, leads a life of crazy adventures in dangerous places, knowing he can count on his friends when he gets into a bind.</desc>
-  </programme>
-  <programme start="20261216224500 +0800" stop="20261216225000 +0800" channel="63.visionplus">
-    <title lang="ms">What's For Dinner? S1, Ep 23</title>
-    <desc lang="ms">Inside the ZooMoo kitchen, Ninja Gorilla is preparing a mystery meal for Dino’s dinner. On the menu this month are gruesome grubs, awful ants, and a plate of manatee poop! Can you help Dino work out What’s For Dinner and who on earth would want to eat the curious cuisine?</desc>
-  </programme>
-  <programme start="20261216225000 +0800" stop="20261216225500 +0800" channel="63.visionplus">
-    <title lang="ms">What's For Dinner? S1, Ep 24</title>
-    <desc lang="ms">Inside the ZooMoo kitchen, Ninja Gorilla is preparing a mystery meal for Dino’s dinner. On the menu this month are gruesome grubs, awful ants, and a plate of manatee poop! Can you help Dino work out What’s For Dinner and who on earth would want to eat the curious cuisine?</desc>
-  </programme>
-  <programme start="20261216225500 +0800" stop="20261216230000 +0800" channel="63.visionplus">
-    <title lang="ms">What's For Dinner? S1, Ep 27</title>
-    <desc lang="ms">Inside the ZooMoo kitchen, Ninja Gorilla is preparing a mystery meal for Dino’s dinner. On the menu this month are gruesome grubs, awful ants, and a plate of manatee poop! Can you help Dino work out What’s For Dinner and who on earth would want to eat the curious cuisine?</desc>
   </programme>
   <programme start="20261216230000 +0800" stop="20261216231500 +0800" channel="63.visionplus">
     <title lang="ms">ZooMoo's Got Brains S1, Ep 12</title>
@@ -5690,67 +4995,9 @@
     <desc lang="ms">The series follows Bello, Mina, Rita, Goomo and Ongo as they have adventures on planet Jammbo and learn about life, friendship and harmony.</desc>
     <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217020000 +0800" stop="20261217021500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Singapore... S1, Ep 11</title>
-    <desc lang="ms">Leo the Wildlife Ranger features action-packed, animal-centric missions that are tackled with the help of animal facts that are uncovered along the way. Join the junior rangers on their exciting adventures to discover animals in the world around us!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217021500 +0800" stop="20261217023000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Singapore... S1, Ep 12</title>
-    <desc lang="ms">Leo the Wildlife Ranger features action-packed, animal-centric missions that are tackled with the help of animal facts that are uncovered along the way. Join the junior rangers on their exciting adventures to discover animals in the world around us!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217023000 +0800" stop="20261217024500 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Singapore... S1, Ep 13</title>
-    <desc lang="ms">Leo the Wildlife Ranger features action-packed, animal-centric missions that are tackled with the help of animal facts that are uncovered along the way. Join the junior rangers on their exciting adventures to discover animals in the world around us!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217024500 +0800" stop="20261217030000 +0800" channel="63.visionplus">
-    <title lang="ms">Leo: Singapore... S1, Ep 14</title>
-    <desc lang="ms">Leo the Wildlife Ranger features action-packed, animal-centric missions that are tackled with the help of animal facts that are uncovered along the way. Join the junior rangers on their exciting adventures to discover animals in the world around us!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217030000 +0800" stop="20261217030500 +0800" channel="63.visionplus">
-    <title lang="ms">Animal Alphabet S1, Ep 5</title>
-    <desc lang="ms">Come and learn the Alphabet with this ABC song from ZooMoo. See what different animals know the ABCs!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217030500 +0800" stop="20261217031000 +0800" channel="63.visionplus">
-    <title lang="ms">Animal Alphabet S1, Ep 6</title>
-    <desc lang="ms">Come and learn the Alphabet with this ABC song from ZooMoo. See what different animals know the ABCs!</desc>
-    <icon src="https://www.visionplus.id/images/repository/628/77628-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217031000 +0800" stop="20261217031500 +0800" channel="63.visionplus">
-    <title lang="ms">Animal Alphabet S1, Ep 7</title>
-    <desc lang="ms">Come and learn the Alphabet with this ABC song from ZooMoo. See what different animals know the ABCs!</desc>
-  </programme>
-  <programme start="20261217031500 +0800" stop="20261217032000 +0800" channel="63.visionplus">
-    <title lang="ms">What's That Noise? S1, Ep 75</title>
-    <desc lang="ms">Get ready to embark on a whirlwind adventure of sound on ZooMoo's "What's That Noise?" In this ear-tickling show, join Baby Orang in his world's noisiest bedroom as bedtime rolls around. But hold on! The jungle outside erupts in a cacophony of strange animal noises.</desc>
-  </programme>
-  <programme start="20261217032000 +0800" stop="20261217032500 +0800" channel="63.visionplus">
-    <title lang="ms">What's That Noise? S1, Ep 77</title>
-    <desc lang="ms">Get ready to embark on a whirlwind adventure of sound on ZooMoo's "What's That Noise?" In this ear-tickling show, join Baby Orang in his world's noisiest bedroom as bedtime rolls around. But hold on! The jungle outside erupts in a cacophony of strange animal noises.</desc>
-  </programme>
-  <programme start="20261217032500 +0800" stop="20261217033000 +0800" channel="63.visionplus">
-    <title lang="ms">What's That Noise? S1, Ep 78</title>
-    <desc lang="ms">Get ready to embark on a whirlwind adventure of sound on ZooMoo's "What's That Noise?" In this ear-tickling show, join Baby Orang in his world's noisiest bedroom as bedtime rolls around. But hold on! The jungle outside erupts in a cacophony of strange animal noises.</desc>
-  </programme>
   <programme start="20261217033000 +0800" stop="20261217034500 +0800" channel="63.visionplus">
     <title lang="ms">LOST! S1, Ep 9</title>
     <desc lang="ms">Flash, a wildlife photographer, leads a life of crazy adventures in dangerous places, knowing he can count on his friends when he gets into a bind.</desc>
-  </programme>
-  <programme start="20261217034500 +0800" stop="20261217035000 +0800" channel="63.visionplus">
-    <title lang="ms">What's For Dinner? S1, Ep 23</title>
-    <desc lang="ms">Inside the ZooMoo kitchen, Ninja Gorilla is preparing a mystery meal for Dino’s dinner. On the menu this month are gruesome grubs, awful ants, and a plate of manatee poop! Can you help Dino work out What’s For Dinner and who on earth would want to eat the curious cuisine?</desc>
-  </programme>
-  <programme start="20261217035000 +0800" stop="20261217035500 +0800" channel="63.visionplus">
-    <title lang="ms">What's For Dinner? S1, Ep 24</title>
-    <desc lang="ms">Inside the ZooMoo kitchen, Ninja Gorilla is preparing a mystery meal for Dino’s dinner. On the menu this month are gruesome grubs, awful ants, and a plate of manatee poop! Can you help Dino work out What’s For Dinner and who on earth would want to eat the curious cuisine?</desc>
-  </programme>
-  <programme start="20261217035500 +0800" stop="20261217040000 +0800" channel="63.visionplus">
-    <title lang="ms">What's For Dinner? S1, Ep 27</title>
-    <desc lang="ms">Inside the ZooMoo kitchen, Ninja Gorilla is preparing a mystery meal for Dino’s dinner. On the menu this month are gruesome grubs, awful ants, and a plate of manatee poop! Can you help Dino work out What’s For Dinner and who on earth would want to eat the curious cuisine?</desc>
   </programme>
   <programme start="20261217040000 +0800" stop="20261217041500 +0800" channel="63.visionplus">
     <title lang="ms">ZooMoo's Got Brains S1, Ep 12</title>
@@ -6666,21 +5913,6 @@
     <desc lang="ms">Steve Harvey hosts two families competing to guess survey answers. Players face off to pass or play, and the winning team advances to a bonus round for a chance to earn extra cash.</desc>
     <icon src="https://www.visionplus.id/images/repository/591/612591-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216203000 +0800" stop="20261216210000 +0800" channel="68.visionplus">
-    <title lang="ms">Ghosts S5, Ep 20 (Hits Now)</title>
-    <desc lang="ms">A young couple, Sam and Jay, inherit a haunted mansion and, unaware of their invisible housemates, plan to turn it into a B&amp;B. Their lives become much more complicated after a fall causes Sam to see the ghosts.</desc>
-    <icon src="https://www.visionplus.id/images/repository/391/861391-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216210000 +0800" stop="20261216220000 +0800" channel="68.visionplus">
-    <title lang="ms">FBI S9, Ep 10 (Hits Now)</title>
-    <desc lang="ms">The ninth season follows the FBI’s New York team as they investigate major cases involving terrorism, organized crime, and counterintelligence. The season also explores OA’s changing role and Maggie’s new partnership as the team faces new challenges.</desc>
-    <icon src="https://www.visionplus.id/images/repository/227/863227-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216220000 +0800" stop="20261216230000 +0800" channel="68.visionplus">
-    <title lang="ms">The Miniature Wife: Hurricane (Hits Now)</title>
-    <desc lang="ms">Lindy begins psychological warfare when she realizes Les can't restore her to normal size.</desc>
-    <icon src="https://www.visionplus.id/images/repository/262/863262-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261216230000 +0800" stop="20261216233000 +0800" channel="68.visionplus">
     <title lang="ms">Entertainment Tonight</title>
     <desc lang="ms">The foremost authority on breaking entertainment news since its debut, ENTERTAINMENT TONIGHT is the No. 1 syndicated entertainment newsmagazine in the world.</desc>
@@ -6973,16 +6205,6 @@
     <desc lang="ms">Park Bo-gum and Lee Sang-yi return to run a salon in the coastal village of Tongyeong with Ko Kyung-pyo. They offer haircuts, nail care, and beauty services while building warm connections with local residents.</desc>
     <icon src="https://www.visionplus.id/images/repository/388/861388-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217000000 +0800" stop="20261217011500 +0800" channel="73.visionplus">
-    <title lang="ms">Practical Guide To Love, Ep 7</title>
-    <desc lang="ms">Follows a woman who has decided to fall in love and meets two men with different charms on a blind date, and discovers the true meaning of love. Lee Ui Yeong is the representative of the hotel purchasing team.</desc>
-    <icon src="https://www.visionplus.id/images/repository/746/526746-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217011500 +0800" stop="20261217023000 +0800" channel="73.visionplus">
-    <title lang="ms">Practical Guide To Love, Ep 8</title>
-    <desc lang="ms">Follows a woman who has decided to fall in love and meets two men with different charms on a blind date, and discovers the true meaning of love. Lee Ui Yeong is the representative of the hotel purchasing team.</desc>
-    <icon src="https://www.visionplus.id/images/repository/746/526746-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261217023000 +0800" stop="20261217033000 +0800" channel="73.visionplus">
     <title lang="ms">The Ordinary Jackpot, Ep 7</title>
     <desc lang="ms">Kong Eun Tae, a typical sales employee who can be found anywhere, wins the first prize in the lottery of his dreams. After-tax winnings of 1.3 billion won. It's a lot of money, but is it enough to turn your life around?</desc>
@@ -7022,11 +6244,6 @@
     <desc lang="ms">In the future - Revenge has no limit</desc>
     <icon src="https://www.visionplus.id/images/repository/083/681083-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216105500 +0800" stop="20261216112500 +0800" channel="75.visionplus">
-    <title lang="ms">Extreme Ends, Ep 2</title>
-    <desc lang="ms">Extreme Ends is an action-adventure reality show featuring four celebrities and their special guests experiencing the many diverse sides of Hong Kong!</desc>
-    <icon src="https://www.visionplus.id/images/repository/329/20329-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261216112500 +0800" stop="20261216130000 +0800" channel="75.visionplus">
     <title lang="ms">Burning Blood</title>
     <desc lang="ms">Betrayed during a mission, a narcotics team falls apart. Two survivors reunite to avenge their fallen comrades and uncover the real traitor.</desc>
@@ -7051,15 +6268,6 @@
     <title lang="ms">Wu Lin: The Society (KIX)</title>
     <desc lang="ms">In the future - Revenge has no limit</desc>
     <icon src="https://www.visionplus.id/images/repository/170/841170-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216185500 +0800" stop="20261216192500 +0800" channel="75.visionplus">
-    <title lang="ms">Extreme Ends, Ep 2</title>
-    <desc lang="ms">Extreme Ends is an action-adventure reality show featuring four celebrities and their special guests experiencing the many diverse sides of Hong Kong!</desc>
-    <icon src="https://www.visionplus.id/images/repository/329/20329-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216192500 +0800" stop="20261216210000 +0800" channel="75.visionplus">
-    <title lang="ms">Burning Blood (KIX)</title>
-    <icon src="https://www.visionplus.id/images/repository/505/839505-POSTER-l.jpg"/>
   </programme>
   <programme start="20261216210000 +0800" stop="20261216223000 +0800" channel="75.visionplus">
     <title lang="ms">Zhong Kui Exorcism</title>
@@ -7678,11 +6886,6 @@
     <desc lang="ms">A seasoned family of home inspectors use their expert eyes to spot what others miss uncovering hidden potential in rundown homes and flipping them into jaw-dropping gems in Zombie House Inspectors.</desc>
     <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216135000 +0800" stop="20261216152500 +0800" channel="80.visionplus">
-    <title lang="ms">Killer Fortune Teller</title>
-    <desc lang="ms">After a Tarot card reader predicts a chance meeting, Shane starts to believe in fate, seeking further advice for both his love life and his business.</desc>
-    <icon src="https://www.visionplus.id/images/repository/952/358952-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261216152500 +0800" stop="20261216164500 +0800" channel="80.visionplus">
     <title lang="ms">MasterChef Australia S18, Ep 55</title>
     <desc lang="ms">61 returning contestants battle for the title and A$250,000 prize. Hosted by Andy Allen, Sofia Levin, Jean‑Christophe Novelli, and Poh Ling Yeow, with Gordon Ramsay kicking off the competition.</desc>
@@ -7735,25 +6938,10 @@
     <title lang="ms">Global Soul Kitchen S2, Ep 17</title>
     <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217013500 +0800" stop="20261217023500 +0800" channel="80.visionplus">
-    <title lang="ms">Enlighten Your Life S3, Ep 1</title>
-    <desc lang="ms">Hosted by Park Eun-hye and Han-young, Enlighten Your Life covers lifestyle and well-being, with thematic episodes each focusing on beauty, food and home.</desc>
-    <icon src="https://www.visionplus.id/images/repository/382/74382-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217023500 +0800" stop="20261217042000 +0800" channel="80.visionplus">
-    <title lang="ms">Killer Fortune Teller</title>
-    <desc lang="ms">After a Tarot card reader predicts a chance meeting, Shane starts to believe in fate, seeking further advice for both his love life and his business.</desc>
-    <icon src="https://www.visionplus.id/images/repository/952/358952-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261217042000 +0800" stop="20261217060500 +0800" channel="80.visionplus">
     <title lang="ms">A Pickleball Christmas</title>
     <desc lang="ms">Tennis star Luke Hollis heads home for Christmas and discovers his family's racquet club is about to be sold. Along with Caroline, the club's pickleball coach, Luke agrees to compete in a holiday tournament that could save the club.</desc>
     <icon src="https://www.visionplus.id/images/repository/063/628063-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217060500 +0800" stop="20261217070500 +0800" channel="80.visionplus">
-    <title lang="ms">Dr. Pimple: Breaking S2, Ep 1</title>
-    <desc lang="ms">promises to delve into the personal stories of three individuals facing unique skin challenges.</desc>
-    <icon src="https://www.visionplus.id/images/repository/780/526780-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217070500 +0800" stop="20261217082000 +0800" channel="80.visionplus">
     <title lang="ms">MasterChef Australia S18, Ep 56</title>
@@ -7950,21 +7138,6 @@
     <title lang="ms">Srimulat</title>
     <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216134500 +0800" stop="20261216142000 +0800" channel="92.visionplus">
-    <title lang="ms">Cobra Kai S5, Ep 3</title>
-    <desc lang="ms">Following the shocking results of the All Valley Tournament, Season 5 finds Terry Silver expanding the Cobra Kai empire and trying to make his "No Mercy" style of karate the only game in town.</desc>
-    <icon src="https://www.visionplus.id/images/repository/839/526839-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216142000 +0800" stop="20261216145500 +0800" channel="92.visionplus">
-    <title lang="ms">Cobra Kai S5, Ep 4</title>
-    <desc lang="ms">Following the shocking results of the All Valley Tournament, Season 5 finds Terry Silver expanding the Cobra Kai empire and trying to make his "No Mercy" style of karate the only game in town.</desc>
-    <icon src="https://www.visionplus.id/images/repository/839/526839-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216145500 +0800" stop="20261216153500 +0800" channel="92.visionplus">
-    <title lang="ms">Cobra Kai S5, Ep 5</title>
-    <desc lang="ms">Following the shocking results of the All Valley Tournament, Season 5 finds Terry Silver expanding the Cobra Kai empire and trying to make his "No Mercy" style of karate the only game in town.</desc>
-    <icon src="https://www.visionplus.id/images/repository/839/526839-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261216153500 +0800" stop="20261216161500 +0800" channel="92.visionplus">
     <title lang="ms">Cobra Kai S5, Ep 6</title>
     <desc lang="ms">Following the shocking results of the All Valley Tournament, Season 5 finds Terry Silver expanding the Cobra Kai empire and trying to make his "No Mercy" style of karate the only game in town.</desc>
@@ -8025,21 +7198,6 @@
     <desc lang="ms">Doc faces his first day as head doctor with new responsibilities to manage, without ever forgetting the patients despite the pressure of the new Administrative Director.</desc>
     <icon src="https://www.visionplus.id/images/repository/839/526839-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217033500 +0800" stop="20261217041000 +0800" channel="92.visionplus">
-    <title lang="ms">Cobra Kai S5, Ep 3</title>
-    <desc lang="ms">Following the shocking results of the All Valley Tournament, Season 5 finds Terry Silver expanding the Cobra Kai empire and trying to make his "No Mercy" style of karate the only game in town.</desc>
-    <icon src="https://www.visionplus.id/images/repository/839/526839-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217041000 +0800" stop="20261217044500 +0800" channel="92.visionplus">
-    <title lang="ms">Cobra Kai S5, Ep 4</title>
-    <desc lang="ms">Following the shocking results of the All Valley Tournament, Season 5 finds Terry Silver expanding the Cobra Kai empire and trying to make his "No Mercy" style of karate the only game in town.</desc>
-    <icon src="https://www.visionplus.id/images/repository/839/526839-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261217044500 +0800" stop="20261217052000 +0800" channel="92.visionplus">
-    <title lang="ms">Cobra Kai S5, Ep 5</title>
-    <desc lang="ms">Following the shocking results of the All Valley Tournament, Season 5 finds Terry Silver expanding the Cobra Kai empire and trying to make his "No Mercy" style of karate the only game in town.</desc>
-    <icon src="https://www.visionplus.id/images/repository/839/526839-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261217052000 +0800" stop="20261217060000 +0800" channel="92.visionplus">
     <title lang="ms">Cobra Kai S5, Ep 6</title>
     <desc lang="ms">Following the shocking results of the All Valley Tournament, Season 5 finds Terry Silver expanding the Cobra Kai empire and trying to make his "No Mercy" style of karate the only game in town.</desc>
@@ -8090,21 +7248,6 @@
     <desc lang="ms">A drama based on Texas congressman Charlie Wilson's covert dealings in Afghanistan, where his efforts to assist rebels in their war with the Soviets have some unforeseen and long-reaching effects.</desc>
     <icon src="https://www.visionplus.id/images/repository/300/526300-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261216191500 +0800" stop="20261216205500 +0800" channel="93.visionplus">
-    <title lang="ms">Corner Office (Rock Action)</title>
-    <desc lang="ms">As Orson, The Authority's newest employee, finds himself trapped in the absurdities of corporate life, his alienation deepens when he discovers a room he's told doesn't exist.</desc>
-    <icon src="https://www.visionplus.id/images/repository/576/742576-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216205500 +0800" stop="20261216224500 +0800" channel="93.visionplus">
-    <title lang="ms">U-571 (Rock Action)</title>
-    <desc lang="ms">A German submarine is boarded by disguised American submariners trying to capture their Enigma cipher machine.</desc>
-    <icon src="https://www.visionplus.id/images/repository/836/551836-POSTER-l.jpg"/>
-  </programme>
-  <programme start="20261216224500 +0800" stop="20261217012000 +0800" channel="93.visionplus">
-    <title lang="ms">Shout At The Devil (Rock Action)</title>
-    <desc lang="ms">During World War I, a British aristocrat, an American entrepreneur, and the latter's attractive young daughter, set out to destroy a German battlecruiser, which is awaiting repairs in an inlet just off Zanzibar.</desc>
-    <icon src="https://www.visionplus.id/images/repository/376/861376-POSTER-l.jpg"/>
-  </programme>
   <programme start="20261217012000 +0800" stop="20261217031500 +0800" channel="93.visionplus">
     <title lang="ms">Race For The Yankee Zephyr</title>
     <desc lang="ms">A drunken deer hunter, his pilot colleague and his daughter compete with a treasure hunter to reach a lake in New Zealand and uncover a WWII-era plane wreck carrying a fortune in gold.</desc>
@@ -8132,10 +7275,6 @@
   <programme start="20261216141000 +0800" stop="20261216150500 +0800" channel="95.visionplus">
     <title lang="ms">Accused: Did I Do It?, Ep 1</title>
     <desc lang="ms">First person accounts from the accused themselves, law enforcement and witnesses take viewers into the crime itself, walking through every step of the proceedings, to answer the question: did I do it?</desc>
-  </programme>
-  <programme start="20261216150500 +0800" stop="20261216160000 +0800" channel="95.visionplus">
-    <title lang="ms">Alaska State Troopers S9, Ep 9</title>
-    <desc lang="ms">Cameras ride along with Troopers as they keep the streets safe and hunters honest while at the same time taking advantage of the breathtaking landscape that Alaska State Troopers are lucky enough to call "their office."</desc>
   </programme>
   <programme start="20261216160000 +0800" stop="20261216165500 +0800" channel="95.visionplus">
     <title lang="ms">Cold Case Files: Bayou, Ep 3</title>
@@ -8389,7 +7528,7 @@
   <programme start="20261217073000 +0800" stop="20261217084500 +0800" channel="03.visionplus">
     <title lang="ms">Kiko (GTV)</title>
     <desc lang="ms">In an underwater town, a cheerful fish-boy and his pals laugh, learn and play while a rival catfish and an eel cast problems their way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/401/525401-POSTER-l.jpg"/>
+    <icon src="https://www.visionplus.id/images/repository/058/864058-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217084500 +0800" stop="20261217130000 +0800" channel="03.visionplus">
     <title lang="ms">Pada Zaman Dahulu</title>
@@ -8461,7 +7600,7 @@
   <programme start="20261218073000 +0800" stop="20261218084500 +0800" channel="03.visionplus">
     <title lang="ms">Kiko (GTV)</title>
     <desc lang="ms">In an underwater town, a cheerful fish-boy and his pals laugh, learn and play while a rival catfish and an eel cast problems their way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/401/525401-POSTER-l.jpg"/>
+    <icon src="https://www.visionplus.id/images/repository/058/864058-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217080000 +0800" stop="20261217081500 +0800" channel="04.visionplus">
     <title lang="ms">Special Report</title>
@@ -8507,12 +7646,12 @@
     <desc lang="ms">A news program that looks at events from the angle of reality that really happened and reveals facts that have never been revealed.</desc>
     <icon src="https://www.visionplus.id/images/repository/025/526025-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217170000 +0800" stop="20261217185500 +0800" channel="04.visionplus">
+  <programme start="20261217170000 +0800" stop="20261217191500 +0800" channel="04.visionplus">
     <title lang="ms">Inews Sore (Live)</title>
     <desc lang="ms">A daily news program that airs every afternoon, providing information on various topics ranging from politics, law, social issues, culture, economics, and sports, both domestic and international.</desc>
     <icon src="https://www.visionplus.id/images/repository/433/531433-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217185500 +0800" stop="20261217220000 +0800" channel="04.visionplus">
+  <programme start="20261217191500 +0800" stop="20261217220000 +0800" channel="04.visionplus">
     <title lang="ms">iNews</title>
     <desc lang="ms">A television channel that broadcasts national and regional news, providing the latest and most up-to-date information on topics such as politics, law, finance, and technology.</desc>
     <icon src="https://www.visionplus.id/images/repository/416/525416-POSTER-l.jpg"/>
@@ -8931,13 +8070,13 @@
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217091500 +0800" stop="20261217110000 +0800" channel="08.visionplus">
-    <title lang="ms">Bidadari Surgamu</title>
-    <desc lang="ms">A girl named Sakinah who lives a life full of stress due to slander and is forced to marry someone who doesn’t love her. Not only that, but Sakinah is even prevented from finding out who her biological mother is the woman who had the heart to abandon her.</desc>
+    <title lang="ms">Mermaid In Love</title>
+    <desc lang="ms">Ariel (Amanda Manopo) is a mermaid who lives far from the seabed. Unable to stay still, she constantly seeks a new life and is fascinated by the human world. She is particularly envious of life on land, where people frequently post pictures of their food on social media. Ariel is rarely without her gadgets and uniquely carries a mobile phone around her neck.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217110000 +0800" stop="20261217130000 +0800" channel="08.visionplus">
-    <title lang="ms">Sibuk Ngurusin Wedding...</title>
-    <desc lang="ms">A girl named Nadia (Ina Marika). Nadia is a wedding planner or WO who runs a business called Sunshine. The business Nadia runs was passed down to her from her mother.</desc>
+    <title lang="ms">Matcha Tak Sama Tanpamu</title>
+    <desc lang="ms">Swept up by a storm and cast down to Earth, this magical fairy (Nabila Zavira) must help this guy (El Ryan Carlen) sell matcha to make up for the damage. Will this be the start of a miracle or the seeds of love?</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217130000 +0800" stop="20261217133000 +0800" channel="08.visionplus">
@@ -8976,13 +8115,13 @@
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218000000 +0800" stop="20261218013000 +0800" channel="08.visionplus">
-    <title lang="ms">Kesengsem Penjual Ayam Bakar</title>
-    <desc lang="ms">A television film that tells a romantic story of life with interesting conflicts.</desc>
+    <title lang="ms">Misteri Di Balik Topeng Buronan</title>
+    <desc lang="ms">A mysterious fugitive named Gilang (Anthony Xie) is hiding in the home of a young widow, Nadia (Ina Marika), and her child. At first, they are filled with fear, but little by little, the truth is revealed—a truth that changes everything.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218013000 +0800" stop="20261218024500 +0800" channel="08.visionplus">
-    <title lang="ms">FTV Utama</title>
-    <desc lang="ms">Each episode presents a different story starring popular Indonesian actors and young talents, offering touching, funny, or emotional plots.</desc>
+    <title lang="ms">Romantika Sopir Gadungan Dan...</title>
+    <desc lang="ms">Panji has a really hard time finding a partner. He has a crush on Maura, who is a friend of Damon’s a coworker of his. Panji asked to be introduced to her and went undercover as a driver so he could get close to Maura.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218024500 +0800" stop="20261218041500 +0800" channel="08.visionplus">
@@ -10773,7 +9912,7 @@
   <programme start="20261217165500 +0800" stop="20261217183500 +0800" channel="37.visionplus">
     <title lang="ms">A Doggone Hollywood (Buddy Star)</title>
     <desc lang="ms">Murphy ("Just Jesse the Jack") is a mega-famous canine TV star who is fed up with being treated like a 'cashmachine' by Hollywood executives. He escapes and a group of loving kids save him.</desc>
-    <icon src="https://www.visionplus.id/images/repository/684/525684-POSTER-l.jpg"/>
+    <icon src="https://www.visionplus.id/images/repository/119/864119-POSTER-l.jpg"/>
   </programme>
   <programme start="20261217183500 +0800" stop="20261217200800 +0800" channel="37.visionplus">
     <title lang="ms">Faunutland And The Lost Magic</title>
@@ -15856,7 +14995,11 @@
     <title lang="ms">Arwah Lelembut</title>
     <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261217220000 +0800" stop="20261217230000 +0800" channel="89.visionplus">
+  <programme start="20261217220000 +0800" stop="20261217221500 +0800" channel="89.visionplus">
+    <title lang="ms">Pawartos Jawi</title>
+    <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
+  </programme>
+  <programme start="20261217221500 +0800" stop="20261217230000 +0800" channel="89.visionplus">
     <title lang="ms">Srimulat</title>
     <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
   </programme>
@@ -15880,7 +15023,11 @@
     <title lang="ms">Pawartos Jawi</title>
     <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261218070000 +0800" stop="20261218080000 +0800" channel="89.visionplus">
+  <programme start="20261218070000 +0800" stop="20261218071500 +0800" channel="89.visionplus">
+    <title lang="ms">Pawartos Jawi</title>
+    <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
+  </programme>
+  <programme start="20261218071500 +0800" stop="20261218080000 +0800" channel="89.visionplus">
     <title lang="ms">Srimulat</title>
     <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
   </programme>
@@ -16367,7 +15514,7 @@
   <programme start="20261218073000 +0800" stop="20261218084500 +0800" channel="03.visionplus">
     <title lang="ms">Kiko (GTV)</title>
     <desc lang="ms">In an underwater town, a cheerful fish-boy and his pals laugh, learn and play while a rival catfish and an eel cast problems their way.</desc>
-    <icon src="https://www.visionplus.id/images/repository/401/525401-POSTER-l.jpg"/>
+    <icon src="https://www.visionplus.id/images/repository/058/864058-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218084500 +0800" stop="20261218130000 +0800" channel="03.visionplus">
     <title lang="ms">Pada Zaman Dahulu</title>
@@ -16461,17 +15608,17 @@
     <desc lang="ms">The daily news program broadcast on the iNews television network replaces the Sindo news program.</desc>
     <icon src="https://www.visionplus.id/images/repository/226/545226-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261218140000 +0800" stop="20261218143000 +0800" channel="04.visionplus">
-    <title lang="ms">Pemimpin Rakyat (L)</title>
-    <desc lang="ms">The leader chosen by the people in the simultaneous Regional Head Election process in 2024.</desc>
+  <programme start="20261218140000 +0800" stop="20261218144500 +0800" channel="04.visionplus">
+    <title lang="ms">Pertempuran 5 Hari Semarang</title>
+    <desc lang="ms">A historical documentary exploring the struggle of Semarang's people and youth in defending Indonesia's independence against Japanese forces in October 1945. Featuring stories of local heroes, historical events, and the spirit of unity commemorated at Tugu Muda Monument.</desc>
     <icon src="https://www.visionplus.id/images/repository/416/525416-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261218143000 +0800" stop="20261218154500 +0800" channel="04.visionplus">
+  <programme start="20261218144500 +0800" stop="20261218160000 +0800" channel="04.visionplus">
     <title lang="ms">Breaking News (Inews)</title>
     <desc lang="ms">Breaking News delivers fast and accurate coverage of major events from Indonesia and around the world, featuring live reports and the latest developments as they happen.</desc>
     <icon src="https://www.visionplus.id/images/repository/434/775434-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261218154500 +0800" stop="20261218171500 +0800" channel="04.visionplus">
+  <programme start="20261218160000 +0800" stop="20261218171500 +0800" channel="04.visionplus">
     <title lang="ms">Realita (L)</title>
     <desc lang="ms">A news program that looks at events from the angle of reality that really happened and reveals facts that have never been revealed.</desc>
     <icon src="https://www.visionplus.id/images/repository/025/526025-POSTER-l.jpg"/>
@@ -16928,8 +16075,8 @@
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218091500 +0800" stop="20261218110000 +0800" channel="08.visionplus">
-    <title lang="ms">Bidadari Surgamu</title>
-    <desc lang="ms">A girl named Sakinah who lives a life full of stress due to slander and is forced to marry someone who doesn’t love her. Not only that, but Sakinah is even prevented from finding out who her biological mother is the woman who had the heart to abandon her.</desc>
+    <title lang="ms">Mermaid In Love</title>
+    <desc lang="ms">Ariel (Amanda Manopo) is a mermaid who lives far from the seabed. Unable to stay still, she constantly seeks a new life and is fascinated by the human world. She is particularly envious of life on land, where people frequently post pictures of their food on social media. Ariel is rarely without her gadgets and uniquely carries a mobile phone around her neck.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218110000 +0800" stop="20261218130000 +0800" channel="08.visionplus">
@@ -16973,13 +16120,13 @@
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261219000000 +0800" stop="20261219013000 +0800" channel="08.visionplus">
-    <title lang="ms">FTV Primetime</title>
-    <desc lang="ms">Presenting FTV with unique titles and lighthearted stories based on romance/comedy, making them suitable as evening entertainment.</desc>
+    <title lang="ms">Buku Harian Monalisa</title>
+    <desc lang="ms">The story follows the life of a girl named Monalisa (Azella Alhamid). Monalisa lives in her large, luxurious home with her housekeeper. Despite this, Monalisa is often bullied at her college.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261219013000 +0800" stop="20261219024500 +0800" channel="08.visionplus">
-    <title lang="ms">FTV Utama</title>
-    <desc lang="ms">Each episode presents a different story starring popular Indonesian actors and young talents, offering touching, funny, or emotional plots.</desc>
+    <title lang="ms">Sendal Jepit Pembawa Cinta</title>
+    <desc lang="ms">A television film that tells a romantic story of life with interesting conflicts.</desc>
     <icon src="https://www.visionplus.id/images/repository/972/570972-POSTER-l.jpg"/>
   </programme>
   <programme start="20261219024500 +0800" stop="20261219040000 +0800" channel="08.visionplus">
@@ -18773,7 +17920,7 @@
   <programme start="20261218211300 +0800" stop="20261218224400 +0800" channel="37.visionplus">
     <title lang="ms">Tales Of Franz (Buddy Star)</title>
     <desc lang="ms">Franz, as the smallest in class, is very much up for advice. When Franz discovers an influencer, his two best friends are skeptical. In the end the trio finds again what they thought they had lost: the biggest friendship in the world.</desc>
-    <icon src="https://www.visionplus.id/images/repository/684/525684-POSTER-l.jpg"/>
+    <icon src="https://www.visionplus.id/images/repository/137/864137-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218224400 +0800" stop="20261219000600 +0800" channel="37.visionplus">
     <title lang="ms">The Wildman Of Shaggy Creek</title>
@@ -22321,6 +21468,7 @@
   <programme start="20261218144300 +0800" stop="20261218150800 +0800" channel="67.visionplus">
     <title lang="ms">Kung Fu Panda: The Scroll (DreamWorks)</title>
     <desc lang="ms">As Po looks for his lost action figures, the story of how the panda inadvertently helped create the Furious Five is told.</desc>
+    <icon src="https://www.visionplus.id/images/repository/170/864170-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218150800 +0800" stop="20261218153000 +0800" channel="67.visionplus">
     <title lang="ms">Legend Of The Boneknapper</title>
@@ -22490,6 +21638,7 @@
   <programme start="20261219073800 +0800" stop="20261219082800 +0800" channel="67.visionplus">
     <title lang="ms">Boss Baby: Christmas Bonus (DreamWorks)</title>
     <desc lang="ms">Christmas Eve takes a twisty turn when the Boss Baby accidentally swaps places with one of Santa's elves and gets stranded at the North Pole.</desc>
+    <icon src="https://www.visionplus.id/images/repository/186/864186-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218080000 +0800" stop="20261218090000 +0800" channel="68.visionplus">
     <title lang="ms">Chicago Fire S15: Rattle</title>
@@ -22554,7 +21703,7 @@
   <programme start="20261218210000 +0800" stop="20261218233000 +0800" channel="68.visionplus">
     <title lang="ms">Survivor S51, Ep 13 (Hits Now)</title>
     <desc lang="ms">Twenty-one new castaways compete in Fiji for the title of Sole Survivor and a $1 million prize. In the new Open Era, unpredictable twists, idols, and advantages from past seasons can return at any time, testing strategy and endurance.</desc>
-    <icon src="https://www.visionplus.id/images/repository/591/612591-POSTER-l.jpg"/>
+    <icon src="https://www.visionplus.id/images/repository/073/864073-POSTER-l.jpg"/>
   </programme>
   <programme start="20261218233000 +0800" stop="20261219003000 +0800" channel="68.visionplus">
     <title lang="ms">Snapped S17: Jennifer And Dale</title>
@@ -23768,7 +22917,11 @@
     <title lang="ms">Konco Ngaso</title>
     <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261218143000 +0800" stop="20261218153000 +0800" channel="89.visionplus">
+  <programme start="20261218143000 +0800" stop="20261218144500 +0800" channel="89.visionplus">
+    <title lang="ms">Pawartos Jawi</title>
+    <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
+  </programme>
+  <programme start="20261218144500 +0800" stop="20261218153000 +0800" channel="89.visionplus">
     <title lang="ms">Srimulat</title>
     <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
   </programme>
@@ -23808,12 +22961,13 @@
     <title lang="ms">Shandi Kala</title>
     <icon src="https://www.visionplus.id/images/repository/473/526473-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261218220000 +0800" stop="20261218230000 +0800" channel="89.visionplus">
-    <title lang="ms">Ludruk Humor Kirun</title>
-    <icon src="https://www.visionplus.id/images/repository/565/242565-POSTER-l.jpg"/>
+  <programme start="20261218220000 +0800" stop="20261218221500 +0800" channel="89.visionplus">
+    <title lang="ms">Baskom (Banyumas Komedi)</title>
+    <icon src="https://www.visionplus.id/images/repository/473/526473-POSTER-l.jpg"/>
   </programme>
-  <programme start="20261218230000 +0800" stop="20261219050000 +0800" channel="89.visionplus">
-    <title lang="ms">Wayang Kulit: Semarang</title>
+  <programme start="20261218221500 +0800" stop="20261219050000 +0800" channel="89.visionplus">
+    <title lang="ms">Wayang Kulit: Yogyakarta (L)</title>
+    <desc lang="ms">WORLD WAYANG DAY WAYANG PERFORMANCE. Puppeteer: Ki Fari Aldaffa (ISI Yogyakarta). Play: Palasara</desc>
     <icon src="https://www.visionplus.id/images/repository/473/526473-POSTER-l.jpg"/>
   </programme>
   <programme start="20261219050000 +0800" stop="20261219053000 +0800" channel="89.visionplus">
